@@ -7,3 +7,9 @@ canonifyURLs = false
 
 [taxonomies]
   tag = "tags"
+
+[[server.redirects]]
+  force = false
+  from = '/**'
+  status = 404
+  to = '/liveroad/404.html'

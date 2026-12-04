@@ -12,7 +12,7 @@
     <!-- Кнопки фильтрации по тегам -->
     <div class="tag-filters" id="tagFilters">
       <button class="tag-filter active" data-tag="">Все</button>
-      {{ range .Site.Taxonomies.tags.ByCount }}
+      {{ range first 12 .Site.Taxonomies.tags.ByCount }}
         <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">
           {{ .Page.Title }} ({{ .Count }})
         </button>
