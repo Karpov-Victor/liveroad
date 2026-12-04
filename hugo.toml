@@ -1,6 +1,4 @@
-﻿# baseURL = "https://karpov-victor.github.io/liveroad/"
-baseURL = "http://localhost:1313"
-
+﻿baseURL = "https://karpov-victor.github.io/liveroad/"
+# baseURL = "http://localhost:1313"
 locale = 'en-us'
 title = 'LiveRoad project'
-# theme = 'ananke'
