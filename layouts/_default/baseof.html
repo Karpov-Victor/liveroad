@@ -5,10 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="base" content="/">
   <title>{{ if .IsHome }}LiveRoad — 27 стран за 14 лет{{ else }}{{ .Title }} — LiveRoad{{ end }}</title>
-  <link rel="stylesheet" href="/css/menu.css">
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="{{ "css/menu.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
-<body>
 <body{{ if .IsHome }} class="home"{{ end }}>
 
 {{ partial "header.html" . }}
@@ -17,9 +16,8 @@
 
 {{ partial "footer.html" . }}
 
-<script src="/js/menu.js" defer></script>
+<script src="{{ "js/menu.js" | relURL }}" defer></script>
+{{ block "scripts" . }}{{ end }}
 
 </body>
 </html>
-
-{{ block "scripts" . }}{{ end }}
