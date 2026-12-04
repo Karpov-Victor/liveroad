@@ -238,7 +238,7 @@
     color: #9ca3af; margin-bottom: 8px;
   }
 
-  /* ===== Свежее ===== */
+  /* ===== Статьи ===== */
   #fresh { padding: 60px 0; }
 
 /* ===== Обо мне — карточка автора ===== */
@@ -375,13 +375,70 @@
   .gallery-preview img { height: 100%; transition: transform .3s, opacity .3s; }
   .gallery-preview a:hover img { transform: scale(1.06); opacity: .9; }
 
-  /* ===== Подвал ===== */
-  footer { background: #111827; color: #9ca3af; padding: 48px 0 32px; font-size: .9rem; }
-  .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-bottom: 32px; }
-  .footer-col h4 { color: #f3f4f6; margin-bottom: 12px; font-size: .95rem; }
-  .footer-col a { display: block; margin-bottom: 8px; transition: color .2s; }
-  .footer-col a:hover { color: #f3f4f6; }
-  .footer-bottom { border-top: 1px solid #1f2937; padding-top: 24px; text-align: center; font-size: .85rem; }
+  /* ===== Начало Стили Подвал ===== */
+footer {
+  background: #111827;
+  color: #9ca3af;
+  padding: 16px 0 10px;     /* было 24px 0 16px */
+  font-size: 0.8rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 10px;      /* было 16px */
+}
+
+.footer-col h4 {
+  color: #f3f4f6;
+  margin-bottom: 6px;       /* было 8px */
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-col p {
+  margin: 0;
+  max-width: 220px;
+  line-height: 1.4;
+}
+
+.footer-col a {
+  display: inline-block;    /* было block — теперь ссылки в строку */
+  margin-right: 12px;       /* расстояние между ссылками */
+  margin-bottom: 2px;
+  color: #9ca3af;
+  text-decoration: none;
+  line-height: 1.5;
+  transition: color 0.2s;
+  font-size: 0.8rem;
+}
+
+.footer-col a:hover {
+  color: #f3f4f6;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1f2937;
+  padding-top: 8px;         /* было 12px */
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+@media (max-width: 600px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer-col p {
+    max-width: none;
+  }
+}
+
+  /* ===== конец стилей подвал ===== */
 
   /* ===== Адаптив ===== */
 @media (max-width: 820px) {
@@ -1356,4 +1413,47 @@ font-size: clamp(35px, 6.7vw, 71px);
   .carousel-arrow {
     display: none;
   }
+}
+
+/* ===== конец стилей Страница /countries/ ===== */
+
+
+/* ===== начало стилей Страница /posts/ ===== */
+
+.tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tag-filter {
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.tag-filter:hover {
+  border-color: #e76f51;
+  color: #e76f51;
+}
+
+.tag-filter.active {
+  background: #e76f51;
+  border-color: #e76f51;
+  color: #fff;
+}
+
+.post-tags {
+  margin-top: 8px;
+}
+
+.post-tag {
+  font-size: 0.8rem;
+  color: #888;
+  margin-right: 8px;
 }

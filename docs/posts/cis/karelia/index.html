@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="base" content="/">
+  <title>Карелия — LiveRoad</title>
+  <link rel="stylesheet" href="/liveroad/css/menu.css">
+  <link rel="stylesheet" href="/liveroad/css/style.css">
+</head>
+<body>
+
+<header id="siteHeader"></header>
+
+
+
+<section class="posts-list">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h1 class="section-title">Карелия</h1>
+        <p class="section-subtitle">Все статьи блога</p>
+      </div>
+    </div>
+
+    
+    <div class="tag-filters" id="tagFilters">
+      <button class="tag-filter active" data-tag="">Все</button>
+      
+        <button class="tag-filter" data-tag="%D0%B1%D0%BE%D1%80%D0%BD%D0%B5%D0%BE">
+          Борнео (1)
+        </button>
+      
+        <button class="tag-filter" data-tag="%D0%BC%D0%B0%D0%BB%D0%B0%D0%B9%D0%B7%D0%B8%D1%8F">
+          Малайзия (1)
+        </button>
+      
+        <button class="tag-filter" data-tag="%D1%8E%D0%B2%D0%B0">
+          ЮВА (1)
+        </button>
+      
+    </div>
+
+    
+    <div class="card-grid" id="postsGrid">
+      
+        <p>Пока нет статей.</p>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('.tag-filter');
+  const cards = document.querySelectorAll('.post-card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+
+      const selectedTag = this.getAttribute('data-tag');
+
+      
+      cards.forEach(card => {
+        const cardTags = card.getAttribute('data-tags').split(' ').filter(Boolean);
+        
+        
+        if (selectedTag === '' || cardTags.includes(selectedTag)) {
+          card.style.display = ''; 
+        } else {
+          card.style.display = 'none'; 
+        }
+      });
+    });
+  });
+});
+</script>
+
+
+
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>LiveRoad (автор Карпов Виктор)</h4>
+        <p>Личный блог о странах, маршрутах и честных отчётах.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="https://t.me/@PeVicto">Telegram</a>
+        <a href="https://instagram.com/LvRoad">Instagram</a>
+        <a href="https://dzen.ru/liveroad">Яндекс Дзен</a>
+      </div>
+    </div>
+    <div class="footer-bottom">Карпов Виктор. © 2026 LiveRoad. Все фото, если не оговорено, авторские.</div>
+  </div>
+</footer>
+
+<script src="/liveroad/js/menu.js" defer></script>
+
+
+</body>
+</html>
