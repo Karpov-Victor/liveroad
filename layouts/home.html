@@ -127,108 +127,104 @@
 </section>
 
 <!-- ===== СТРАНЫ ===== -->
+<!-- ===== СТРАНЫ ===== -->
 <section class="alt-bg" id="countries">
   <div class="container">
-    <div class="section-header">
-      <div>
+    <div class="countries-card">
+
+      <div class="section-header">
         <h2 class="section-title">Страны</h2>
         <p class="section-subtitle">27 направлений — выбирайте регион</p>
+        <a href="countries/" class="btn-all-countries">Все страны →</a>
       </div>
-      <a href="countries/" class="section-link">Все страны →</a>
-    </div>
 
-  {{ $postsSection := site.GetPage "/posts" }}
+      {{ $postsSection := site.GetPage "/posts" }}
 
-{{ with $postsSection }}
-  {{ $regions := .Sections }}
+      {{ with $postsSection }}
+        {{ $regions := .Sections }}
 
-{{ if $regions }}
-  <div class="region-accordion">
-    {{ range $i, $region := $regions }}
-      {{ $key := path.Base $region.File.Dir }}
-      <div class="region-item{{ if eq $i 0 }} open{{ end }}">
-        <button
-          class="region-header"
-          type="button"
-          aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
-          aria-controls="region-panel-{{ $key }}">
-          <span class="region-name">{{ $region.Title }}</span>
-          <span class="region-count">{{ len $region.Sections }}</span>
-          <span class="region-chevron" aria-hidden="true">
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
-        </button>
+        {{ if $regions }}
+          <div class="region-accordion">
+            {{ range $i, $region := $regions }}
+              {{ $key := path.Base $region.File.Dir }}
+              <div class="region-item{{ if eq $i 0 }} open{{ end }}">
+                <button
+                  class="region-header"
+                  type="button"
+                  aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+                  aria-controls="region-panel-{{ $key }}">
+                  <span class="region-name">{{ $region.Title }}</span>
+                  <span class="region-count">{{ len $region.Sections }}</span>
+                  <span class="region-chevron" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
 
-        <div class="region-body" id="region-panel-{{ $key }}" role="region">
-          <div class="region-body-inner">
-            {{ $countries := $region.Sections }}
-            {{ if $countries }}
-              <div class="country-chips">
-                {{ range $countries }}
-                  <a href="{{ .RelPermalink }}" class="country-chip">
-                    {{ with .Resources.GetMatch "cover.*" }}
-                      <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
+                <div class="region-body" id="region-panel-{{ $key }}" role="region">
+                  <div class="region-body-inner">
+                    {{ $countries := $region.Sections }}
+                    {{ if $countries }}
+                      <div class="country-chips">
+                        {{ range $countries }}
+                          <a href="{{ .RelPermalink }}" class="country-chip">
+                            {{ with .Resources.GetMatch "cover.*" }}
+                              <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
+                            {{ else }}
+                              <div class="country-chip-placeholder">{{ substr .Title 0 1 }}</div>
+                            {{ end }}
+                            <span class="country-chip-name">{{ .Title }}</span>
+                          </a>
+                        {{ end }}
+                      </div>
                     {{ else }}
-                      <div class="country-chip-placeholder">{{ substr .Title 0 1 }}</div>
+                      <p class="countries-empty">В этом регионе пока нет стран.</p>
                     {{ end }}
-                    <span class="country-chip-name">{{ .Title }}</span>
-                  </a>
-                {{ end }}
+                  </div>
+                </div>
               </div>
-            {{ else }}
-              <p class="countries-empty">В этом регионе пока нет стран.</p>
             {{ end }}
           </div>
-        </div>
-      </div>
-    {{ end }}
+        {{ else }}
+          <p>Разделы регионов не найдены...</p>
+        {{ end }}
+
+      {{ else }}
+        <p>Раздел /posts/ не найден.</p>
+      {{ end }}
+
+    </div>
   </div>
-{{ else }}
-  <p>Разделы регионов не найдены...</p>
-{{ end }}
-
-{{ else }}
-  <p>Раздел /posts/ не найден.</p>
-{{ end }}
-
-<div class="region-footer">
-  <a href="countries/" class="btn-all-countries">Все страны →</a>
-</div>
+</section>
 
 <!-- ===== ТУРЫ ===== -->
 <section id="tours">
   <div class="container">
-    <div class="section-header">
-      <div>
+    <div class="tours-card">
+
+      <div class="section-header">
         <h2 class="section-title">Будущие путешествия</h2>
         <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
+        <a href="future_tours/" class="btn-future-tours">Все туры →</a>
       </div>
-      <a href="#" class="section-link">Все туры →</a>
-    </div>
-    <div class="card-grid">
-      <div class="tour-card">
-        <div>
-          <h3>🇰🇿 Казахстан · Апрель 2027</h3>
-          <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
-        </div>
-        <a href="#" class="btn-small">Подробнее →</a>
+
+      <div class="card-grid">
+        {{ range hugo.Data.future_tours }}
+          <div class="tour-card" {{ with .image }}style="background-image:url('{{ . | relURL }}')"{{ end }}>
+            <div class="tour-card-overlay"></div>
+            <div class="tour-card-content">
+              <h3>{{ .flag }} {{ .destination }} · {{ .date }}</h3>
+              <p>{{ .description }}</p>
+              {{ with .places_left }}
+                <p class="tour-places">{{ . }}</p>
+              {{ end }}
+            </div>
+            <a href="#" class="btn-small">Подробнее →</a>
+          </div>
+        {{ end }}
       </div>
-      <div class="tour-card">
-        <div>
-          <h3>🇲🇦 Марокко · Сентябрь 2027</h3>
-          <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
-        </div>
-        <a href="#" class="btn-small">Подробнее →</a>
-      </div>
-      <div class="tour-card">
-        <div>
-          <h3>🇯🇵 Япония · Ноябрь 2027</h3>
-          <p>Токио, Киото, Осака. Сезон момидзи.</p>
-        </div>
-        <a href="#" class="btn-small">Подробнее →</a>
-      </div>
+
     </div>
   </div>
 </section>

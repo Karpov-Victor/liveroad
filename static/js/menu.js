@@ -10,7 +10,7 @@
       <ul>
         <li><a href="${base}countries/">Страны</a></li>
         <li><a href="${base}posts/">Статьи</a></li
-        <li><a href="${base}#tours">Туры</a></li>
+        <li><a href="${base}future_tours/">Туры</a></li>
         <li><a href="${base}gallery/">Галерея</a></li>
         <li><a href="${base}about/">Обо мне</a></li>
       </ul>

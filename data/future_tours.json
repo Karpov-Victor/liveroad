@@ -1,0 +1,26 @@
+﻿[
+  {
+    "flag": "🇰🇿",
+    "destination": "Казахстан",
+    "date": "Август 2027",
+    "description": "Алматы, Чарынский каньон, озеро Иссык. 8 дней.",
+    "places_left": "Планируется",
+ "image": "images/tours/kazakhstan.jpg"
+  },
+  {
+    "flag": "🇲🇦",
+    "destination": "Марокко",
+    "date": "Сентябрь 2027",
+    "description": "Марракеш, Сахара, Фес. Группа до 6 человек.",
+    "places_left": "Планируется",
+"image": "images/tours/kazakhstan.jpg"
+  },
+  {
+    "flag": "🇷🇺",
+    "destination": "Домбай, Россия",
+    "date": "август 2027",
+    "description": "Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)",
+    "places_left": "Планируется",
+"image": "images/tours/kazakhstan.jpg"
+  }
+]

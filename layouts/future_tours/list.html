@@ -1,0 +1,30 @@
+﻿{{ define "main" }}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Content }}</p>
+  </div>
+</section>
+
+<section class="tours-page">
+  <div class="container">
+    <div class="card-grid">
+      {{ range hugo.Data.future_tours }}
+        <div class="tour-card" {{ with .image }}style="background-image:url('{{ . | relURL }}')"{{ end }}>
+          <div class="tour-card-overlay"></div>
+          <div class="tour-card-content">
+            <h3>{{ .flag }} {{ .destination }} · {{ .date }}</h3>
+            <p>{{ .description }}</p>
+            {{ with .places_left }}
+              <p class="tour-places">{{ . }}</p>
+            {{ end }}
+          </div>
+          <a href="#" class="btn-small">Подробнее →</a>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ end }}

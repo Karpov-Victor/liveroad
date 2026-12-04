@@ -107,10 +107,17 @@
   .section-title { font-size: clamp(26px, 3vw, 36px); margin-bottom: 6px; }
   .section-subtitle { color: #6b7280; margin-bottom: 32px; font-size: 1rem; }
 
-  .section-header {
-    display: flex; justify-content: space-between; align-items: baseline;
-    flex-wrap: wrap; gap: 12px; margin-bottom: 8px;
-  }
+/* === ???
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;    
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;   
+}
+*/
+
   .section-link {
     font-size: .95rem; font-weight: 600; color: #2563eb;
     white-space: nowrap; transition: color .2s;
@@ -191,19 +198,26 @@
   justify-content: center;
 }
 
-/* Кнопка «Все страны» */
+
 .region-footer { text-align: center; margin-top: 40px; }
-.btn-all-countries {
+
+/* Кнопка «Все страны» */
+/* Кнопка «Все туры» */
+.btn-all-countries,
+.btn-future-tours {
   display: inline-block;
-  padding: 14px 40px;
+  padding: 12px 32px;        /* среднее между 14px 40px и 10px 24px */
   background: #1a1a2e;
   color: #fff;
-  border-radius: 40px;
+  border-radius: 35px;       /* среднее между 40px и 30px */
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.95rem;        /* среднее между 1rem и 0.9rem */
+  white-space: nowrap;
   transition: background .2s, transform .2s;
 }
-.btn-all-countries:hover {
+
+.btn-all-countries:hover,
+.btn-future-tours:hover {
   background: #e76f51;
   transform: translateY(-2px);
 }
@@ -348,23 +362,81 @@
 
 
   /* ===== Туры ===== */
-  .tour-card {
-    background: linear-gradient(135deg, #1e293b, #334155);
-    color: #fff; border-radius: 16px; padding: 28px 24px;
-    display: flex; flex-direction: column; justify-content: space-between;
-    min-height: 200px;
-  }
-  .tour-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
-  .tour-card p { font-size: .9rem; opacity: .8; margin-bottom: 20px; }
-  .tour-card .btn-small {
-    align-self: flex-start;
-    background: rgba(255,255,255,.15);
-    border: 1px solid rgba(255,255,255,.3);
-    color: #fff; padding: 10px 20px; border-radius: 30px;
-    font-size: .9rem; font-weight: 600;
-    transition: background .2s;
-  }
-  .tour-card .btn-small:hover { background: rgba(255,255,255,.25); }
+
+.tour-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  padding: 24px;
+  border-radius: 16px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #1e293b;             /* запасной фон, если нет картинки */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.tour-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* Слой затемнения — ключ к читаемости */
+.tour-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.35) 0%,
+    rgba(15, 23, 42, 0.75) 60%,
+    rgba(15, 23, 42, 0.92) 100%
+  );
+  z-index: 1;
+}
+
+/* Контент поверх затемнения */
+.tour-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.tour-card-content h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.tour-card-content p {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  opacity: 0.95;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.tour-card .btn-small {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.2s;
+}
+
+.tour-card .btn-small:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
 
   /* ===== Галерея ===== */
   .gallery-preview { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
@@ -1538,25 +1610,35 @@ font-size: clamp(35px, 6.7vw, 71px);
 }
 /* ===== конец стилей карточек на главной странице ===== */
 
-.region-accordion {
-  display: flex;
-  flex-direction: column;
+/* ===== Аккордеон на главной странице ===== */
+/* ===== Блок «Страны» — визуальная карточка ===== */
+#countries .region-accordion {
   background: #fff;
   border: 1px solid #e5e7eb;
-  border-radius: 14px;
+  border-radius: 16px;
   overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  padding: 6px 0;
+  margin-bottom: 8px;
 }
 
-.region-item + .region-item {
+/* Внутри карточки убираем рамку между строками — она теперь у контейнера */
+.region-accordion .region-item + .region-item {
   border-top: 1px solid #f3f4f6;
+}
+
+/* Сами строки — без своих рамок и фона */
+.region-accordion .region-item {
+  border: none;
+  background: none;
 }
 
 .region-header {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   width: 100%;
-  padding: 16px 22px;
+  padding: 8px 16px;
   background: none;
   border: none;
   cursor: pointer;
@@ -1566,38 +1648,51 @@ font-size: clamp(35px, 6.7vw, 71px);
 }
 
 .region-header:hover {
-  background: #fafafa;
+  background: #f9fafb;
 }
 
 .region-item.open .region-header {
-  background: #fafafa;
+  background: #fef6f3;
 }
 
 .region-name {
   flex: 1;
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   font-weight: 600;
   color: #111827;
+  line-height: 1.2;
 }
 
 .region-count {
-  font-size: 0.78rem;
-  font-weight: 500;
-  color: #9ca3af;
-  min-width: 20px;
-  text-align: right;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #e76f51;
+  background: #fef6f3;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .region-chevron {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 22px;
-  height: 22px;
+  width: 18px;
+  height: 18px;
   border-radius: 50%;
   background: #f3f4f6;
   color: #6b7280;
   transition: transform 0.25s ease, background 0.2s, color 0.2s;
+}
+
+.region-chevron svg {
+  width: 12px;
+  height: 12px;
 }
 
 .region-item.open .region-chevron {
@@ -1621,6 +1716,85 @@ font-size: clamp(35px, 6.7vw, 71px);
 }
 
 .region-item.open .region-body-inner {
-  padding: 0 22px 18px;
+  padding: 0 16px 14px;
 }
 
+.section-header {
+  display: flex;
+  align-items: baseline;      /* все элементы на одной текстовой линии */
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.section-header .section-title {
+  margin: 0;                  /* убираем нижний отступ у h2 */
+}
+
+.section-header .section-subtitle {
+  margin: 0;                  /* убираем нижний отступ у p */
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.section-header .btn-future-tours,
+.section-header .btn-all-countries {
+  margin-left: auto;          /* прижимаем кнопку к правому краю */
+}
+
+.section-header .section-subtitle {
+  font-size: 1.15rem;
+  margin: 0;                /* убираем нижний отступ, раз он в одну строку */
+}
+#countries {
+  padding-top: 32px;   /* было 72px — уменьшили верхний отступ */
+}
+
+.countries-card {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 640px) {
+  .countries-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+}
+
+#countries .region-accordion {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 6px 0;
+  /* box-shadow и margin-bottom — убрать */
+}
+
+/* ===== Аккордеон на главной странице (конец) ===== */
+
+#tours {
+  padding: 48px 0;          /* отступ секции от соседей */
+}
+
+.tours-card {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ============== Страница future_tours (начало) ================ */
+.tours-page {
+  padding: 48px 0;
+}
+
+.tours-page .card-grid {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+/* ============== Страница future_tours (конец) ================ */
