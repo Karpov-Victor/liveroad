@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+﻿baseURL = "https://karpov-victor.github.io/liveroad/"
 locale = 'en-us'
 title = 'LiveRoad project'
 # theme = 'ananke'
