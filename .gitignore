@@ -1,0 +1,15 @@
+﻿# Результат сборки Hugo (не нужен в Git, если собираете в docs)
+public/
+
+# Кэш и временные файлы Hugo
+resources/_gen/
+.hugo_build.lock
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Файлы редакторов
+.vscode/
+.idea/
+*.swp

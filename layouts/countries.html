@@ -1,0 +1,187 @@
+﻿{{ define "main" }}
+
+<!-- ===== ЗАГОЛОВОК ===== -->
+<section class="page-hero countries-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Content }}</p>
+  </div>
+</section>
+
+<!-- ===== КАТАЛОГ СТРАН ===== -->
+<main class="countries-page">
+  <div class="container">
+
+    {{ $postsSection := site.GetPage "/posts" }}
+
+    {{ with $postsSection }}
+      {{ $regions := .Sections }}
+
+      {{ if $regions }}
+
+<!-- Табы регионов -->
+<div class="countries-tabs" role="tablist" aria-label="Регионы">
+  {{ range $i, $region := $regions }}
+    {{ $key := path.Base $region.File.Dir }}
+    <button
+      class="countries-tab{{ if eq $i 0 }} active{{ end }}"
+      id="tab-{{ $key }}"
+      data-region="{{ $key }}"
+      role="tab"
+      aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+      aria-controls="panel-{{ $key }}"
+      tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}">
+      {{ $region.Title }}
+    </button>
+  {{ end }}
+</div>
+
+<!-- Панели регионов -->
+<div class="countries-panels">
+  {{ range $i, $region := $regions }}
+    {{ $key := path.Base $region.File.Dir }}
+    <div
+      class="countries-panel{{ if eq $i 0 }} active{{ end }}"
+      id="panel-{{ $key }}"
+      data-region="{{ $key }}"
+      role="tabpanel"
+      aria-labelledby="tab-{{ $key }}"
+      {{ if ne $i 0 }}hidden{{ end }}>
+
+      {{ $countries := $region.Sections }}
+      {{ if $countries }}
+
+<div class="countries-carousel-wrapper">
+  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
+<div class="countries-carousel-viewport">
+  {{ range $countries }}
+    <a href="{{ .RelPermalink }}" class="country-card">
+<div class="country-card-img">
+        {{ with .Resources.GetMatch "cover.*" }}
+          <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
+        {{ else }}
+          <div class="country-card-placeholder">
+            <span>{{ .Title }}</span>
+          </div>
+        {{ end }}
+      </div>
+      <div class="country-card-body">
+        <span class="country-card-region">
+	  {{ with .Params.region_label }}{{ . }}{{ else }}{{ $region.Title }}{{ end }}
+	</span>
+        <h3>{{ .Title }}</h3>
+        {{ with .Description }}
+          <p>{{ . }}</p>
+        {{ else }}
+          <p>{{ len .Pages }} {{ if eq (len .Pages) 1 }}статья{{ else if lt (len .Pages) 5 }}статьи{{ else }}статей{{ end }}</p>
+        {{ end }}
+      </div>
+    </a>
+  {{ end }}
+</div>
+  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
+</div>
+
+      {{ else }}
+        <p class="countries-empty">В этом регионе пока нет стран.</p>
+      {{ end }}
+    </div>
+  {{ end }}
+</div>
+
+      {{ else }}
+        <p>Разделы регионов не найдены. Убедитесь, что в content/posts/ есть папки с _index.md.</p>
+      {{ end }}
+    {{ else }}
+      <p>Раздел /posts/ не найден.</p>
+    {{ end }}
+
+  </div>
+</main>
+
+{{ end }}
+
+{{ define "scripts" }}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const tabs = document.querySelectorAll('.countries-tab');
+  const panels = document.querySelectorAll('.countries-panel');
+
+  // Функция для инициализации одной карусели
+  function initCarousel(wrapper) {
+    const viewport = wrapper.querySelector('.countries-carousel-viewport');
+    const prevBtn = wrapper.querySelector('.carousel-arrow-prev');
+    const nextBtn = wrapper.querySelector('.carousel-arrow-next');
+
+    if (!viewport || !prevBtn || !nextBtn) return;
+    if (wrapper.dataset.carouselInit === 'true') return; // уже инициализирована
+    wrapper.dataset.carouselInit = 'true';
+
+    const getStep = () => {
+      const card = viewport.querySelector('.country-card');
+      if (!card) return 300;
+      const gap = parseFloat(getComputedStyle(viewport).gap) || 0;
+      return card.offsetWidth + gap;
+    };
+
+    const updateArrows = () => {
+      const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+      prevBtn.disabled = viewport.scrollLeft <= 0;
+      nextBtn.disabled = viewport.scrollLeft >= maxScroll - 1;
+    };
+
+    prevBtn.addEventListener('click', () => {
+      viewport.scrollBy({ left: -getStep(), behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', () => {
+      viewport.scrollBy({ left: getStep(), behavior: 'smooth' });
+    });
+
+    viewport.addEventListener('scroll', updateArrows);
+    window.addEventListener('resize', updateArrows);
+    updateArrows();
+  }
+
+  // Инициализируем все карусели (они могут быть скрыты, но обработчики привяжутся)
+  document.querySelectorAll('.countries-carousel-wrapper').forEach(initCarousel);
+
+  // При переключении таба — пересчитываем состояние стрелок для активной панели
+  tabs.forEach(tab => {
+    tab.addEventListener('click', function() {
+      const region = this.dataset.region;
+
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+        t.setAttribute('tabindex', '-1');
+      });
+      this.classList.add('active');
+      this.setAttribute('aria-selected', 'true');
+      this.setAttribute('tabindex', '0');
+
+      panels.forEach(p => {
+        if (p.dataset.region === region) {
+          p.classList.add('active');
+          p.hidden = false;
+        } else {
+          p.classList.remove('active');
+          p.hidden = true;
+        }
+      });
+
+      // Пересчитываем стрелки для только что показанной панели
+      const activePanel = document.querySelector(`.countries-panel[data-region="${region}"]`);
+      if (activePanel) {
+        const wrapper = activePanel.querySelector('.countries-carousel-wrapper');
+        if (wrapper) {
+          // Сбрасываем флаг, чтобы initCarousel пересоздал обработчики заново
+          wrapper.dataset.carouselInit = 'false';
+          initCarousel(wrapper);
+        }
+      }
+    });
+  });
+});
+</script>
+{{ end }}

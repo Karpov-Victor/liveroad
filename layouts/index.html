@@ -1,0 +1,449 @@
+﻿{{ define "main" }}
+
+<!-- ===== КАРУСЕЛЬ-МЕНЮ ===== -->
+<div class="carousel" id="top">
+  <div class="slide active" style="background-image:url('/images/slides/about.jpg')">
+    <a href="#about">
+      <span class="kicker">LiveRoad</span>
+      <h1>27 стран за 14 лет</h1>
+      <p>Статьи, советы и впечатления — без прикрас и стоковых открыток.</p>
+      <span class="cta">Познакомиться →</span>
+    </a>
+  </div>
+
+  <div class="slide" style="background-image:url('/images/slides/gallery.jpg')">
+    <a href="gallery/index.html">
+      <span class="kicker">Галерея</span>
+      <h2>Мир моими глазами</h2>
+      <p>Фотографии из поездок — без фильтров и постановки.</p>
+      <span class="cta">Смотреть фото →</span>
+    </a>
+  </div>
+
+  <div class="slide" style="background-image:url('/images/slides/tours.jpg')">
+    <a href="#tours">
+      <span class="kicker">Туры</span>
+      <h2>Куда едем дальше</h2>
+      <p>Хотите присоединиться? Смотрите даты и маршруты ближайших поездок.</p>
+      <span class="cta">Смотреть туры →</span>
+    </a>
+  </div>
+
+  <div class="slide" style="background-image:url('/images/slides/countries.jpg')">
+    <a href="/countries/">
+      <span class="kicker">Направления</span>
+      <h2>27 стран — выбирайте</h2>
+      <p>Гайды и подборки достопримечательностей по каждой стране.</p>
+      <span class="cta">Открыть страны →</span>
+    </a>
+  </div>
+
+  <div class="slide" style="background-image:url('/images/slides/articles.jpg')">
+    <a href="#fresh">
+      <span class="kicker">Блог</span>
+      <h2>Что почитать перед поездкой</h2>
+      <p>Маршруты, бюджеты, логистика — проверено лично.</p>
+      <span class="cta">Читать статьи →</span>
+    </a>
+  </div>
+
+  <button class="arrow prev" aria-label="Назад">‹</button>
+  <button class="arrow next" aria-label="Вперёд">›</button>
+  <div class="dots"></div>
+</div>
+
+
+<!-- ===== СВЕЖЕЕ ===== -->
+<section id="fresh">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Свежее в блоге</h2>
+        <p class="section-subtitle">Что было в последних поездках</p>
+      </div>
+      <a href="#" class="section-link">Все записи →</a>
+    </div>
+    <div class="card-grid">
+      <a href="#" class="card">
+        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?hiking,trail" alt="Поход"></div>
+        <div class="card-body">
+          <span class="card-tag">12 ноября 2026</span>
+          <h3>Как я прошёл 80 км по Ликийской тропе</h3>
+          <p>Маршрут, ночёвки, вода и советы по логистике — без романтики.</p>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?street,food,istanbul" alt="Еда"></div>
+        <div class="card-body">
+          <span class="card-tag">28 октября 2026</span>
+          <h3>Уличная еда Стамбула: что пробовать</h3>
+          <p>От симита до кокореча — топ-7 точек, проверенных лично.</p>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?train,journey" alt="Поезд"></div>
+        <div class="card-body">
+          <span class="card-tag">5 октября 2026</span>
+          <h3>Ночной поезд Тбилиси — Ереван: как это</h3>
+          <p>Плюсы, минусы и почему это лучше автобуса.</p>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?budget,travel,notebook" alt="Бюджет"></div>
+        <div class="card-body">
+          <span class="card-tag">20 сентября 2026</span>
+          <h3>Сколько стоит месяц в Тбилиси</h3>
+          <p>Жильё, еда, транспорт — реальные цифры из личного опыта.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОБО МНЕ ===== -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-card">
+      <div class="about-photo">
+        <img src="images/common/about.jpg" alt="Виктор, автор блога LiveRoad">
+      </div>
+      <div class="about-content">
+        <span class="about-kicker">Автор</span>
+	<h2>Виктор Карпов</h2>
+	<p class="about-role">Путешествую сам и вожу других</p>
+        <p class="about-quote">Разрабатываю и организую авторские туры: маршрут собираю сам — логистика, транспорт, жильё, локации — и еду с группой от начала до конца. А в блоге делюсь статьями, впечатлениями и гайдами со своих поездок.</p>
+        <div class="about-stats">
+          <div><div class="stat-number">27</div><div class="stat-label">стран</div></div>
+          <div><div class="stat-number">14</div><div class="stat-label">лет в пути</div></div>
+          <div><div class="stat-number">40+</div><div class="stat-label">отчётов</div></div>
+        </div>
+		<div class="about-actions">
+		  <a href="#tours" class="about-btn">Будущие поездки →</a>
+		  <a href="about/index.html" class="about-btn">Обо мне →</a>
+		</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== СТРАНЫ ===== -->
+<section class="alt-bg" id="countries">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Страны</h2>
+        <p class="section-subtitle">27 направлений — выбирайте регион</p>
+      </div>
+      <a href="/countries/" class="section-link">Все страны →</a>
+    </div>
+
+<!-- Табы регионов -->
+    <div class="region-tabs" role="tablist" aria-label="Регионы мира">
+      <button class="region-tab active" id="tab-cis" data-region="cis" role="tab" aria-selected="true" aria-controls="panel-cis" tabindex="0">СНГ</button>
+      <button class="region-tab" id="tab-caucasus" data-region="caucasus" role="tab" aria-selected="false" aria-controls="panel-caucasus" tabindex="-1">Кавказ</button>
+      <button class="region-tab" id="tab-central-asia" data-region="central-asia" role="tab" aria-selected="false" aria-controls="panel-central-asia" tabindex="-1">Средняя Азия</button>
+      <button class="region-tab" id="tab-europe" data-region="europe" role="tab" aria-selected="false" aria-controls="panel-europe" tabindex="-1">Европа</button>
+      <button class="region-tab" id="tab-asia" data-region="asia" role="tab" aria-selected="false" aria-controls="panel-asia" tabindex="-1">Азия</button>
+      <button class="region-tab" id="tab-other" data-region="other" role="tab" aria-selected="false" aria-controls="panel-other" tabindex="-1">Другие</button>
+    </div>
+
+    <!-- Панели регионов -->
+    <div class="region-panels">
+
+      <!-- СНГ -->
+      <div class="region-panel active" id="panel-cis" data-region="cis" role="tabpanel" aria-labelledby="tab-cis">
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/blr-cover.jpg" alt="Беларусь"></div>
+            <div class="card-body">
+              <span class="card-tag">СНГ</span>
+              <h3>Беларусь</h3>
+              <p>Минск, Мир и Несвиж — архитектура и леса в центре Европы.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/rus-cover.jpg" alt="Россия"></div>
+            <div class="card-body">
+              <span class="card-tag">СНГ</span>
+              <h3>Россия</h3>
+              <p>Москва, Петербург и Байкал — страна, которую нельзя объехать за раз.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/ukr-cover.jpg" alt="Украина"></div>
+            <div class="card-body">
+              <span class="card-tag">СНГ</span>
+              <h3>Украина</h3>
+              <p>Киев, Львов и Карпаты — история и горы рядом.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/dag-cover.jpg" alt="Дагестан"></div>
+            <div class="card-body">
+              <span class="card-tag">СНГ</span>
+              <h3>Дагестан</h3>
+              <p>Сулакский каньон, Дербент и горные аулы — Кавказ, но не тот, что ждёшь.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/kar-cover.jpg" alt="Карелия"></div>
+            <div class="card-body">
+              <span class="card-tag">СНГ</span>
+              <h3>Карелия</h3>
+              <p>Ладога, Кижи и леса с озёрами — север без людей.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Кавказ -->
+      <div class="region-panel" id="panel-caucasus" data-region="caucasus" role="tabpanel" aria-labelledby="tab-caucasus" hidden>
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/arm-cover.jpg" alt="Армения"></div>
+            <div class="card-body">
+              <span class="card-tag">Кавказ</span>
+              <h3>Армения</h3>
+              <p>Монастыри, озеро Севан и винные маршруты Арени.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/aze-cover.jpg" alt="Азербайджан"></div>
+            <div class="card-body">
+              <span class="card-tag">Кавказ</span>
+              <h3>Азербайджан</h3>
+              <p>Баку, грязевые вулканы и Шеки — страна огней.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/geo-cover.jpg" alt="Грузия"></div>
+            <div class="card-body">
+              <span class="card-tag">Кавказ</span>
+              <h3>Грузия</h3>
+              <p>Тбилиси, Казбеги и Кахетия — маршрут на 7 дней.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Средняя Азия -->
+      <div class="region-panel" id="panel-central-asia" data-region="central-asia" role="tabpanel" aria-labelledby="tab-central-asia" hidden>
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?tajikistan,pamir" alt="Таджикистан"></div>
+            <div class="card-body">
+              <span class="card-tag">Средняя Азия</span>
+              <h3>Таджикистан</h3>
+              <p>Памирский тракт, Искандеркуль и Фанские горы.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?uzbekistan,samarkand" alt="Узбекистан"></div>
+            <div class="card-body">
+              <span class="card-tag">Средняя Азия</span>
+              <h3>Узбекистан</h3>
+              <p>Самарканд, Бухара, Хива — Шёлковый путь во всей красе.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Европа -->
+      <div class="region-panel" id="panel-europe" data-region="europe" role="tabpanel" aria-labelledby="tab-europe" hidden>
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?montenegro,kotor" alt="Черногория"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Черногория</h3>
+              <p>Котор, Будва и Дурмитор — Adriatic без толп.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?germany,berlin" alt="Германия"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Германия</h3>
+              <p>Берлин, Бавария и Рейн — история и порядок.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?poland,krakow" alt="Польша"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Польша</h3>
+              <p>Краков, Вроцлав и Гданьск — готика и уют.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?italy,rome" alt="Италия"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Италия</h3>
+              <p>Рим, Флоренция, Венеция — классический маршрут.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?czech,prague" alt="Чехия"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Чехия</h3>
+              <p>Прага, Чески-Крумлов и пиво — сказка в камне.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?malta,valletta" alt="Мальта"></div>
+            <div class="card-body">
+              <span class="card-tag">Европа</span>
+              <h3>Мальта</h3>
+              <p>Валлетта, Голубая лагуна и дайвинг у Гоцо.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Азия -->
+      <div class="region-panel" id="panel-asia" data-region="asia" role="tabpanel" aria-labelledby="tab-asia" hidden>
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?india,tajmahal" alt="Индия"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия</span>
+              <h3>Индия</h3>
+              <p>Тадж-Махал, Раджастан и Гоа — страна контрастов.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?vietnam,hanoi" alt="Вьетнам"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия</span>
+              <h3>Вьетнам</h3>
+              <p>Ханой, Халонг и Хойан — рисовые террасы и фонарики.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?thailand,bangkok" alt="Таиланд"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия</span>
+              <h3>Таиланд</h3>
+              <p>Бангкок, Чиангмай и острова — от храмов до пляжей.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="images/countries/kor-cover.jpg" alt="Южная Корея"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия</span>
+              <h3>Южная Корея</h3>
+              <p>Сеул, Кёнджу и Чеджу — технологии и традиции рядом.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?malaysia,kualalumpur" alt="Малайзия"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия</span>
+              <h3>Малайзия</h3>
+              <p>Петронас, чайные плантации и джунгли Борнео.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?cyprus,limassol" alt="Кипр"></div>
+            <div class="card-body">
+              <span class="card-tag">Азия / Европа</span>
+              <h3>Кипр</h3>
+              <p>Лимассол, Пафос и античные руины у моря.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Другие -->
+      <div class="region-panel" id="panel-other" data-region="other" role="tabpanel" aria-labelledby="tab-other" hidden>
+        <div class="card-grid">
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?egypt,pyramids" alt="Египет"></div>
+            <div class="card-body">
+              <span class="card-tag">Африка</span>
+              <h3>Египет</h3>
+              <p>Пирамиды, Луксор и Красное море — история и дайвинг.</p>
+            </div>
+          </a>
+          <a href="#" class="card">
+            <div class="card-img"><img src="https://source.unsplash.com/random/600x400?cuba,havana" alt="Куба"></div>
+            <div class="card-body">
+              <span class="card-tag">Карибы</span>
+              <h3>Куба</h3>
+              <p>Гавана, Варадеро и ретро-автомобили — время остановилось.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="region-footer">
+      <a href="/countries/" class="btn-all-countries">Все страны →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ТУРЫ ===== -->
+<section id="tours">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Будущие путешествия</h2>
+        <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
+      </div>
+      <a href="#" class="section-link">Все туры →</a>
+    </div>
+    <div class="card-grid">
+      <div class="tour-card">
+        <div>
+          <h3>🇰🇿 Казахстан · Апрель 2027</h3>
+          <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
+        </div>
+        <a href="#" class="btn-small">Подробнее →</a>
+      </div>
+      <div class="tour-card">
+        <div>
+          <h3>🇲🇦 Марокко · Сентябрь 2027</h3>
+          <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
+        </div>
+        <a href="#" class="btn-small">Подробнее →</a>
+      </div>
+      <div class="tour-card">
+        <div>
+          <h3>🇯🇵 Япония · Ноябрь 2027</h3>
+          <p>Токио, Киото, Осака. Сезон момидзи.</p>
+        </div>
+        <a href="#" class="btn-small">Подробнее →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ГАЛЕРЕЯ ===== -->
+<section class="alt-bg" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Галерея</h2>
+        <p class="section-subtitle">Фотографии из поездок</p>
+      </div>
+      <a href="gallery/index.html" class="section-link">Все фото →</a>
+    </div>
+    <div class="gallery-preview">
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Минск, Беларусь" loading="lazy"></a>
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Казбеги, Грузия" loading="lazy"></a>
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Памирский тракт, Таджикистан" loading="lazy"></a>
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Рим, Италия" loading="lazy"></a>
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Тадж-Махал, Индия" loading="lazy"></a>
+      <a href="gallery/index.html"><img src="gallery/images/gallery/placeholder.jpg" alt="Гавана, Куба" loading="lazy"></a>
+    </div>
+</section>
+
+{{ end }}
+
+{{ define "scripts" }}
+<script src="/js/script.js" defer></script>
+{{ end }}
