@@ -238,7 +238,7 @@
     color: #9ca3af; margin-bottom: 8px;
   }
 
-  /* ===== Свежее ===== */
+  /* ===== Статьи ===== */
   #fresh { padding: 60px 0; }
 
 /* ===== Обо мне — карточка автора ===== */
@@ -1356,4 +1356,47 @@ font-size: clamp(35px, 6.7vw, 71px);
   .carousel-arrow {
     display: none;
   }
+}
+
+/* ===== конец стилей Страница /countries/ ===== */
+
+
+/* ===== начало стилей Страница /posts/ ===== */
+
+.tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tag-filter {
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.tag-filter:hover {
+  border-color: #e76f51;
+  color: #e76f51;
+}
+
+.tag-filter.active {
+  background: #e76f51;
+  border-color: #e76f51;
+  color: #fff;
+}
+
+.post-tags {
+  margin-top: 8px;
+}
+
+.post-tag {
+  font-size: 0.8rem;
+  color: #888;
+  margin-right: 8px;
 }

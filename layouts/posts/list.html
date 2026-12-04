@@ -1,0 +1,81 @@
+﻿{{ define "main" }}
+
+<section class="posts-list">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h1 class="section-title">{{ .Title }}</h1>
+        <p class="section-subtitle">Все статьи блога</p>
+      </div>
+    </div>
+
+    <!-- Кнопки фильтрации по тегам -->
+    <div class="tag-filters" id="tagFilters">
+      <button class="tag-filter active" data-tag="">Все</button>
+      {{ range .Site.Taxonomies.tags.ByCount }}
+        <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">
+          {{ .Page.Title }} ({{ .Count }})
+        </button>
+      {{ end }}
+    </div>
+
+    <!-- Сетка карточек -->
+    <div class="card-grid" id="postsGrid">
+      {{ range .Pages }}
+        <a href="{{ .RelPermalink }}" class="card post-card"
+           data-tags="{{ range .Params.tags }}{{ . | urlize }} {{ end }}">
+          {{ with .Params.cover }}
+            <div class="card-img"><img src="{{ . | relURL }}" alt="{{ $.Title }}"></div>
+          {{ end }}
+          <div class="card-body">
+            {{ if .Date }}
+              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
+            {{ end }}
+            <h3>{{ .Title }}</h3>
+            {{ with .Summary }}
+              <p>{{ . | plainify | truncate 120 }}</p>
+            {{ end }}
+            <div class="post-tags">
+              {{ range .Params.tags }}
+                <span class="post-tag">#{{ . }}</span>
+              {{ end }}
+            </div>
+          </div>
+        </a>
+      {{ else }}
+        <p>Пока нет статей.</p>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('.tag-filter');
+  const cards = document.querySelectorAll('.post-card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      // 1. Убираем активный класс у всех кнопок, добавляем нажатой
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+
+      const selectedTag = this.getAttribute('data-tag');
+
+      // 2. Показываем/скрываем карточки
+      cards.forEach(card => {
+        const cardTags = card.getAttribute('data-tags').split(' ').filter(Boolean);
+        
+        // Если выбрано "Все" (пустой тег) или тег карточки совпадает с выбранным
+        if (selectedTag === '' || cardTags.includes(selectedTag)) {
+          card.style.display = ''; // Показать
+        } else {
+          card.style.display = 'none'; // Скрыть
+        }
+      });
+    });
+  });
+});
+</script>
+
+{{ end }}

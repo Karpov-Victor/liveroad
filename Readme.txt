@@ -1,5 +1,6 @@
 http://localhost:1313
 http://localhost:1313/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/
+http://localhost:1313/liveroad/
 
 hugo --destination docs	собирает сайт и кладёт результат в docs
 

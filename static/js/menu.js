@@ -1,18 +1,18 @@
 (function () {
-  const base = document.querySelector('meta[name="base"]')?.content || '';
+  const base = '/liveroad/';
 
   const headerHTML = `
-    <a class="logo" href="${base}index.html">LiveRoad<span> авторские путешествия по миру</span></a>
+    <a class="logo" href="${base}">LiveRoad<span> авторские путешествия по миру</span></a>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
       <span></span><span></span><span></span>
     </button>
     <nav id="mainNav">
       <ul>
-<li><a href="${base}countries/">Страны</a></li>
-        <li><a href="${base}index.html#fresh">Свежее</a></li>
-        <li><a href="${base}index.html#tours">Туры</a></li>
-        <li><a href="${base}gallery/index.html">Галерея</a></li>
-       <li><a href="${base}about/index.html">Обо мне</a></li>
+        <li><a href="${base}countries/">Страны</a></li>
+        <li><a href="${base}posts/">Статьи</a></li
+        <li><a href="${base}#tours">Туры</a></li>
+        <li><a href="${base}gallery/">Галерея</a></li>
+        <li><a href="${base}about/">Обо мне</a></li>
       </ul>
     </nav>
   `;
@@ -39,23 +39,23 @@
     });
   });
 
-  // Авто-подсветка активного пункта по URL
+  // Авто-подсветка активного пункта
   const currentPath = window.location.pathname;
   nav.querySelectorAll('a').forEach(a => {
     let href = a.getAttribute('href');
     if (!href) return;
 
-    // Убираем ведущие ./ ../ и /, чтобы остался чистый путь
-    const cleanHref = href
-      .replace(/^\.\//, '')     // убираем "./"
-      .replace(/^\.\.\//, '')   // убираем "../"
-      .replace(/^\//, '');      // убираем "/"
+    const pathOnly = href.split('#')[0];
+    if (!pathOnly || pathOnly === base) return;
 
-    // Сравниваем: заканчивается ли текущий URL на этот чистый путь
+    let cleanHref = pathOnly.startsWith(base)
+      ? pathOnly.slice(base.length)
+      : pathOnly.replace(/^\//, '');
+
+    cleanHref = cleanHref.replace(/^\.\//, '').replace(/^\.\.\//, '');
+
     if (cleanHref && currentPath.endsWith(cleanHref)) {
       a.setAttribute('aria-current', 'page');
     }
   });
-
-
 })();
