@@ -19,75 +19,77 @@
 
       {{ if $regions }}
 
-<!-- Табы регионов -->
-<div class="countries-tabs" role="tablist" aria-label="Регионы">
-  {{ range $i, $region := $regions }}
-    {{ $key := path.Base $region.File.Dir }}
-    <button
-      class="countries-tab{{ if eq $i 0 }} active{{ end }}"
-      id="tab-{{ $key }}"
-      data-region="{{ $key }}"
-      role="tab"
-      aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
-      aria-controls="panel-{{ $key }}"
-      tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}">
-      {{ $region.Title }}
-    </button>
-  {{ end }}
-</div>
+        <!-- Табы регионов -->
+        <div class="countries-tabs" role="tablist" aria-label="Регионы">
+          {{ range $i, $region := $regions }}
+            {{ $key := path.Base $region.File.Dir }}
+            <button
+              class="countries-tab{{ if eq $i 0 }} active{{ end }}"
+              id="tab-{{ $key }}"
+              data-region="{{ $key }}"
+              role="tab"
+              aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+              aria-controls="panel-{{ $key }}"
+              tabindex="{{ if eq $i 0 }}0{{ else }}-1{{ end }}">
+              {{ $region.Title }}
+            </button>
+          {{ end }}
+        </div>
 
-<!-- Панели регионов -->
-<div class="countries-panels">
-  {{ range $i, $region := $regions }}
-    {{ $key := path.Base $region.File.Dir }}
-    <div
-      class="countries-panel{{ if eq $i 0 }} active{{ end }}"
-      id="panel-{{ $key }}"
-      data-region="{{ $key }}"
-      role="tabpanel"
-      aria-labelledby="tab-{{ $key }}"
-      {{ if ne $i 0 }}hidden{{ end }}>
+        <!-- Панели регионов -->
+        <div class="countries-panels">
+          {{ range $i, $region := $regions }}
+            {{ $key := path.Base $region.File.Dir }}
+            <div
+              class="countries-panel{{ if eq $i 0 }} active{{ end }}"
+              id="panel-{{ $key }}"
+              data-region="{{ $key }}"
+              role="tabpanel"
+              aria-labelledby="tab-{{ $key }}"
+              {{ if ne $i 0 }}hidden{{ end }}>
 
-      {{ $countries := $region.Sections }}
-      {{ if $countries }}
+              {{ $countries := $region.Sections }}
+              {{ if $countries }}
 
-<div class="countries-carousel-wrapper">
-  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
-<div class="countries-carousel-viewport">
-  {{ range $countries }}
-    <a href="{{ .RelPermalink }}" class="country-card">
-<div class="country-card-img">
-        {{ with .Resources.GetMatch "cover.*" }}
-          <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
-        {{ else }}
-          <div class="country-card-placeholder">
-            <span>{{ .Title }}</span>
-          </div>
-        {{ end }}
-      </div>
-      <div class="country-card-body">
-        <span class="country-card-region">
-	  {{ with .Params.region_label }}{{ . }}{{ else }}{{ $region.Title }}{{ end }}
-	</span>
-        <h3>{{ .Title }}</h3>
-        {{ with .Description }}
-          <p>{{ . }}</p>
-        {{ else }}
-          <p>{{ len .Pages }} {{ if eq (len .Pages) 1 }}статья{{ else if lt (len .Pages) 5 }}статьи{{ else }}статей{{ end }}</p>
-        {{ end }}
-      </div>
-    </a>
-  {{ end }}
-</div>
-  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
-</div>
+                <div class="countries-carousel-wrapper">
+                  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
+                  
+                  <div class="countries-carousel-viewport">
+                    {{ range $countries }}
+                      <a href="{{ .RelPermalink }}" class="country-card">
+                        <div class="country-card-img">
+                          {{ with .Resources.GetMatch "cover.*" }}
+                            <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
+                          {{ else }}
+                            <div class="country-card-placeholder">
+                              <span>{{ .Title }}</span>
+                            </div>
+                          {{ end }}
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            {{ with .Params.region_label }}{{ . }}{{ else }}{{ $region.Title }}{{ end }}
+                          </span>
+                          <h3>{{ .Title }}</h3>
+                          {{ with .Description }}
+                            <p>{{ . }}</p>
+                          {{ else }}
+                            <p>{{ len .Pages }} {{ if eq (len .Pages) 1 }}статья{{ else if lt (len .Pages) 5 }}статьи{{ else }}статей{{ end }}</p>
+                          {{ end }}
+                        </div>
+                      </a>
+                    {{ end }}
+                  </div>
 
-      {{ else }}
-        <p class="countries-empty">В этом регионе пока нет стран.</p>
-      {{ end }}
-    </div>
-  {{ end }}
-</div>
+                  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
+                </div>
+
+              {{ else }}
+                <p class="countries-empty">В этом регионе пока нет стран.</p>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
 
       {{ else }}
         <p>Разделы регионов не найдены. Убедитесь, что в content/posts/ есть папки с _index.md.</p>
