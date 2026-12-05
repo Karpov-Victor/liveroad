@@ -1,6 +1,6 @@
 (function () {
   // Жестко задаем корень сайта, чтобы исключить влияние старого baseURL
-  const base = '/'; 
+  const base = window.SITE_BASEURL || '/'; 
 
   const headerHTML = `
     <a class="logo" href="${base}">LiveRoad<span> авторские путешествия по миру</span></a>
