@@ -34,6 +34,7 @@
     transition: background .3s;
   }
   .slide a:hover { background: linear-gradient(180deg, transparent 25%, rgba(0,0,0,.88)); }
+
 .slide .kicker {
   font-size: clamp(18px, 1.8vw, 24px);
   font-weight: 800;

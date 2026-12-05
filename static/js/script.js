@@ -1,9 +1,13 @@
 (function () {
-  /* ===== Карусель ===== */
+
+
+  /* ===== начало Карусель ===== */
+
   const slides = document.querySelectorAll('.slide');
   const dotsBox = document.querySelector('.dots');
   const carousel = document.querySelector('.carousel');
   let current = 0, timer;
+  let carouselStarted = false;
 
   slides.forEach((_, i) => {
     const d = document.createElement('button');
@@ -22,13 +26,48 @@
     dots[current].classList.add('active');
     restart();
   }
+
+  // Таймер теперь запускается только если карусель уже инициализирована
   function restart() {
     clearInterval(timer);
-    timer = setInterval(() => goTo(current + 1), 6000);
+    if (carouselStarted) {
+      timer = setInterval(() => goTo(current + 1), 8000); // Увеличили до 8 секунд
+    }
+  }
+
+  // --- Логика предзагрузки ---
+  // 1. Берем URL первой картинки из инлайн-стиля первого слайда
+  const firstSlide = document.getElementById('first-slide');
+  if (firstSlide) {
+    const bgStyle = firstSlide.style.backgroundImage;
+    // Извлекаем чистый URL из строки url("...")
+    const firstImageUrl = bgStyle.slice(5, -2); 
+
+    const preloadFirstImage = new Image();
+    preloadFirstImage.src = firstImageUrl;
+
+    preloadFirstImage.onload = () => {
+      // Первая картинка загружена! Запускаем карусель
+      carouselStarted = true;
+      restart();
+
+      // 2. Асинхронно подгружаем остальные картинки
+      const lazySlides = document.querySelectorAll('.slide[data-background]');
+      lazySlides.forEach((slide) => {
+        const bgUrl = slide.getAttribute('data-background');
+        const img = new Image();
+        img.src = bgUrl;
+        img.onload = () => {
+          slide.style.backgroundImage = `url('${bgUrl}')`;
+          slide.removeAttribute('data-background');
+        };
+      });
+    };
   }
 
   document.querySelector('.next').addEventListener('click', () => goTo(current + 1));
   document.querySelector('.prev').addEventListener('click', () => goTo(current - 1));
+  
   carousel.addEventListener('mouseenter', () => clearInterval(timer));
   carousel.addEventListener('mouseleave', restart);
 
@@ -39,7 +78,10 @@
     if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
   }, { passive: true });
 
-  restart();
+  // Убрали вызов restart() отсюда, так как он теперь вызывается после загрузки первой картинки
+
+  /* ===== конец Карусель ===== */
+
 
   /* ===== Шапка при скролле ===== */
   const header = document.getElementById('siteHeader');
@@ -86,6 +128,11 @@
       }
     });
   });
+
+
+
+
+
 
   /* ===== Аккордеон регионов ===== */
   document.querySelectorAll('.region-header').forEach(function (header) {

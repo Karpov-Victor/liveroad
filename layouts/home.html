@@ -2,7 +2,8 @@
 
 <!-- ===== КАРУСЕЛЬ-МЕНЮ ===== -->
 <div class="carousel" id="top">
-  <div class="slide active" style="background-image:url('{{ "images/slides/about.jpg" | relURL }}')">
+  <!-- Первый слайд с высоким приоритетом -->
+  <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.jpg" | relURL }}')">
     <a href="{{ "about/" | relURL }}">
       <span class="kicker">LiveRoad</span>
       <h1>27 стран за 14 лет</h1>
@@ -11,7 +12,8 @@
     </a>
   </div>
 
-  <div class="slide" style="background-image:url('{{ "images/slides/gallery.jpg" | relURL }}')">
+  <!-- Остальные слайды (картинки задаются через data-background) -->
+  <div class="slide" data-background="{{ "images/slides/gallery.jpg" | relURL }}">
     <a href="{{ "gallery/" | relURL }}">
       <span class="kicker">Галерея</span>
       <h2>Мир моими глазами</h2>
@@ -20,7 +22,7 @@
     </a>
   </div>
 
-  <div class="slide" style="background-image:url('{{ "images/slides/tours.jpg" | relURL }}')">
+  <div class="slide" data-background="{{ "images/slides/tours.jpg" | relURL }}">
     <a href="#tours">
       <span class="kicker">Туры</span>
       <h2>Куда едем дальше</h2>
@@ -29,7 +31,7 @@
     </a>
   </div>
 
-  <div class="slide" style="background-image:url('{{ "images/slides/countries.jpg" | relURL }}')">
+  <div class="slide" data-background="{{ "images/slides/countries.jpg" | relURL }}">
     <a href="{{ "countries/" | relURL }}">
       <span class="kicker">Направления</span>
       <h2>27 стран — выбирайте</h2>
@@ -38,7 +40,7 @@
     </a>
   </div>
 
-  <div class="slide" style="background-image:url('{{ "images/slides/articles.jpg" | relURL }}')">
+  <div class="slide" data-background="{{ "images/slides/articles.jpg" | relURL }}">
     <a href="#fresh">
       <span class="kicker">Блог</span>
       <h2>Что почитать перед поездкой</h2>
