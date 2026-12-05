@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Украина on LiveRoad project</title>
-		<link>https://karpov-victor.github.io/liveroad/posts/cis/ukraine/</link>
+		<link>https://liveroad.me/posts/cis/ukraine/</link>
 		<description>Recent content in Украина on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="https://karpov-victor.github.io/liveroad/posts/cis/ukraine/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://liveroad.me/posts/cis/ukraine/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

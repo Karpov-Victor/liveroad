@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>LiveRoad project</title>
-		<link>https://karpov-victor.github.io/liveroad/</link>
+		<link>https://liveroad.me/</link>
 		<description>Recent content on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://karpov-victor.github.io/liveroad/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://liveroad.me/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Грузия. Общая информация</title>
-				<link>https://karpov-victor.github.io/liveroad/posts/caucasus/georgia/geo-general/</link>
+				<link>https://liveroad.me/posts/caucasus/georgia/geo-general/</link>
 				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://karpov-victor.github.io/liveroad/posts/caucasus/georgia/geo-general/</guid>
+				<guid>https://liveroad.me/posts/caucasus/georgia/geo-general/</guid>
 				<description>&lt;p&gt;Не знаю как вы, а я вот очень люблю фильм &amp;ldquo;Матрица&amp;rdquo; братьев (или сестёр?) Вачовски. Тем, кто до сих пор не посмотрел этот фильм, настоятельно рекомендую к просмотру первую часть.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Мальта. Выйти из &#34;матрицы&#34;.</title>
-				<link>https://karpov-victor.github.io/liveroad/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</link>
+				<link>https://liveroad.me/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</link>
 				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://karpov-victor.github.io/liveroad/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</guid>
-				<description>&lt;p&gt;Не знаю как вы, а я вот очень люблю фильм &amp;ldquo;Матрица&amp;rdquo; братьев (или сестёр?) Вачовски. Тем, кто до сих пор не посмотрел этот фильм, настоятельно рекомендую к просмотру первую часть.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://karpov-victor.github.io/liveroad/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/trinity.png&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Кадр из к/ф &amp;#39;Матрица&amp;#39;&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Кадр из к/ф &amp;lsquo;Матрица&amp;rsquo;&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://liveroad.me/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</guid>
+				<description>&lt;p&gt;Не знаю как вы, а я вот очень люблю фильм &amp;ldquo;Матрица&amp;rdquo; братьев (или сестёр?) Вачовски. Тем, кто до сих пор не посмотрел этот фильм, настоятельно рекомендую к просмотру первую часть.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/trinity.png&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Кадр из к/ф &amp;#39;Матрица&amp;#39;&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Кадр из к/ф &amp;lsquo;Матрица&amp;rsquo;&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Галерея</title>
-				<link>https://karpov-victor.github.io/liveroad/gallery/</link>
+				<link>https://liveroad.me/gallery/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://karpov-victor.github.io/liveroad/gallery/</guid>
+				<guid>https://liveroad.me/gallery/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Обо мне</title>
-				<link>https://karpov-victor.github.io/liveroad/about/</link>
+				<link>https://liveroad.me/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://karpov-victor.github.io/liveroad/about/</guid>
+				<guid>https://liveroad.me/about/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Страны</title>
-				<link>https://karpov-victor.github.io/liveroad/countries/</link>
+				<link>https://liveroad.me/countries/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://karpov-victor.github.io/liveroad/countries/</guid>
+				<guid>https://liveroad.me/countries/</guid>
 				<description></description>
 			</item>
 	</channel>

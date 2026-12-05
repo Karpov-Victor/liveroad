@@ -13,3 +13,4 @@ hugo --destination docs --cleanDestinationDir --gc --minify
 чтобы docs полностью очищалась от старых файлов, вам нужно добавить ещЄ один флаг Ч --cleanDestinationDir
 
 hugo --destination docs --cleanDestinationDir --gc --baseURL "https://karpov-victor.github.io/liveroad/"
+hugo --destination docs --cleanDestinationDir --gc
