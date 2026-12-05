@@ -16,8 +16,11 @@
 
 {{ partial "footer.html" . }}
 
+<script> window.SITE_BASEURL = "{{ "/" | relURL }}"; </script>
 <script src="{{ "js/menu.js" | relURL }}" defer></script>
 {{ block "scripts" . }}{{ end }}
 
 </body>
 </html>
+
+

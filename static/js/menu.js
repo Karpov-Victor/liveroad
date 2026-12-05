@@ -1,5 +1,6 @@
 (function () {
-  const base = '/liveroad/';
+  // Жестко задаем корень сайта, чтобы исключить влияние старого baseURL
+  const base = '/'; 
 
   const headerHTML = `
     <a class="logo" href="${base}">LiveRoad<span> авторские путешествия по миру</span></a>
@@ -9,7 +10,7 @@
     <nav id="mainNav">
       <ul>
         <li><a href="${base}countries/">Страны</a></li>
-        <li><a href="${base}posts/">Статьи</a></li
+        <li><a href="${base}posts/">Статьи</a></li>
         <li><a href="${base}future_tours/">Туры</a></li>
         <li><a href="${base}gallery/">Галерея</a></li>
         <li><a href="${base}about/">Обо мне</a></li>
@@ -39,7 +40,7 @@
     });
   });
 
-  // Авто-подсветка активного пункта
+  // Авто-подсветка активного пункта меню
   const currentPath = window.location.pathname;
   nav.querySelectorAll('a').forEach(a => {
     let href = a.getAttribute('href');
@@ -48,12 +49,8 @@
     const pathOnly = href.split('#')[0];
     if (!pathOnly || pathOnly === base) return;
 
-    let cleanHref = pathOnly.startsWith(base)
-      ? pathOnly.slice(base.length)
-      : pathOnly.replace(/^\//, '');
-
-    cleanHref = cleanHref.replace(/^\.\//, '').replace(/^\.\.\//, '');
-
+    let cleanHref = pathOnly.replace(/^\//, '');
+    
     if (cleanHref && currentPath.endsWith(cleanHref)) {
       a.setAttribute('aria-current', 'page');
     }
