@@ -662,14 +662,14 @@ font-size: clamp(35px, 6.7vw, 71px);
   .lb-stage {
     position: relative;
     max-width: 92vw;
-    max-height: 88vh;
+    max-height: 96vh;
     display: flex;
     flex-direction: column;
     align-items: center;
   }
   .lb-img {
-    max-width: 92vw;
-    max-height: 78vh;
+    max-width: 98vw;
+    max-height: 88vh;
     width: auto;
     height: auto;
     object-fit: contain;
@@ -683,19 +683,20 @@ font-size: clamp(35px, 6.7vw, 71px);
     max-width: 720px;
     padding: 0 16px;
   }
-  .lb-country {
-    font-size: .75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    color: #ffb703;
-  }
-  .lb-place {
-    display: block;
-    font-size: clamp(18px, 2vw, 24px);
-    font-weight: 700;
-    margin: 4px 0 8px;
-  }
+.lb-country {
+  font-size: .95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ffb703;
+  margin-right: 6px;
+}
+.lb-place {
+  display: inline;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 700;
+  margin: 0;
+}
   .lb-desc {
     font-size: .95rem;
     color: #d1d5db;
