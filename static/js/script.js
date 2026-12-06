@@ -143,4 +143,53 @@
     });
   });
 
+(function () {
+  const grid = document.getElementById('gallery-mosaic');
+  if (!grid) return;
+
+  const COUNT = 6;
+
+  fetch('/gallery/manifest.json')
+    .then(res => res.json())
+    .then(data => {
+      for (let i = data.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [data[i], data[j]] = [data[j], data[i]];
+      }
+
+      const picked = data.slice(0, COUNT);
+
+      picked.forEach((item, i) => {
+        const a = document.createElement('a');
+        a.className = `mosaic-item mosaic-item-${i + 1}`;
+
+        // ИЗМЕНЕНО: ссылка с параметрами региона и страны
+        const params = new URLSearchParams({
+          region: item.region || '',
+          country: item.country || ''
+        });
+        a.href = `/gallery/?${params.toString()}`;
+
+        a.setAttribute('aria-label', item.place);
+
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = item.place;
+        img.loading = 'lazy';
+        img.width = 800;
+        img.height = 600;
+
+        const caption = document.createElement('span');
+        caption.className = 'mosaic-caption';
+        caption.textContent = `${item.country} · ${item.place}`;
+
+        a.appendChild(img);
+        a.appendChild(caption);
+        grid.appendChild(a);
+      });
+    })
+    .catch(err => console.warn('Gallery manifest load failed:', err));
+})();
+
+
 })();

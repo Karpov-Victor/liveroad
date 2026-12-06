@@ -1,309 +1,98 @@
-﻿{{ define "main" }} 
+﻿{{ define "main" }}
 
 <!-- ===== ЗАГОЛОВОК ===== -->
 <section class="page-hero">
   <div class="container">
-    <h1>Галерея</h1>
-    <p>На этой страничке вы можете увидеть фотографии, которые я сделал во время моих поездок.  Приятного просмотра.</p>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
   </div>
 </section>
 
-<!-- ===== ТАБЫ + ПАНЕЛИ ===== -->
+{{/* 1. Данные из JSON */}}
+{{ $allPhotos := hugo.Data.gallery }}
+{{ $sortedPhotos := sort $allPhotos "order" }}
+
+{{/* 2. Собираем уникальные регионы, страны и теги */}}
+{{ $regions := slice }}
+{{ $countries := slice }}
+{{ $tags := slice }}
+{{ $countryRegion := dict }}
+{{ range $sortedPhotos }}
+  {{ if .visible }}
+    {{ $regions = $regions | append .region }}
+    {{ $countries = $countries | append .country }}
+    {{ $countryRegion = merge $countryRegion (dict .country .region) }}
+    {{ range .tags }}
+      {{ $tags = $tags | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $uniqueRegions := $regions | uniq | sort }}
+{{ $uniqueCountries := $countries | uniq | sort }}
+{{ $uniqueTags := $tags | uniq | sort }}
+
 <main>
   <div class="container">
 
-    <div class="region-tabs" role="tablist" aria-label="Регионы мира">
-      <button class="region-tab active" id="tab-cis" data-region="cis" role="tab" aria-selected="true" aria-controls="panel-cis" tabindex="0">СНГ</button>
-      <button class="region-tab" id="tab-caucasus" data-region="caucasus" role="tab" aria-selected="false" aria-controls="panel-caucasus" tabindex="-1">Кавказ</button>
-      <button class="region-tab" id="tab-central-asia" data-region="central-asia" role="tab" aria-selected="false" aria-controls="panel-central-asia" tabindex="-1">Средняя Азия</button>
-      <button class="region-tab" id="tab-europe" data-region="europe" role="tab" aria-selected="false" aria-controls="panel-europe" tabindex="-1">Европа</button>
-      <button class="region-tab" id="tab-asia" data-region="asia" role="tab" aria-selected="false" aria-controls="panel-asia" tabindex="-1">Азия</button>
-      <button class="region-tab" id="tab-other" data-region="other" role="tab" aria-selected="false" aria-controls="panel-other" tabindex="-1">Другие</button>
+    <!-- ===== ФИЛЬТРЫ ===== -->
+    <div class="filters" id="gallery-filters">
+
+      <div class="filter-row" data-filter="region">
+        <span class="filter-label">Регион:</span>
+        <button class="chip active" data-value="">Все</button>
+        {{ range $uniqueRegions }}
+          <button class="chip" data-value="{{ . }}">{{ . }}</button>
+        {{ end }}
+      </div>
+
+      <div class="filter-row" data-filter="country">
+        <span class="filter-label">Страна:</span>
+        <button class="chip active" data-value="">Все</button>
+        {{ range $uniqueCountries }}
+          <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}">{{ . }}</button>
+        {{ end }}
+      </div>
+
+      <div class="filter-row" data-filter="tag">
+        <span class="filter-label">Тег:</span>
+        <button class="chip active" data-value="">Все</button>
+        {{ range $uniqueTags }}
+          <button class="chip" data-value="{{ . }}">{{ . }}</button>
+        {{ end }}
+      </div>
+
+      <button class="chip chip-reset" id="filter-reset">Сбросить</button>
     </div>
 
-    <div class="region-panels">
-
-      <!-- ===== СНГ ===== -->
-      <div class="region-panel active" id="panel-cis" data-region="cis" role="tabpanel" aria-labelledby="tab-cis">
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Беларусь" data-place="Минск"
-             data-desc="Прогулка по центру Минска: проспект Независимости, площадь Ленина и тихие дворы, где время будто остановилось.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Минск, Беларусь">
-            <div class="photo-info"><span class="photo-country">Беларусь</span><span class="photo-place">Минск</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Беларусь" data-place="Мирский замок"
-             data-desc="Мирский замок XVI века — один из немногих, который устоял в войнах. Утром здесь почти нет туристов.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Мирский замок, Беларусь">
-            <div class="photo-info"><span class="photo-country">Беларусь</span><span class="photo-place">Мирский замок</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Россия" data-place="Москва"
-             data-desc="Москва с высоты: деловой центр, Садовое кольцо и река — город, который не спит и не останавливается.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Москва, Россия">
-            <div class="photo-info"><span class="photo-country">Россия</span><span class="photo-place">Москва</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Россия" data-place="Байкал"
-             data-desc="Лёд Байкала в феврале — прозрачный, как стекло. По нему можно идти пешком и видеть дно на метры вниз.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Байкал, Россия">
-            <div class="photo-info"><span class="photo-country">Россия</span><span class="photo-place">Байкал</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Украина" data-place="Львов"
-             data-desc="Львов — город кофе и брусчатки. Здесь пьют кофе на ходу, слушают джаз во дворах и не спешат.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Львов, Украина">
-            <div class="photo-info"><span class="photo-country">Украина</span><span class="photo-place">Львов</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Дагестан" data-place="Сулакский каньон"
-             data-desc="Сулакский каньон — глубже, чем кажется. Бирюзовая вода и отвесные стены, к которым ведёт серпантин.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Сулакский каньон, Дагестан">
-            <div class="photo-info"><span class="photo-country">Дагестан</span><span class="photo-place">Сулакский каньон</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Дагестан" data-place="Дербент"
-             data-desc="Дербент — один из древнейших городов России. Крепость Нарын-Кала стоит здесь больше 1500 лет.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Дербент, Дагестан">
-            <div class="photo-info"><span class="photo-country">Дагестан</span><span class="photo-place">Дербент</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Карелия" data-place="Ладожские шхеры"
-             data-desc="Ладожские шхеры — скалы, вода и сосны. Летом здесь тихо, а зимой — снег по пояс и ни одного человека.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Ладожские шхеры, Карелия">
-            <div class="photo-info"><span class="photo-country">Карелия</span><span class="photo-place">Ладожские шхеры</span></div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- ===== КАВКАЗ ===== -->
-      <div class="region-panel" id="panel-caucasus" data-region="caucasus" role="tabpanel" aria-labelledby="tab-caucasus" hidden>
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Армения" data-place="Ереван"
-             data-desc="Ереван — розовый город из туфа. Кажется, что солнце здесь не заходит: оно просто становится мягче.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Ереван, Армения">
-            <div class="photo-info"><span class="photo-country">Армения</span><span class="photo-place">Ереван</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Армения" data-place="Озеро Севан"
-             data-desc="Севан — высокогорное озеро, которое местные называют морем. Вода холодная, небо огромное, ветер сильный.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Озеро Севан, Армения">
-            <div class="photo-info"><span class="photo-country">Армения</span><span class="photo-place">Озеро Севан</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Азербайджан" data-place="Баку"
-             data-desc="Баку — город, где старые крепостные стены соседствуют со стеклянными небоскрёбами. Ветер с Каспия не прекращается.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Баку, Азербайджан">
-            <div class="photo-info"><span class="photo-country">Азербайджан</span><span class="photo-place">Баку</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Азербайджан" data-place="Шеки"
-             data-desc="Шеки — город ремесленников. Здесь делают шёлк, пекут пахлаву и разговаривают на языке, которого больше нигде нет.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Шеки, Азербайджан">
-            <div class="photo-info"><span class="photo-country">Азербайджан</span><span class="photo-place">Шеки</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Грузия" data-place="Тбилиси"
-             data-desc="Тбилиси — город балконов и серных бань. Утром здесь пахнет кофе, вечером — вином и музыкой из открытых окон.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Тбилиси, Грузия">
-            <div class="photo-info"><span class="photo-country">Грузия</span><span class="photo-place">Тбилиси</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Грузия" data-place="Казбеги"
-             data-desc="Казбеги — край, где Кавказские горы кажутся ближе, чем есть. Церковь Гергети стоит на фоне Казбека, как на открытке.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Казбеги, Грузия">
-            <div class="photo-info"><span class="photo-country">Грузия</span><span class="photo-place">Казбеги</span></div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- ===== СРЕДНЯЯ АЗИЯ ===== -->
-      <div class="region-panel" id="panel-central-asia" data-region="central-asia" role="tabpanel" aria-labelledby="tab-central-asia" hidden>
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Таджикистан" data-place="Памирский тракт"
-             data-desc="Памирский тракт — одна из самых высокогорных дорог мира. Справа — обрыв, слева — скала, впереди — облака.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Памирский тракт, Таджикистан">
-            <div class="photo-info"><span class="photo-country">Таджикистан</span><span class="photo-place">Памирский тракт</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Таджикистан" data-place="Искандеркуль"
-             data-desc="Искандеркуль — озеро в горах Фан. Вода бирюзовая, воздух разрежённый, и с непривычки кружится голова.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Искандеркуль, Таджикистан">
-            <div class="photo-info"><span class="photo-country">Таджикистан</span><span class="photo-place">Искандеркуль</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Узбекистан" data-place="Самарканд"
-             data-desc="Самарканд — город Шёлкового пути. Регистан, мавзолеи и мозаика, которой больше 600 лет, а цвет всё ещё яркий.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Самарканд, Узбекистан">
-            <div class="photo-info"><span class="photo-country">Узбекистан</span><span class="photo-place">Самарканд</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Узбекистан" data-place="Бухара"
-             data-desc="Бухара — город, где время идёт медленно. Глиняные стены, купола базаров и чай на каждом углу.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Бухара, Узбекистан">
-            <div class="photo-info"><span class="photo-country">Узбекистан</span><span class="photo-place">Бухара</span></div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- ===== ЕВРОПА ===== -->
-      <div class="region-panel" id="panel-europe" data-region="europe" role="tabpanel" aria-labelledby="tab-europe" hidden>
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Черногория" data-place="Котор"
-             data-desc="Котор — город у подножия гор, у которого стены поднимаются прямо в небо. Сверху видно весь залив.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Котор, Черногория">
-            <div class="photo-info"><span class="photo-country">Черногория</span><span class="photo-place">Котор</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Германия" data-place="Берлин"
-             data-desc="Берлин — город, где история на каждом шагу. Стена, музеи, уличное искусство и лучший дёнер в Европе.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Берлин, Германия">
-            <div class="photo-info"><span class="photo-country">Германия</span><span class="photo-place">Берлин</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Польша" data-place="Краков"
-             data-desc="Краков — город, который почти не пострадал в войну. Старый город, Вавель и уютные дворы с кофейнями.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Краков, Польша">
-            <div class="photo-info"><span class="photo-country">Польша</span><span class="photo-place">Краков</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Италия" data-place="Рим"
-             data-desc="Рим — город, где античные руины стоят прямо посреди улицы. Кофе здесь пьют стоя, а обед длится два часа.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Рим, Италия">
-            <div class="photo-info"><span class="photo-country">Италия</span><span class="photo-place">Рим</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Чехия" data-place="Прага"
-             data-desc="Прага — город, который не нужно искать: он сам тебя находит. Карлов мост, Староместская площадь и пиво.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Прага, Чехия">
-            <div class="photo-info"><span class="photo-country">Чехия</span><span class="photo-place">Прага</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Мальта" data-place="Валлетта"
-             data-desc="Валлетта — столица размером с район. Всё в шаговой доступности, а море видно почти из любой точки.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Валлетта, Мальта">
-            <div class="photo-info"><span class="photo-country">Мальта</span><span class="photo-place">Валлетта</span></div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- ===== АЗИЯ ===== -->
-      <div class="region-panel" id="panel-asia" data-region="asia" role="tabpanel" aria-labelledby="tab-asia" hidden>
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Индия" data-place="Тадж-Махал"
-             data-desc="Тадж-Махал — место, куда приезжают все. И всё равно он оказывается больше и красивее, чем ожидаешь.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Тадж-Махал, Индия">
-            <div class="photo-info"><span class="photo-country">Индия</span><span class="photo-place">Тадж-Махал</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Вьетнам" data-place="Халонг"
-             data-desc="Бухта Халонг — тысячи известняковых скал в воде. Лучше всего смотреть с лодки на рассвете, когда туман.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Бухта Халонг, Вьетнам">
-            <div class="photo-info"><span class="photo-country">Вьетнам</span><span class="photo-place">Халонг</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Таиланд" data-place="Бангкок"
-             data-desc="Бангкок — город контрастов: храмы, небоскрёбы, уличная еда и вечное движение. Никогда не спит.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Бангкок, Таиланд">
-            <div class="photo-info"><span class="photo-country">Таиланд</span><span class="photo-place">Бангкок</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Южная Корея" data-place="Сеул"
-             data-desc="Сеул — город, где древние дворцы стоят рядом с неоновыми вывесками. Всё быстро, ярко и очень вкусно.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Сеул, Южная Корея">
-            <div class="photo-info"><span class="photo-country">Южная Корея</span><span class="photo-place">Сеул</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Малайзия" data-place="Куала-Лумпур"
-             data-desc="Куала-Лумпур — город башен-близнецов и джунглей. Петронас-Тауэрс утром выглядят как из фильма.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Куала-Лумпур, Малайзия">
-            <div class="photo-info"><span class="photo-country">Малайзия</span><span class="photo-place">Куала-Лумпур</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Кипр" data-place="Пафос"
-             data-desc="Пафос — место, где античные мозаики лежат прямо под ногами. И море — тёплое почти круглый год.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Пафос, Кипр">
-            <div class="photo-info"><span class="photo-country">Кипр</span><span class="photo-place">Пафос</span></div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- ===== ДРУГИЕ ===== -->
-      <div class="region-panel" id="panel-other" data-region="other" role="tabpanel" aria-labelledby="tab-other" hidden>
-        <div class="photo-grid">
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Египет" data-place="Пирамиды Гизы"
-             data-desc="Пирамиды Гизы — единственное из семи чудес древнего мира, которое сохранилось. И всё ещё впечатляет.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Пирамиды Гизы, Египет">
-            <div class="photo-info"><span class="photo-country">Египет</span><span class="photo-place">Пирамиды Гизы</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Египет" data-place="Красное море"
-             data-desc="Красное море — одно из лучших мест для дайвинга. Кораллы, рыбы и видимость до 30 метров.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Красное море, Египет">
-            <div class="photo-info"><span class="photo-country">Египет</span><span class="photo-place">Красное море</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Куба" data-place="Гавана"
-             data-desc="Гавана — город, где время остановилось. Ретро-автомобили, колониальные фасады и музыка на каждом углу.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Гавана, Куба">
-            <div class="photo-info"><span class="photo-country">Куба</span><span class="photo-place">Гавана</span></div>
-          </a>
-
-          <a class="photo" href="{{ "images/gallery/placeholder.jpg" | relURL }}"
-             data-country="Куба" data-place="Варадеро"
-             data-desc="Варадеро — белый песок и бирюзовая вода. Курорт, но если отойти от отелей — тихие пляжи и рыбацкие лодки.">
-            <img loading="lazy" src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Варадеро, Куба">
-            <div class="photo-info"><span class="photo-country">Куба</span><span class="photo-place">Варадеро</span></div>
-          </a>
-
-        </div>
-      </div>
-
+    <!-- ===== ОДНА СЕТКА ===== -->
+    <div class="photo-grid" id="photo-grid">
+      {{ range $sortedPhotos }}
+        {{ if .visible }}
+          {{ $img := resources.Get .src }}
+          {{ if $img }}
+            {{ $thumb := $img.Fill "600x400 webp q80" }}
+            {{ $full := $img.Fit "1600x1600 webp q85" }}
+            <a class="photo" href="{{ $full.RelPermalink }}"
+               data-region="{{ .region }}"
+               data-country="{{ .country }}"
+               data-tags="{{ delimit .tags "|" }}"
+               data-place="{{ .place }}"
+               data-desc="{{ .desc }}">
+              <img loading="lazy" src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ .place }}">
+              <div class="photo-info">
+                <span class="photo-country">{{ .country }}</span>
+                <span class="photo-place">{{ .place }}</span>
+              </div>
+            </a>
+          {{ else }}
+            {{ warnf "Файл не найден в папке assets: %s" .src }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
     </div>
+
+    <p class="gallery-empty" id="gallery-empty" hidden>Ничего не найдено.</p>
+
   </div>
 </main>
 

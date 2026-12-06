@@ -1,0 +1,12 @@
+{{- $items := slice -}}
+{{- range hugo.Data.gallery -}}
+  {{- if .visible -}}
+    {{- $img := resources.Get .src -}}
+    {{- if $img -}}
+      {{- $thumb := $img.Fill "800x600 webp q80" -}}
+      {{- $obj := dict "src" $thumb.RelPermalink "region" .region "country" .country "place" .place -}}
+      {{- $items = $items | append $obj -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $items | jsonify -}}

@@ -1,0 +1,362 @@
+[
+  {
+    "src": "gallery/albania/DSC2611_Albania_airplane.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "вид с высоты",
+    "desc": "Вид на албанские горы с высоты",
+    "visible": true,
+    "order": 1001,
+    "tags": ["панорама", "природа", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2645_Albania_Durres.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Дуррес",
+    "desc": "г. Дуррес в Албании - второй по величине в стране, морской порт",
+    "visible": true,
+    "order": 1002,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2678_Albania_Kruya.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Круя",
+    "desc": "г. Круя - столица древней Албании и оплот албанского сопротивления османской экспансии",
+    "visible": true,
+    "order": 1003,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2823_Albania_Berat.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Берат",
+    "desc": "Берат — объект Всемирного наследия ЮНЕСКО с хорошо сохранившейся османской застройкой",
+    "visible": true,
+    "order": 1004,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2877_Albania_Berat.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Берат",
+    "desc": "Берат — «город тысячи окон»: белые дома с коричневой черепицей каскадом спускаются по склону холма.",
+    "visible": true,
+    "order": 1005,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2970_Albania_Apollonia.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "Аполлония",
+    "desc": "Аполлония — крупнейший археологический парк Албании, который часто называют «албанскими Помпеями»",
+    "visible": true,
+    "order": 1006,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC2990_Albania_Apollonia.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "Аполлония",
+    "desc": "Византийская церковь и монастырь Святой Марии соседствуют с античными руинами в археологическом парке.",
+    "visible": true,
+    "order": 1007,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3026_Albania_Vlera.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Влёра",
+    "desc": "Влёра сочетает историческое наследие, средиземноморскую архитектуру и морские пейзажи — город, где культура и отдых соседствуют в одном кадре.",
+    "visible": true,
+    "order": 1008,
+    "tags": ["города", "архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3048_Albania_Vlera_sea.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г. Влёра",
+    "desc": "Набережная г. Влёра - место где можно отдохнуть и расслабиться",
+    "visible": true,
+    "order": 1009,
+    "tags": ["море", "природа", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3135_Albania_Llogara.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "Ллогара",
+    "desc": "Дорога через перевал Ллогара считается одной из самых красивых горных дорог Албании, с серпантином и видами как в кино",
+    "visible": true,
+    "order": 1010,
+    "tags": ["горы", "природа", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3251_Albania_Butrint.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "Бутринти",
+    "desc": "Пляж недалеко от г. Бутринти",
+    "visible": true,
+    "order": 1011,
+    "tags": ["море", "природа", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3273_Albania_bunker.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "по всей стране",
+    "desc": "Один из многочисленных бункеров, которые раскиданы по всей стране",
+    "visible": true,
+    "order": 1012,
+    "tags": ["архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3431_Albania_beach.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Ксамиль",
+    "desc": "У Албании выход сразу к двум морям, что делает её отличной страной для отдыха на море",
+    "visible": true,
+    "order": 1013,
+    "tags": ["море", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3450_Albania_sea.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Ксамиль",
+    "desc": "Бирюзово-зелёная вода Ионического моря кристально прозрачна — в ней видно дно даже без маски.",
+    "visible": true,
+    "order": 1014,
+    "tags": ["море", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3543_Albania_Butrint.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Бутринти",
+    "desc": "Руины Бутринти включены в список Всемирного наследия ЮНЕСКО с 1992 года как исключительный пример средиземноморской истории",
+    "visible": true,
+    "order": 1015,
+    "tags": ["архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3564_Albania_Butrint.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Бутринти",
+    "desc": "Бутринти лежит в окружении густой средиземноморской зелени, и руины словно растворяются в лесу",
+    "visible": true,
+    "order": 1016,
+    "tags": ["архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3666_Albania_Blue_eye.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "источник «Голубой глаз»",
+    "desc": "Вода источника кристально чистая, с глубоким синим цветом в центре и бирюзовыми краями, по форме напоминает человеческий глаз, откуда и произошло название.",
+    "visible": true,
+    "order": 1017,
+    "tags": ["природа", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3741_Albania_Gjirokastra.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Гирокастра",
+    "desc": "Массивный замок на вершине холма возвышается над долиной Дрино и служит главным ориентиром города.",
+    "visible": true,
+    "order": 1018,
+    "tags": ["архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3764_Albania_Gjirokastra.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "г.Гирокастра",
+    "desc": "Гирокастра включена в список Всемирного наследия ЮНЕСКО как редкий образец хорошо сохранившейся османской архитектуры.",
+    "visible": true,
+    "order": 1019,
+    "tags": ["архитектура", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/albania/DSC3910_Albania_sea.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "море",
+    "desc": "Закат на Адриатическом море вблизи города Дуррес",
+    "visible": true,
+    "order": 1020,
+    "tags": ["природа", "закат", "Балканы", "Европа"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0006.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "Минск",
+    "desc": "Национальная библиотека Беларуси",
+    "visible": true,
+    "order": 1301,
+    "tags": ["города", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0019.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "д. Красный Берег",
+    "desc": "Музей-усадьба XIX в. Козелл-Поклевских",
+    "visible": true,
+    "order": 1302,
+    "tags": ["строения", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0094.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "г. Бобруйск",
+    "desc": "Храм Георгия Победоносца",
+    "visible": true,
+    "order": 1303,
+    "tags": ["города", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0200.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "д. Коссово",
+    "desc": "Коссовский дворцово-парковый комплекс (дворец Пусловских)",
+    "visible": true,
+    "order": 1304,
+    "tags": ["дворец", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0465.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "г.п. Мир",
+    "desc": "Замковый комплекс «Мир»",
+    "visible": true,
+    "order": 1305,
+    "tags": ["замок", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0535.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "г. Несвиж",
+    "desc": "Несвижский замок",
+    "visible": true,
+    "order": 1306,
+    "tags": ["замок", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0777.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "Любаньский район",
+    "desc": "Любанские меловые карьеры",
+    "visible": true,
+    "order": 1307,
+    "tags": ["природа", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC0859.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "д. Сула",
+    "desc": "Парк средневековой истории «Великое княжество Сула»",
+    "visible": true,
+    "order": 1308,
+    "tags": ["города", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1117.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "Любаньский район",
+    "desc": "Любанские меловые карьеры",
+    "visible": true,
+    "order": 1309,
+    "tags": ["природа", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1265.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "Могилёвская область",
+    "desc": "Ветрогенераторы в Беларуси",
+    "visible": true,
+    "order": 1310,
+    "tags": ["природа", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1316.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "г. Новогрудок",
+    "desc": "Исторический центр города Новогрудка",
+    "visible": true,
+    "order": 1311,
+    "tags": ["города", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1391.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "д. Литовка",
+    "desc": "Фэнтези-усадьба «Литовка»",
+    "visible": true,
+    "order": 1312,
+    "tags": ["строения", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1595.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "место не определено",
+    "desc": "закат",
+    "visible": true,
+    "order": 1313,
+    "tags": ["природа", "закат", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1599.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "место не определено",
+    "desc": "закат",
+    "visible": true,
+    "order": 1314,
+    "tags": ["природа", "закат", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1781.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "д. Гервяты",
+    "desc": "Костёл Святой Троицы в Гервятах",
+    "visible": true,
+    "order": 1315,
+    "tags": ["строения", "архитектура", "СНГ"]
+  },
+  {
+    "src": "gallery/belarus/Belarus_DSC1843.jpg",
+    "region": "СНГ",
+    "country": "Беларусь",
+    "place": "вблизи г. Островец",
+    "desc": "Белорусская АЭС",
+    "visible": true,
+    "order": 1316,
+    "tags": ["строения", "архитектура", "СНГ"]
+  }
+]

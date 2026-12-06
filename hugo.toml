@@ -1,4 +1,8 @@
-﻿baseURL = "https://liveroad.me/"
+﻿# Отключаем генерацию страниц для тегов и категорий,
+# так как мы используем их только для фильтрации в галерее
+ disableKinds = ["taxonomy", "term"]
+
+baseURL = "https://liveroad.me/"
 # baseURL = "https://karpov-victor.github.io/liveroad/"
 # baseURL = "http://localhost:1313"
 locale = 'en-us'
@@ -14,3 +18,6 @@ canonifyURLs = false
   from = '/**'
   status = 404
   to = '/liveroad/404.html'
+
+[outputs]
+home = ['html', 'rss', 'json']

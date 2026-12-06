@@ -1,4 +1,4 @@
-﻿{{ define "main" }}
+{{ define "main" }}
 
 <!-- ===== КАРУСЕЛЬ-МЕНЮ ===== -->
 <div class="carousel" id="top">
@@ -237,6 +237,7 @@
 </section>
 
 <!-- ===== ГАЛЕРЕЯ ===== -->
+<!-- ===== ГАЛЕРЕЯ ===== -->
 <section class="alt-bg" id="gallery">
   <div class="container">
     <div class="section-header">
@@ -244,18 +245,10 @@
         <h2 class="section-title">Галерея</h2>
         <p class="section-subtitle">Фотографии из поездок</p>
       </div>
-      <!-- Исправлен путь -->
       <a href="{{ "gallery/" | relURL }}" class="section-link">Все фото →</a>
     </div>
-    <div class="gallery-preview">
-      <!-- Исправлены пути к картинкам -->
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Минск, Беларусь" loading="lazy"></a>
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Казбеги, Грузия" loading="lazy"></a>
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Памирский тракт, Таджикистан" loading="lazy"></a>
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Рим, Италия" loading="lazy"></a>
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Тадж-Махал, Индия" loading="lazy"></a>
-      <a href="{{ "gallery/" | relURL }}"><img src="{{ "images/gallery/placeholder.jpg" | relURL }}" alt="Гавана, Куба" loading="lazy"></a>
-    </div>
+
+    <div class="gallery-mosaic" id="gallery-mosaic"></div>
   </div>
 </section>
 

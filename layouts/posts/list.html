@@ -12,10 +12,14 @@
     <!-- Кнопки фильтрации по тегам -->
     <div class="tag-filters" id="tagFilters">
       <button class="tag-filter active" data-tag="">Все</button>
-      {{ range first 12 .Site.Taxonomies.tags.ByCount }}
-        <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">
-          {{ .Page.Title }} ({{ .Count }})
-        </button>
+      
+      {{/* Проверяем, есть ли вообще теги в системе, чтобы не было ошибки first */}}
+      {{ with .Site.Taxonomies.tags }}
+        {{ range first 12 .ByCount }}
+          <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">
+            {{ .Page.Title }} ({{ .Count }})
+          </button>
+        {{ end }}
       {{ end }}
     </div>
 
@@ -53,6 +57,10 @@
 document.addEventListener('DOMContentLoaded', function() {
   const filterButtons = document.querySelectorAll('.tag-filter');
   const cards = document.querySelectorAll('.post-card');
+  const grid = document.getElementById('postsGrid');
+
+  // Если на странице нет карточек или фильтров, скрипт просто не запускается
+  if (!grid || filterButtons.length === 0) return; 
 
   filterButtons.forEach(button => {
     button.addEventListener('click', function() {
@@ -64,7 +72,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
       // 2. Показываем/скрываем карточки
       cards.forEach(card => {
-        const cardTags = card.getAttribute('data-tags').split(' ').filter(Boolean);
+        const cardTagsAttr = card.getAttribute('data-tags') || '';
+        const cardTags = cardTagsAttr.split(' ').filter(Boolean);
         
         // Если выбрано "Все" (пустой тег) или тег карточки совпадает с выбранным
         if (selectedTag === '' || cardTags.includes(selectedTag)) {
