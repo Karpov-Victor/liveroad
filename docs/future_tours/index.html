@@ -14,53 +14,44 @@
 
 
 
-<section class="page-hero">
+<section class="tours-hero">
   <div class="container">
-    <h1>Будущие туры</h1>
-    <p></p>
-  </div>
-</section>
-
-<section class="tours-page">
-  <div class="container">
-    <div class="card-grid">
+    <div class="carousel carousel-compact" id="tours-carousel">
       
-        <div class="tour-card" style="background-image:url('/images/future_tours/kazakhstan.jpg')">
-          <div class="tour-card-overlay"></div>
-          <div class="tour-card-content">
-            <h3>🇰🇿 Казахстан · Август 2027</h3>
+        <div class="slide active"
+             style="background-image:url('/images/future_tours/kazakhstan.jpg')">
+          <a href="#">
+            <span class="kicker">🇰🇿 Казахстан</span>
+            <h2>Август 2027</h2>
             <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
-            
-              <p class="tour-places">Планируется</p>
-            
-          </div>
-          <a href="#" class="btn-small">Подробнее →</a>
+            <span class="cta">Подробнее →</span>
+          </a>
         </div>
       
-        <div class="tour-card" style="background-image:url('/images/future_tours/morocco.jpg')">
-          <div class="tour-card-overlay"></div>
-          <div class="tour-card-content">
-            <h3>🇲🇦 Марокко · Сентябрь 2027</h3>
+        <div class="slide "
+             style="background-image:url('/images/future_tours/morocco.jpg')">
+          <a href="#">
+            <span class="kicker">🇲🇦 Марокко</span>
+            <h2>Сентябрь 2027</h2>
             <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
-            
-              <p class="tour-places">Планируется</p>
-            
-          </div>
-          <a href="#" class="btn-small">Подробнее →</a>
+            <span class="cta">Подробнее →</span>
+          </a>
         </div>
       
-        <div class="tour-card" style="background-image:url('/images/future_tours/dombai.jpg')">
-          <div class="tour-card-overlay"></div>
-          <div class="tour-card-content">
-            <h3>🇷🇺 Домбай, Россия · август 2027</h3>
+        <div class="slide "
+             style="background-image:url('/images/future_tours/dombai.jpg')">
+          <a href="#">
+            <span class="kicker">🇷🇺 Домбай, Россия</span>
+            <h2>август 2027</h2>
             <p>Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)</p>
-            
-              <p class="tour-places">Планируется</p>
-            
-          </div>
-          <a href="#" class="btn-small">Подробнее →</a>
+            <span class="cta">Подробнее →</span>
+          </a>
         </div>
       
+
+      <button class="arrow prev" aria-label="Назад">‹</button>
+      <button class="arrow next" aria-label="Вперёд">›</button>
+      <div class="dots"></div>
     </div>
   </div>
 </section>
@@ -88,6 +79,8 @@
 
 <script> window.SITE_BASEURL = "\/"; </script>
 <script src="/js/menu.js" defer></script>
+
+<script src="/js/script.js" defer></script>
 
 
 </body>

@@ -1,11 +1,14 @@
 (function () {
 
 
-  /* ===== начало Карусель ===== */
+/* ===== Карусель (универсальная) ===== */
+const carousel = document.querySelector('.carousel');
+if (carousel) {
+  const slides = carousel.querySelectorAll('.slide');
+  const dotsBox = carousel.querySelector('.dots');
+  const btnNext = carousel.querySelector('.next');
+  const btnPrev = carousel.querySelector('.prev');
 
-  const slides = document.querySelectorAll('.slide');
-  const dotsBox = document.querySelector('.dots');
-  const carousel = document.querySelector('.carousel');
   let current = 0, timer;
   let carouselStarted = false;
 
@@ -16,7 +19,7 @@
     d.addEventListener('click', () => goTo(i));
     dotsBox.appendChild(d);
   });
-  const dots = document.querySelectorAll('.dot');
+  const dots = carousel.querySelectorAll('.dot');
 
   function goTo(n) {
     slides[current].classList.remove('active');
@@ -27,47 +30,49 @@
     restart();
   }
 
-  // Таймер теперь запускается только если карусель уже инициализирована
   function restart() {
     clearInterval(timer);
     if (carouselStarted) {
-      timer = setInterval(() => goTo(current + 1), 8000); // Увеличили до 8 секунд
+      timer = setInterval(() => goTo(current + 1), 8000);
     }
   }
 
-  // --- Логика предзагрузки ---
-  // 1. Берем URL первой картинки из инлайн-стиля первого слайда
-  const firstSlide = document.getElementById('first-slide');
+  // Предзагрузка первой картинки, если она есть
+  const firstSlide = carousel.querySelector('.slide.active') || slides[0];
   if (firstSlide) {
     const bgStyle = firstSlide.style.backgroundImage;
-    // Извлекаем чистый URL из строки url("...")
-    const firstImageUrl = bgStyle.slice(5, -2); 
+    const firstImageUrl = bgStyle ? bgStyle.slice(5, -2) : '';
 
-    const preloadFirstImage = new Image();
-    preloadFirstImage.src = firstImageUrl;
-
-    preloadFirstImage.onload = () => {
-      // Первая картинка загружена! Запускаем карусель
+    if (firstImageUrl) {
+      const preload = new Image();
+      preload.src = firstImageUrl;
+      preload.onload = () => {
+        carouselStarted = true;
+        restart();
+        // подгрузка остальных data-background
+        carousel.querySelectorAll('.slide[data-background]').forEach(slide => {
+          const bgUrl = slide.getAttribute('data-background');
+          const img = new Image();
+          img.src = bgUrl;
+          img.onload = () => {
+            slide.style.backgroundImage = `url('${bgUrl}')`;
+            slide.removeAttribute('data-background');
+          };
+        });
+      };
+      preload.onerror = () => {
+        carouselStarted = true;
+        restart();
+      };
+    } else {
       carouselStarted = true;
       restart();
-
-      // 2. Асинхронно подгружаем остальные картинки
-      const lazySlides = document.querySelectorAll('.slide[data-background]');
-      lazySlides.forEach((slide) => {
-        const bgUrl = slide.getAttribute('data-background');
-        const img = new Image();
-        img.src = bgUrl;
-        img.onload = () => {
-          slide.style.backgroundImage = `url('${bgUrl}')`;
-          slide.removeAttribute('data-background');
-        };
-      });
-    };
+    }
   }
 
-  document.querySelector('.next').addEventListener('click', () => goTo(current + 1));
-  document.querySelector('.prev').addEventListener('click', () => goTo(current - 1));
-  
+  if (btnNext) btnNext.addEventListener('click', () => goTo(current + 1));
+  if (btnPrev) btnPrev.addEventListener('click', () => goTo(current - 1));
+
   carousel.addEventListener('mouseenter', () => clearInterval(timer));
   carousel.addEventListener('mouseleave', restart);
 
@@ -77,10 +82,8 @@
     const dx = e.changedTouches[0].clientX - touchX;
     if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
   }, { passive: true });
-
-  // Убрали вызов restart() отсюда, так как он теперь вызывается после загрузки первой картинки
-
-  /* ===== конец Карусель ===== */
+}
+/* ===== конец Карусель ===== */
 
 
   /* ===== Шапка при скролле ===== */
@@ -142,5 +145,67 @@
       header.setAttribute('aria-expanded', isOpen);
     });
   });
+
+(function () {
+  const grid = document.getElementById('gallery-mosaic');
+  if (!grid) return;
+
+  const COUNT = 6;
+
+  fetch('/gallery/manifest.json')
+    .then(res => res.json())
+    .then(data => {
+      for (let i = data.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [data[i], data[j]] = [data[j], data[i]];
+      }
+
+      const picked = data.slice(0, COUNT);
+
+      picked.forEach((item, i) => {
+        const a = document.createElement('a');
+        a.className = `mosaic-item mosaic-item-${i + 1}`;
+
+        // ИЗМЕНЕНО: ссылка с параметрами региона и страны
+        const params = new URLSearchParams({
+          region: item.region || '',
+          country: item.country || ''
+        });
+        a.href = `/gallery/?${params.toString()}`;
+
+        a.setAttribute('aria-label', item.place);
+
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = item.place;
+        img.loading = 'lazy';
+        img.width = 800;
+        img.height = 600;
+
+        const caption = document.createElement('span');
+        caption.className = 'mosaic-caption';
+        caption.textContent = `${item.country} · ${item.place}`;
+
+        a.appendChild(img);
+        a.appendChild(caption);
+        grid.appendChild(a);
+      });
+    })
+    .catch(err => console.warn('Gallery manifest load failed:', err));
+})();
+
+// Аккордеон для главной страницы
+(function () {
+  const panels = document.querySelectorAll('.panel-container .panel');
+  if (!panels.length) return;
+
+  panels.forEach(panel => {
+    panel.addEventListener('click', e => {
+      if (e.target.closest('.panel-btn')) return;
+      panels.forEach(p => p.classList.remove('active'));
+      panel.classList.add('active');
+    });
+  });
+})();
 
 })();

@@ -1,4 +1,5 @@
 ﻿(function () {
+  if (!grid) return;
   /* ===== Элементы ===== */
   const grid = document.getElementById('photo-grid');
   const photos = Array.from(grid.querySelectorAll('.photo'));

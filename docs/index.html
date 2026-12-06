@@ -219,7 +219,7 @@
                         
                           <a href="/posts/europe/montenegro/" class="country-chip">
                             
-                              <div class="country-chip-placeholder">Ч</div>
+                              <img src="/posts/europe/montenegro/cover.jpg" alt="LiveRoad project" loading="lazy">
                             
                             <span class="country-chip-name">Черногория</span>
                           </a>
@@ -368,7 +368,7 @@
                             
                               <img src="/posts/asia/turkey/cover.jpg" alt="LiveRoad project" loading="lazy">
                             
-                            <span class="country-chip-name">Тайланд</span>
+                            <span class="country-chip-name">Турция</span>
                           </a>
                         
                           <a href="/posts/asia/south-korea/" class="country-chip">
@@ -406,16 +406,16 @@
                     
                       <div class="country-chips">
                         
-                          <a href="/posts/other-country/cuba/" class="country-chip">
-                            
-                              <img src="/posts/other-country/cuba/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Куба</span>
-                          </a>
-                        
                           <a href="/posts/other-country/egypt/" class="country-chip">
                             
                               <img src="/posts/other-country/egypt/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Египет</span>
+                          </a>
+                        
+                          <a href="/posts/other-country/cuba/" class="country-chip">
+                            
+                              <img src="/posts/other-country/cuba/cover.jpg" alt="LiveRoad project" loading="lazy">
                             
                             <span class="country-chip-name">Куба</span>
                           </a>
@@ -541,6 +541,10 @@
 </section>
 
 
+
+
+
+
 <section id="tours">
   <div class="container">
     <div class="tours-card">
@@ -548,46 +552,48 @@
       <div class="section-header">
         <h2 class="section-title">Будущие путешествия</h2>
         <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
-        
         <a href="/future_tours/" class="btn-future-tours">Все туры →</a>
       </div>
 
-      <div class="card-grid">
+      <div class="panel-container">
         
-          <div class="tour-card" style="background-image:url('/images/future_tours/kazakhstan.jpg')">
-            <div class="tour-card-overlay"></div>
-            <div class="tour-card-content">
-              <h3>🇰🇿 Казахстан · Август 2027</h3>
-              <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
+          <div class="panel active"
+               style="background-image:url('/images/future_tours/kazakhstan.jpg')">
+            <div class="panel-content">
+              <h3>🇰🇿 Казахстан</h3>
+              <p class="panel-date">Август 2027</p>
+              <p class="panel-desc">Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
               
-                <p class="tour-places">Планируется</p>
+                <p class="panel-places">Планируется</p>
               
+              <a href="#" class="panel-btn">Подробнее →</a>
             </div>
-            <a href="#" class="btn-small">Подробнее →</a>
           </div>
         
-          <div class="tour-card" style="background-image:url('/images/future_tours/morocco.jpg')">
-            <div class="tour-card-overlay"></div>
-            <div class="tour-card-content">
-              <h3>🇲🇦 Марокко · Сентябрь 2027</h3>
-              <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
+          <div class="panel "
+               style="background-image:url('/images/future_tours/morocco.jpg')">
+            <div class="panel-content">
+              <h3>🇲🇦 Марокко</h3>
+              <p class="panel-date">Сентябрь 2027</p>
+              <p class="panel-desc">Марракеш, Сахара, Фес. Группа до 6 человек.</p>
               
-                <p class="tour-places">Планируется</p>
+                <p class="panel-places">Планируется</p>
               
+              <a href="#" class="panel-btn">Подробнее →</a>
             </div>
-            <a href="#" class="btn-small">Подробнее →</a>
           </div>
         
-          <div class="tour-card" style="background-image:url('/images/future_tours/dombai.jpg')">
-            <div class="tour-card-overlay"></div>
-            <div class="tour-card-content">
-              <h3>🇷🇺 Домбай, Россия · август 2027</h3>
-              <p>Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)</p>
+          <div class="panel "
+               style="background-image:url('/images/future_tours/dombai.jpg')">
+            <div class="panel-content">
+              <h3>🇷🇺 Домбай, Россия</h3>
+              <p class="panel-date">август 2027</p>
+              <p class="panel-desc">Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)</p>
               
-                <p class="tour-places">Планируется</p>
+                <p class="panel-places">Планируется</p>
               
+              <a href="#" class="panel-btn">Подробнее →</a>
             </div>
-            <a href="#" class="btn-small">Подробнее →</a>
           </div>
         
       </div>
@@ -597,6 +603,7 @@
 </section>
 
 
+
 <section class="alt-bg" id="gallery">
   <div class="container">
     <div class="section-header">
@@ -604,18 +611,10 @@
         <h2 class="section-title">Галерея</h2>
         <p class="section-subtitle">Фотографии из поездок</p>
       </div>
-      
       <a href="/gallery/" class="section-link">Все фото →</a>
     </div>
-    <div class="gallery-preview">
-      
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Минск, Беларусь" loading="lazy"></a>
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Казбеги, Грузия" loading="lazy"></a>
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Памирский тракт, Таджикистан" loading="lazy"></a>
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Рим, Италия" loading="lazy"></a>
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Тадж-Махал, Индия" loading="lazy"></a>
-      <a href="/gallery/"><img src="/images/gallery/placeholder.jpg" alt="Гавана, Куба" loading="lazy"></a>
-    </div>
+
+    <div class="gallery-mosaic" id="gallery-mosaic"></div>
   </div>
 </section>
 

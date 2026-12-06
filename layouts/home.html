@@ -204,7 +204,8 @@
   </div>
 </section>
 
-<!-- ===== ТУРЫ ===== -->
+
+<!-- ===== ТУРЫ (КАРТОЧКИ) ===== 
 <section id="tours">
   <div class="container">
     <div class="tours-card">
@@ -212,7 +213,6 @@
       <div class="section-header">
         <h2 class="section-title">Будущие путешествия</h2>
         <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
-        <!-- Исправлен путь -->
         <a href="{{ "future_tours/" | relURL }}" class="btn-future-tours">Все туры →</a>
       </div>
 
@@ -235,8 +235,42 @@
     </div>
   </div>
 </section>
+-->
 
-<!-- ===== ГАЛЕРЕЯ ===== -->
+
+<!-- ===== ТУРЫ (АККОРДЕОН) ===== -->
+<section id="tours">
+  <div class="container">
+    <div class="tours-card">
+
+      <div class="section-header">
+        <h2 class="section-title">Будущие путешествия</h2>
+        <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
+        <a href="{{ "future_tours/" | relURL }}" class="btn-future-tours">Все туры →</a>
+      </div>
+
+      <div class="panel-container">
+        {{ range $i, $t := hugo.Data.future_tours }}
+          <div class="panel {{ if eq $i 0 }}active{{ end }}"
+               style="background-image:url('{{ $t.image | relURL }}')">
+            <div class="panel-content">
+              <h3>{{ $t.flag }} {{ $t.destination }}</h3>
+              <p class="panel-date">{{ $t.date }}</p>
+              <p class="panel-desc">{{ $t.description }}</p>
+              {{ with $t.places_left }}
+                <p class="panel-places">{{ . }}</p>
+              {{ end }}
+              <a href="#" class="panel-btn">Подробнее →</a>
+            </div>
+          </div>
+        {{ end }}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
 <!-- ===== ГАЛЕРЕЯ ===== -->
 <section class="alt-bg" id="gallery">
   <div class="container">

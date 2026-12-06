@@ -27,21 +27,7 @@
     <div class="tag-filters" id="tagFilters">
       <button class="tag-filter active" data-tag="">Все</button>
       
-        <button class="tag-filter" data-tag="%D0%BC%D0%B0%D0%BB%D0%B0%D0%B9%D0%B7%D0%B8%D1%8F">
-          Малайзия (2)
-        </button>
       
-        <button class="tag-filter" data-tag="%D1%8E%D0%B2%D0%B0">
-          ЮВА (2)
-        </button>
-      
-        <button class="tag-filter" data-tag="%D0%B0%D0%B7%D0%B8%D1%8F">
-          Азия (1)
-        </button>
-      
-        <button class="tag-filter" data-tag="%D0%B1%D0%BE%D1%80%D0%BD%D0%B5%D0%BE">
-          Борнео (1)
-        </button>
       
     </div>
 
@@ -121,6 +107,10 @@
 document.addEventListener('DOMContentLoaded', function() {
   const filterButtons = document.querySelectorAll('.tag-filter');
   const cards = document.querySelectorAll('.post-card');
+  const grid = document.getElementById('postsGrid');
+
+  
+  if (!grid || filterButtons.length === 0) return; 
 
   filterButtons.forEach(button => {
     button.addEventListener('click', function() {
@@ -132,7 +122,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
       
       cards.forEach(card => {
-        const cardTags = card.getAttribute('data-tags').split(' ').filter(Boolean);
+        const cardTagsAttr = card.getAttribute('data-tags') || '';
+        const cardTags = cardTagsAttr.split(' ').filter(Boolean);
         
         
         if (selectedTag === '' || cardTags.includes(selectedTag)) {
@@ -169,6 +160,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script> window.SITE_BASEURL = "\/"; </script>
 <script src="/js/menu.js" defer></script>
+
+<script src="/js/gallery.js" defer></script>
 
 
 </body>

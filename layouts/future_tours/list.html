@@ -1,30 +1,29 @@
 ﻿{{ define "main" }}
 
-<section class="page-hero">
+<section class="tours-hero">
   <div class="container">
-    <h1>{{ .Title }}</h1>
-    <p>{{ .Content }}</p>
-  </div>
-</section>
-
-<section class="tours-page">
-  <div class="container">
-    <div class="card-grid">
-      {{ range hugo.Data.future_tours }}
-        <div class="tour-card" {{ with .image }}style="background-image:url('{{ . | relURL }}')"{{ end }}>
-          <div class="tour-card-overlay"></div>
-          <div class="tour-card-content">
-            <h3>{{ .flag }} {{ .destination }} · {{ .date }}</h3>
-            <p>{{ .description }}</p>
-            {{ with .places_left }}
-              <p class="tour-places">{{ . }}</p>
-            {{ end }}
-          </div>
-          <a href="#" class="btn-small">Подробнее →</a>
+    <div class="carousel carousel-compact" id="tours-carousel">
+      {{ range $i, $t := hugo.Data.future_tours }}
+        <div class="slide {{ if eq $i 0 }}active{{ end }}"
+             style="background-image:url('{{ $t.image | relURL }}')">
+          <a href="#">
+            <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
+            <h2>{{ $t.date }}</h2>
+            <p>{{ $t.description }}</p>
+            <span class="cta">Подробнее →</span>
+          </a>
         </div>
       {{ end }}
+
+      <button class="arrow prev" aria-label="Назад">‹</button>
+      <button class="arrow next" aria-label="Вперёд">›</button>
+      <div class="dots"></div>
     </div>
   </div>
 </section>
 
+{{ end }}
+
+{{ define "scripts" }}
+<script src="{{ "js/script.js" | relURL }}" defer></script>
 {{ end }}
