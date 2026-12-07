@@ -398,15 +398,16 @@ footer {
   color: #6b7280;
 }
 
-@media (max-width: 600px) {
-  .footer-inner {
-    flex-direction: column;
-    gap: 10px;
+/* Мобильный: цифры → фото → текст */
+@media (max-width: 820px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "stats"
+      "photo"
+      "content";
+    gap: 24px;
   }
-  .footer-col p {
-    max-width: none;
-  }
-}
 
   /* ===== конец стилей подвал ===== */
 
@@ -855,21 +856,29 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
     color: #fff;
   }
-  .hero-inner {
-    display: grid;
-    grid-template-columns: 400px 1fr;
-    gap: 56px;
-    align-items: center;
-  }
-  .hero-photo {
-    aspect-ratio: 3 / 4;
-    border-radius: 24px;
-    overflow: hidden;
-    background: #374151;
-    box-shadow: 0 20px 60px rgba(0,0,0,.4);
-  }
+/* Десктоп: фото слева, текст справа, цифры — под текстом (или над, как захотите) */
+.hero-inner {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  grid-template-areas:
+    "photo content"
+    "stats stats";
+  gap: 40px 56px;
+  align-items: center;
+}
+
+.hero-photo { grid-area: photo; }
+.hero-content { display: flex; flex-direction: column; }
+.hero-stats {
+  grid-area: stats;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  text-align: center;
+  padding-top: 8px;
+}
+
   .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
-  .hero-content { display: flex; flex-direction: column; }
   .hero-kicker {
     font-size: 13px;
     font-weight: 800;
@@ -1103,6 +1112,33 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     color: #9ca3af;
     margin-top: 2px;
   }
+
+/* Мобильный: цифры → фото → текст */
+@media (max-width: 820px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "stats"
+      "photo"
+      "content";
+    gap: 24px;
+  }
+
+  .hero-photo {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-stats {
+    gap: 28px;
+    justify-content: center;
+  }
+}
 
   /* ===== Контакты ===== */
   .contacts {

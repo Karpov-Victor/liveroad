@@ -3,41 +3,38 @@
 <section class="hero">
   <div class="container">
     <div class="hero-inner">
+
       <div class="hero-photo">
-        <!-- Исправлен путь к фото: убрали ../ -->
         <img src="{{ "images/common/about.jpg" | relURL }}" alt="Виктор Карпов, автор блога LiveRoad">
       </div>
+
       <div class="hero-content">
         <span class="hero-kicker">Автор</span>
         <h1>Виктор Карпов</h1>
         <p class="hero-role">Путешествую сам и вожу других</p>
-        <p class="hero-intro">Меня зовут Виктор, и последние 14 лет я езжу по миру — сам и с группами. За это время набралось 27 стран, 40+ отчётов и несколько авторских маршрутов, которые я собираю от начала до конца. Здесь я пишу о том, что видел лично: без стоковых открыток, без «топ-10 мест» из интернета и без прикрас.</p>
+        <p class="hero-intro">Меня зовут Виктор, и последние {{ .Site.Params.years_traveling }} лет я езжу по миру — сам и с группами...</p>
         <div class="hero-actions">
-          <!-- Исправлены якорные ссылки на главную -->
           <a href="{{ "/" | relURL }}#tours" class="btn-primary">Будущие поездки →</a>
           <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог →</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ===== ЦИФРЫ ===== -->
-<section class="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div>
-        <div class="stat-number">{{ .Site.Params.countries_count }}</div>
-        <div class="stat-label">стран</div>
+      <!-- Цифры — внутри hero-inner, чтобы на мобильном встать над фото -->
+      <div class="hero-stats">
+        <div>
+          <div class="stat-number">{{ .Site.Params.countries_count }}</div>
+          <div class="stat-label">стран</div>
+        </div>
+        <div>
+          <div class="stat-number">{{ .Site.Params.years_traveling }}</div>
+          <div class="stat-label">лет в пути</div>
+        </div>
+        <div>
+          <div class="stat-number">{{ .Site.Params.reports }}+</div>
+          <div class="stat-label">статей</div>
+        </div>
       </div>
-      <div>
-        <div class="stat-number">{{ .Site.Params.years_traveling }}</div>
-        <div class="stat-label">лет в пути</div>
-      </div>
-      <div>
-        <div class="stat-number">{{ .Site.Params.reports }}+</div>
-        <div class="stat-label">отчётов</div>
-      </div>
+
     </div>
   </div>
 </section>
