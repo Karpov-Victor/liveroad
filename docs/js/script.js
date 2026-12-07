@@ -208,4 +208,56 @@ if (carousel) {
   });
 })();
 
+/* ===== начало Свежее в блоге: слоты 1 и 4 ===== */
+/* Что делает:
+    Собирает ID карточек из слотов 2–3 (уже показанных).
+    Из пула favorite выбирает случайную, чей ID не в списке → клонирует в слот 1, добавляет её ID в исключения.
+    Из пула random выбирает случайную, чей ID не в списке (2–3 + favorite) → клонирует в слот 4.
+    Если пул пуст — слот удаляется из DOM (не остаётся пустого места).
+*/
+(function initFresh() {
+  const grid = document.getElementById('fresh-grid');
+  if (!grid) return;
+
+  const slotFav = document.getElementById('slot-favorite');
+  const slotRandom = document.getElementById('slot-random');
+  const poolFav = document.getElementById('pool-favorite');
+  const poolRandom = document.getElementById('pool-random');
+  if (!slotFav || !slotRandom || !poolFav || !poolRandom) return;
+
+  // ID уже показанных карточек (слоты 2–3)
+  const shownIds = new Set(
+    Array.from(grid.querySelectorAll('.card[data-id]')).map(el => el.dataset.id)
+  );
+
+  const pickRandom = (pool, exclude) => {
+    const cards = Array.from(pool.querySelectorAll('.card[data-id]'))
+      .filter(el => !exclude.has(el.dataset.id));
+    if (!cards.length) return null;
+    return cards[Math.floor(Math.random() * cards.length)];
+  };
+
+  // Слот 1: favorite, исключая уже показанные
+  const favCard = pickRandom(poolFav, shownIds);
+  if (favCard) {
+    const clone = favCard.cloneNode(true);
+    clone.hidden = false;
+    slotFav.appendChild(clone);
+    shownIds.add(favCard.dataset.id);
+  } else {
+    slotFav.remove(); // если нечего показать — убираем слот
+  }
+
+  // Слот 4: случайная, исключая показанные и выбранную favorite
+  const randomCard = pickRandom(poolRandom, shownIds);
+  if (randomCard) {
+    const clone = randomCard.cloneNode(true);
+    clone.hidden = false;
+    slotRandom.appendChild(clone);
+  } else {
+    slotRandom.remove();
+  }
+})();
+/* ===== начало Свежее в блоге: слоты 1 и 4 ===== */
+
 })();

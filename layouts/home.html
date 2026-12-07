@@ -55,7 +55,9 @@
 </div>
 
 
-<!-- ===== СВЕЖЕЕ ===== -->
+
+<!-- ===== НАЧАЛО КАРТОЧКИ СВЕЖЕЕ ===== -->
+<!-- ===== НАЧАЛО КАРТОЧКИ СВЕЖЕЕ ===== -->
 <section id="fresh">
   <div class="container">
     <div class="section-header">
@@ -63,46 +65,110 @@
         <h2 class="section-title">Свежее в блоге</h2>
         <p class="section-subtitle">Что было в последних поездках</p>
       </div>
-      <!-- Исправлена ссылка на блог (если он есть) -->
-      <a href="{{ "posts/" | relURL }}" class="section-link">Все записи →</a>
+      <a href="posts/" class="section-link">Все записи →</a>
     </div>
-    <div class="card-grid">
-      <!-- В идеале здесь должен быть Hugo range по постам, но пока оставляем заглушки, просто исправляем картинки -->
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?hiking,trail" alt="Поход"></div>
-        <div class="card-body">
-          <span class="card-tag">12 ноября 2026</span>
-          <h3>Как я прошёл 80 км по Ликийской тропе</h3>
-          <p>Маршрут, ночёвки, вода и советы по логистике — без романтики.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?street,food,istanbul" alt="Еда"></div>
-        <div class="card-body">
-          <span class="card-tag">28 октября 2026</span>
-          <h3>Уличная еда Стамбула: что пробовать</h3>
-          <p>От симита до кокореча — топ-7 точек, проверенных лично.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?train,journey" alt="Поезд"></div>
-        <div class="card-body">
-          <span class="card-tag">5 октября 2026</span>
-          <h3>Ночной поезд Тбилиси — Ереван: как это</h3>
-          <p>Плюсы, минусы и почему это лучше автобуса.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?budget,travel,notebook" alt="Бюджет"></div>
-        <div class="card-body">
-          <span class="card-tag">20 сентября 2026</span>
-          <h3>Сколько стоит месяц в Тбилиси</h3>
-          <p>Жильё, еда, транспорт — реальные цифры из личного опыта.</p>
-        </div>
-      </a>
+
+    {{ $allowed := where .Site.RegularPages "Params.select_article" true }}
+    {{ $fresh := first 2 ($allowed.ByDate.Reverse) }}
+    {{ $favorites := where $allowed "Params.favorite" true }}
+
+    <div class="card-grid" id="fresh-grid">
+
+      <!-- Слот 1: favorite (заполняется JS) -->
+      <div class="fresh-slot" id="slot-favorite"></div>
+
+      <!-- Слоты 2–3: две самые свежие -->
+      {{ range $fresh }}
+        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+          {{ with .Resources.GetMatch "cover.*" }}
+            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+          {{ else }}
+            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
+            {{ with $cover }}
+              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+            {{ end }}
+          {{ end }}
+          <div class="card-body">
+            {{ if .Date }}
+              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
+            {{ end }}
+            <h3>{{ .Title }}</h3>
+            {{ with .Description }}
+              <p>{{ . }}</p>
+            {{ else }}
+              {{ with .Summary }}
+                <p>{{ . | plainify | truncate 120 }}</p>
+              {{ end }}
+            {{ end }}
+          </div>
+        </a>
+      {{ end }}
+
+      <!-- Слот 4: случайная (заполняется JS) -->
+      <div class="fresh-slot" id="slot-random"></div>
     </div>
+
+    <!-- Скрытые пулы для JS -->
+    <div class="fresh-pool" id="pool-favorite" hidden>
+      {{ range $favorites }}
+        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+          {{ with .Resources.GetMatch "cover.*" }}
+            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+          {{ else }}
+            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
+            {{ with $cover }}
+              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+            {{ end }}
+          {{ end }}
+          <div class="card-body">
+            {{ if .Date }}
+              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
+            {{ end }}
+            <h3>{{ .Title }}</h3>
+            {{ with .Description }}
+              <p>{{ . }}</p>
+            {{ else }}
+              {{ with .Summary }}
+                <p>{{ . | plainify | truncate 120 }}</p>
+              {{ end }}
+            {{ end }}
+          </div>
+        </a>
+      {{ end }}
+    </div>
+
+    <div class="fresh-pool" id="pool-random" hidden>
+      {{ range $allowed }}
+        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+          {{ with .Resources.GetMatch "cover.*" }}
+            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+          {{ else }}
+            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
+            {{ with $cover }}
+              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+            {{ end }}
+          {{ end }}
+          <div class="card-body">
+            {{ if .Date }}
+              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
+            {{ end }}
+            <h3>{{ .Title }}</h3>
+            {{ with .Description }}
+              <p>{{ . }}</p>
+            {{ else }}
+              {{ with .Summary }}
+                <p>{{ . | plainify | truncate 120 }}</p>
+              {{ end }}
+            {{ end }}
+          </div>
+        </a>
+      {{ end }}
+    </div>
+
   </div>
 </section>
+<!-- ===== КОНЕЦ КАРТОЧКИ СВЕЖЕЕ ===== -->
+<!-- ===== КОНЕЦ КАРТОЧКИ СВЕЖЕЕ ===== -->
 
 <!-- ===== ОБО МНЕ ===== -->
 <section class="about-section" id="about">
@@ -147,7 +213,8 @@
       {{ $postsSection := site.GetPage "/posts" }}
 
       {{ with $postsSection }}
-        {{ $regions := .Sections }}
+        {{/* ByWeight заставит Hugo сортировать по weight из _index.md */}}
+        {{ $regions := .Sections.ByWeight }}
 
         {{ if $regions }}
           <div class="region-accordion">
@@ -160,7 +227,16 @@
                   aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
                   aria-controls="region-panel-{{ $key }}">
                   <span class="region-name">{{ $region.Title }}</span>
-                  <span class="region-count">{{ len $region.Sections }}</span>
+                  
+                  {{/* Считаем страны и статьи */}}
+                  {{ $count := 0 }}
+                  {{ if $region.Sections }}
+                    {{ $count = len $region.Sections }}
+                  {{ else }}
+                    {{ $count = len $region.RegularPages }}
+                  {{ end }}
+                  <span class="region-count">{{ $count }}</span>
+                  
                   <span class="region-chevron" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -171,7 +247,9 @@
                 <div class="region-body" id="region-panel-{{ $key }}" role="region">
                   <div class="region-body-inner">
                     {{ $countries := $region.Sections }}
+                    
                     {{ if $countries }}
+                      <!-- Если это регион (Европа, Кавказ), выводим страны -->
                       <div class="country-chips">
                         {{ range $countries }}
                           <a href="{{ .RelPermalink }}" class="country-chip">
@@ -185,20 +263,33 @@
                         {{ end }}
                       </div>
                     {{ else }}
-                      <p class="countries-empty">В этом регионе пока нет стран.</p>
+                      <!-- Если это папка со статьями (Советы), выводим сами статьи -->
+                      {{ $articles := $region.RegularPages }}
+                      {{ if $articles }}
+                        <div class="region-articles">
+                          <ul>
+                            {{ range $articles }}
+                              <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                            {{ end }}
+                          </ul>
+                        </div>
+                      {{ else }}
+                        <p class="countries-empty">Здесь пока нет материалов.</p>
+                      {{ end }}
                     {{ end }}
+                    
                   </div>
                 </div>
-              </div>
-            {{ end }}
-          </div>
+              </div> <!-- Закрыли region-item -->
+            {{ end }} <!-- Закрыли range $regions -->
+          </div> <!-- Закрыли region-accordion -->
         {{ else }}
           <p>Разделы регионов не найдены...</p>
-        {{ end }}
+        {{ end }} <!-- Закрыли if $regions -->
 
       {{ else }}
         <p>Раздел /posts/ не найден.</p>
-      {{ end }}
+      {{ end }} <!-- Закрыли with $postsSection -->
 
     </div>
   </div>

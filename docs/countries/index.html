@@ -12,7 +12,8 @@
 
 <header id="siteHeader"></header>
 
-
+<main id="content">
+  
 
 
 <section class="page-hero countries-hero">
@@ -39,13 +40,13 @@
             
             <button
               class="countries-tab active"
-              id="tab-europe"
-              data-region="europe"
+              id="tab-general"
+              data-region="general"
               role="tab"
               aria-selected="true"
-              aria-controls="panel-europe"
+              aria-controls="panel-general"
               tabindex="0">
-              Европа
+              Советы, лайфхаки, рекомендации
             </button>
           
             
@@ -58,6 +59,30 @@
               aria-controls="panel-caucasus"
               tabindex="-1">
               Кавказ
+            </button>
+          
+            
+            <button
+              class="countries-tab"
+              id="tab-central-asia"
+              data-region="central-asia"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-central-asia"
+              tabindex="-1">
+              Средняя Азия
+            </button>
+          
+            
+            <button
+              class="countries-tab"
+              id="tab-europe"
+              data-region="europe"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-europe"
+              tabindex="-1">
+              Европа
             </button>
           
             
@@ -96,18 +121,6 @@
               СНГ
             </button>
           
-            
-            <button
-              class="countries-tab"
-              id="tab-central-asia"
-              data-region="central-asia"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-central-asia"
-              tabindex="-1">
-              Средняя Азия
-            </button>
-          
         </div>
 
         
@@ -116,11 +129,161 @@
             
             <div
               class="countries-panel active"
+              id="panel-general"
+              data-region="general"
+              role="tabpanel"
+              aria-labelledby="tab-general"
+              >
+
+              
+              
+                <p class="countries-empty">В этом регионе пока нет стран.</p>
+              
+            </div>
+          
+            
+            <div
+              class="countries-panel"
+              id="panel-caucasus"
+              data-region="caucasus"
+              role="tabpanel"
+              aria-labelledby="tab-caucasus"
+              hidden>
+
+              
+              
+
+                <div class="countries-carousel-wrapper">
+                  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
+                  
+                  <div class="countries-carousel-viewport">
+                    
+                      <a href="/posts/caucasus/georgia/" class="country-card">
+                        <div class="country-card-img">
+                          
+                            <img src="/posts/caucasus/georgia/cover.jpg" alt="Страны" loading="lazy">
+                          
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            Кавказ
+                          </span>
+                          <h3>Грузия</h3>
+                          
+                            <p>Страна хачапури, вина и легенд</p>
+                          
+                        </div>
+                      </a>
+                    
+                      <a href="/posts/caucasus/armenia/" class="country-card">
+                        <div class="country-card-img">
+                          
+                            <img src="/posts/caucasus/armenia/cover.jpg" alt="Страны" loading="lazy">
+                          
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            Кавказ
+                          </span>
+                          <h3>Армения</h3>
+                          
+                            <p>край Арарата и древних храмов, хранящий память тысячелетий</p>
+                          
+                        </div>
+                      </a>
+                    
+                      <a href="/posts/caucasus/azerbaijan/" class="country-card">
+                        <div class="country-card-img">
+                          
+                            <img src="/posts/caucasus/azerbaijan/cover.jpg" alt="Страны" loading="lazy">
+                          
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            Кавказ
+                          </span>
+                          <h3>Азербайджан</h3>
+                          
+                            <p>Страна огней, чая и ковров</p>
+                          
+                        </div>
+                      </a>
+                    
+                  </div>
+
+                  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
+                </div>
+
+              
+            </div>
+          
+            
+            <div
+              class="countries-panel"
+              id="panel-central-asia"
+              data-region="central-asia"
+              role="tabpanel"
+              aria-labelledby="tab-central-asia"
+              hidden>
+
+              
+              
+
+                <div class="countries-carousel-wrapper">
+                  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
+                  
+                  <div class="countries-carousel-viewport">
+                    
+                      <a href="/posts/central-asia/uzbekistan/" class="country-card">
+                        <div class="country-card-img">
+                          
+                            <img src="/posts/central-asia/uzbekistan/cover.jpg" alt="Страны" loading="lazy">
+                          
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            Средняя Азия
+                          </span>
+                          <h3>Узбекистан</h3>
+                          
+                            <p>Край голубых куполов, Великого шёлкового пути, плова и хлопка</p>
+                          
+                        </div>
+                      </a>
+                    
+                      <a href="/posts/central-asia/tajikistan/" class="country-card">
+                        <div class="country-card-img">
+                          
+                            <img src="/posts/central-asia/tajikistan/cover.jpg" alt="Страны" loading="lazy">
+                          
+                        </div>
+                        <div class="country-card-body">
+                          <span class="country-card-region">
+                            Средняя Азия
+                          </span>
+                          <h3>Таджикистан</h3>
+                          
+                            <p>Страна горных вершин, кристальных рек и голубых озёр</p>
+                          
+                        </div>
+                      </a>
+                    
+                  </div>
+
+                  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
+                </div>
+
+              
+            </div>
+          
+            
+            <div
+              class="countries-panel"
               id="panel-europe"
               data-region="europe"
               role="tabpanel"
               aria-labelledby="tab-europe"
-              >
+              hidden>
 
               
               
@@ -262,82 +425,6 @@
                           <h3>Южный Кипр</h3>
                           
                             <p>земля Афродиты и ласкового Средиземноморья</p>
-                          
-                        </div>
-                      </a>
-                    
-                  </div>
-
-                  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
-                </div>
-
-              
-            </div>
-          
-            
-            <div
-              class="countries-panel"
-              id="panel-caucasus"
-              data-region="caucasus"
-              role="tabpanel"
-              aria-labelledby="tab-caucasus"
-              hidden>
-
-              
-              
-
-                <div class="countries-carousel-wrapper">
-                  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
-                  
-                  <div class="countries-carousel-viewport">
-                    
-                      <a href="/posts/caucasus/georgia/" class="country-card">
-                        <div class="country-card-img">
-                          
-                            <img src="/posts/caucasus/georgia/cover.jpg" alt="Страны" loading="lazy">
-                          
-                        </div>
-                        <div class="country-card-body">
-                          <span class="country-card-region">
-                            Кавказ
-                          </span>
-                          <h3>Грузия</h3>
-                          
-                            <p>Страна хачапури, вина и легенд</p>
-                          
-                        </div>
-                      </a>
-                    
-                      <a href="/posts/caucasus/azerbaijan/" class="country-card">
-                        <div class="country-card-img">
-                          
-                            <img src="/posts/caucasus/azerbaijan/cover.jpg" alt="Страны" loading="lazy">
-                          
-                        </div>
-                        <div class="country-card-body">
-                          <span class="country-card-region">
-                            Кавказ
-                          </span>
-                          <h3>Азербайджан</h3>
-                          
-                            <p>Страна огней, чая и ковров</p>
-                          
-                        </div>
-                      </a>
-                    
-                      <a href="/posts/caucasus/armenia/" class="country-card">
-                        <div class="country-card-img">
-                          
-                            <img src="/posts/caucasus/armenia/cover.jpg" alt="Страны" loading="lazy">
-                          
-                        </div>
-                        <div class="country-card-body">
-                          <span class="country-card-region">
-                            Кавказ
-                          </span>
-                          <h3>Армения</h3>
-                          
-                            <p>край Арарата и древних храмов, хранящий память тысячелетий</p>
                           
                         </div>
                       </a>
@@ -682,65 +769,6 @@
               
             </div>
           
-            
-            <div
-              class="countries-panel"
-              id="panel-central-asia"
-              data-region="central-asia"
-              role="tabpanel"
-              aria-labelledby="tab-central-asia"
-              hidden>
-
-              
-              
-
-                <div class="countries-carousel-wrapper">
-                  <button class="carousel-arrow carousel-arrow-prev" aria-label="Назад">‹</button>
-                  
-                  <div class="countries-carousel-viewport">
-                    
-                      <a href="/posts/central-asia/tajikistan/" class="country-card">
-                        <div class="country-card-img">
-                          
-                            <img src="/posts/central-asia/tajikistan/cover.jpg" alt="Страны" loading="lazy">
-                          
-                        </div>
-                        <div class="country-card-body">
-                          <span class="country-card-region">
-                            Средняя Азия
-                          </span>
-                          <h3>Таджикистан</h3>
-                          
-                            <p>Страна горных вершин, кристальных рек и голубых озёр</p>
-                          
-                        </div>
-                      </a>
-                    
-                      <a href="/posts/central-asia/uzbekistan/" class="country-card">
-                        <div class="country-card-img">
-                          
-                            <img src="/posts/central-asia/uzbekistan/cover.jpg" alt="Страны" loading="lazy">
-                          
-                        </div>
-                        <div class="country-card-body">
-                          <span class="country-card-region">
-                            Средняя Азия
-                          </span>
-                          <h3>Узбекистан</h3>
-                          
-                            <p>Край голубых куполов, Великого шёлкового пути, плова и хлопка</p>
-                          
-                        </div>
-                      </a>
-                    
-                  </div>
-
-                  <button class="carousel-arrow carousel-arrow-next" aria-label="Вперёд">›</button>
-                </div>
-
-              
-            </div>
-          
         </div>
 
       
@@ -750,6 +778,7 @@
 </main>
 
 
+</main>
 
 
 <footer>

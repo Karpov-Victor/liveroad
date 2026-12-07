@@ -13,7 +13,8 @@
 
 <header id="siteHeader"></header>
 
-
+<main id="content">
+  
 
 
 <div class="carousel" id="top">
@@ -71,6 +72,8 @@
 
 
 
+
+
 <section id="fresh">
   <div class="container">
     <div class="section-header">
@@ -78,46 +81,188 @@
         <h2 class="section-title">Свежее в блоге</h2>
         <p class="section-subtitle">Что было в последних поездках</p>
       </div>
-      
-      <a href="/posts/" class="section-link">Все записи →</a>
+      <a href="posts/" class="section-link">Все записи →</a>
     </div>
-    <div class="card-grid">
+
+    
+    
+    
+
+    <div class="card-grid" id="fresh-grid">
+
       
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?hiking,trail" alt="Поход"></div>
-        <div class="card-body">
-          <span class="card-tag">12 ноября 2026</span>
-          <h3>Как я прошёл 80 км по Ликийской тропе</h3>
-          <p>Маршрут, ночёвки, вода и советы по логистике — без романтики.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?street,food,istanbul" alt="Еда"></div>
-        <div class="card-body">
-          <span class="card-tag">28 октября 2026</span>
-          <h3>Уличная еда Стамбула: что пробовать</h3>
-          <p>От симита до кокореча — топ-7 точек, проверенных лично.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?train,journey" alt="Поезд"></div>
-        <div class="card-body">
-          <span class="card-tag">5 октября 2026</span>
-          <h3>Ночной поезд Тбилиси — Ереван: как это</h3>
-          <p>Плюсы, минусы и почему это лучше автобуса.</p>
-        </div>
-      </a>
-      <a href="#" class="card">
-        <div class="card-img"><img src="https://source.unsplash.com/random/600x400?budget,travel,notebook" alt="Бюджет"></div>
-        <div class="card-body">
-          <span class="card-tag">20 сентября 2026</span>
-          <h3>Сколько стоит месяц в Тбилиси</h3>
-          <p>Жильё, еда, транспорт — реальные цифры из личного опыта.</p>
-        </div>
-      </a>
+      <div class="fresh-slot" id="slot-favorite"></div>
+
+      
+      
+        <a href="/posts/caucasus/armenia/arm-2025-11-20-general/" class="card" data-id="/posts/caucasus/armenia/arm-2025-11-20-general/">
+          
+            <div class="card-img"><img src="/posts/caucasus/armenia/arm-2025-11-20-general/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">20 января 2025</span>
+            
+            <h3>Армения - страна монастырей и красивой природы</h3>
+            
+              <p>Армения - страна монастырей и красивой природы</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/caucasus/azerbaijan/aze-2023-11-18-general/" class="card" data-id="/posts/caucasus/azerbaijan/aze-2023-11-18-general/">
+          
+            <div class="card-img"><img src="/posts/caucasus/azerbaijan/aze-2023-11-18-general/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">18 января 2023</span>
+            
+            <h3>Азербайджан - страна огня и чая</h3>
+            
+              <p>В статье я раскажу о своей поездке в Азербаджан, что понравилось, что посетить</p>
+            
+          </div>
+        </a>
+      
+
+      
+      <div class="fresh-slot" id="slot-random"></div>
     </div>
+
+    
+    <div class="fresh-pool" id="pool-favorite" hidden>
+      
+        <a href="/posts/general/2021-11-10-two-hours-airport/" class="card" data-id="/posts/general/2021-11-10-two-hours-airport/">
+          
+            <div class="card-img"><img src="/posts/general/2021-11-10-two-hours-airport/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">10 января 2021</span>
+            
+            <h3>Почему надо приезжать в аэропорт за 2 часа?</h3>
+            
+              <p>Приезжайте в аэропорт минимум за два часа! Но почему? Попробуем разобраться вместе</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/general/2021-04-06-travel-secrets-pricing/" class="card" data-id="/posts/general/2021-04-06-travel-secrets-pricing/">
+          
+            <div class="card-img"><img src="/posts/general/2021-04-06-travel-secrets-pricing/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">6 января 2021</span>
+            
+            <h3>Секреты путешествия. Ценообразование.</h3>
+            
+              <p>Разбираемся из чего складываются расходы в путешествиях и почему даже в пределах одной страны это всегда разные цифры.</p>
+            
+          </div>
+        </a>
+      
+    </div>
+
+    <div class="fresh-pool" id="pool-random" hidden>
+      
+        <a href="/posts/caucasus/armenia/arm-2025-11-20-general/" class="card" data-id="/posts/caucasus/armenia/arm-2025-11-20-general/">
+          
+            <div class="card-img"><img src="/posts/caucasus/armenia/arm-2025-11-20-general/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">20 января 2025</span>
+            
+            <h3>Армения - страна монастырей и красивой природы</h3>
+            
+              <p>Армения - страна монастырей и красивой природы</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/caucasus/azerbaijan/aze-2023-11-18-general/" class="card" data-id="/posts/caucasus/azerbaijan/aze-2023-11-18-general/">
+          
+            <div class="card-img"><img src="/posts/caucasus/azerbaijan/aze-2023-11-18-general/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">18 января 2023</span>
+            
+            <h3>Азербайджан - страна огня и чая</h3>
+            
+              <p>В статье я раскажу о своей поездке в Азербаджан, что понравилось, что посетить</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/" class="card" data-id="/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/">
+          
+            <div class="card-img"><img src="/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">14 января 2023</span>
+            
+            <h3>Узбекистан. Топ-10 самых эмоциональных мест</h3>
+            
+              <p>Узбекситан. ТОП-10 самых эмоциональных достопримечательностей страны</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/general/2021-11-10-two-hours-airport/" class="card" data-id="/posts/general/2021-11-10-two-hours-airport/">
+          
+            <div class="card-img"><img src="/posts/general/2021-11-10-two-hours-airport/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">10 января 2021</span>
+            
+            <h3>Почему надо приезжать в аэропорт за 2 часа?</h3>
+            
+              <p>Приезжайте в аэропорт минимум за два часа! Но почему? Попробуем разобраться вместе</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/general/2021-04-06-travel-secrets-pricing/" class="card" data-id="/posts/general/2021-04-06-travel-secrets-pricing/">
+          
+            <div class="card-img"><img src="/posts/general/2021-04-06-travel-secrets-pricing/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">6 января 2021</span>
+            
+            <h3>Секреты путешествия. Ценообразование.</h3>
+            
+              <p>Разбираемся из чего складываются расходы в путешествиях и почему даже в пределах одной страны это всегда разные цифры.</p>
+            
+          </div>
+        </a>
+      
+        <a href="/posts/general/2021-03-21-health-insurance/" class="card" data-id="/posts/general/2021-03-21-health-insurance/">
+          
+            <div class="card-img"><img src="/posts/general/2021-03-21-health-insurance/cover.jpg" alt="LiveRoad project"></div>
+          
+          <div class="card-body">
+            
+              <span class="card-tag">21 января 2021</span>
+            
+            <h3>Страховка в путешествии. Надо?</h3>
+            
+              <p>В статье разбирамся так ли нужна страховка в путешествии или можно сэкономить</p>
+            
+          </div>
+        </a>
+      
+    </div>
+
   </div>
 </section>
+
+
 
 
 <section class="about-section" id="about">
@@ -163,6 +308,7 @@
 
       
         
+        
 
         
           <div class="region-accordion">
@@ -173,9 +319,176 @@
                   class="region-header"
                   type="button"
                   aria-expanded="true"
+                  aria-controls="region-panel-general">
+                  <span class="region-name">Советы, лайфхаки, рекомендации</span>
+                  
+                  
+                  
+                  
+                    
+                  
+                  <span class="region-count">3</span>
+                  
+                  <span class="region-chevron" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+
+                <div class="region-body" id="region-panel-general" role="region">
+                  <div class="region-body-inner">
+                    
+                    
+                    
+                      
+                      
+                      
+                        <div class="region-articles">
+                          <ul>
+                            
+                              <li><a href="/posts/general/2021-11-10-two-hours-airport/">Почему надо приезжать в аэропорт за 2 часа?</a></li>
+                            
+                              <li><a href="/posts/general/2021-04-06-travel-secrets-pricing/">Секреты путешествия. Ценообразование.</a></li>
+                            
+                              <li><a href="/posts/general/2021-03-21-health-insurance/">Страховка в путешествии. Надо?</a></li>
+                            
+                          </ul>
+                        </div>
+                      
+                    
+                    
+                  </div>
+                </div>
+              </div> 
+            
+              
+              <div class="region-item">
+                <button
+                  class="region-header"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="region-panel-caucasus">
+                  <span class="region-name">Кавказ</span>
+                  
+                  
+                  
+                  
+                    
+                  
+                  <span class="region-count">3</span>
+                  
+                  <span class="region-chevron" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+
+                <div class="region-body" id="region-panel-caucasus" role="region">
+                  <div class="region-body-inner">
+                    
+                    
+                    
+                      
+                      <div class="country-chips">
+                        
+                          <a href="/posts/caucasus/georgia/" class="country-chip">
+                            
+                              <img src="/posts/caucasus/georgia/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Грузия</span>
+                          </a>
+                        
+                          <a href="/posts/caucasus/armenia/" class="country-chip">
+                            
+                              <img src="/posts/caucasus/armenia/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Армения</span>
+                          </a>
+                        
+                          <a href="/posts/caucasus/azerbaijan/" class="country-chip">
+                            
+                              <img src="/posts/caucasus/azerbaijan/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Азербайджан</span>
+                          </a>
+                        
+                      </div>
+                    
+                    
+                  </div>
+                </div>
+              </div> 
+            
+              
+              <div class="region-item">
+                <button
+                  class="region-header"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="region-panel-central-asia">
+                  <span class="region-name">Средняя Азия</span>
+                  
+                  
+                  
+                  
+                    
+                  
+                  <span class="region-count">2</span>
+                  
+                  <span class="region-chevron" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+
+                <div class="region-body" id="region-panel-central-asia" role="region">
+                  <div class="region-body-inner">
+                    
+                    
+                    
+                      
+                      <div class="country-chips">
+                        
+                          <a href="/posts/central-asia/uzbekistan/" class="country-chip">
+                            
+                              <img src="/posts/central-asia/uzbekistan/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Узбекистан</span>
+                          </a>
+                        
+                          <a href="/posts/central-asia/tajikistan/" class="country-chip">
+                            
+                              <img src="/posts/central-asia/tajikistan/cover.jpg" alt="LiveRoad project" loading="lazy">
+                            
+                            <span class="country-chip-name">Таджикистан</span>
+                          </a>
+                        
+                      </div>
+                    
+                    
+                  </div>
+                </div>
+              </div> 
+            
+              
+              <div class="region-item">
+                <button
+                  class="region-header"
+                  type="button"
+                  aria-expanded="false"
                   aria-controls="region-panel-europe">
                   <span class="region-name">Европа</span>
+                  
+                  
+                  
+                  
+                    
+                  
                   <span class="region-count">8</span>
+                  
                   <span class="region-chevron" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -187,6 +500,8 @@
                   <div class="region-body-inner">
                     
                     
+                    
+                      
                       <div class="country-chips">
                         
                           <a href="/posts/europe/malta/" class="country-chip">
@@ -247,58 +562,10 @@
                         
                       </div>
                     
-                  </div>
-                </div>
-              </div>
-            
-              
-              <div class="region-item">
-                <button
-                  class="region-header"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="region-panel-caucasus">
-                  <span class="region-name">Кавказ</span>
-                  <span class="region-count">3</span>
-                  <span class="region-chevron" aria-hidden="true">
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                  </span>
-                </button>
-
-                <div class="region-body" id="region-panel-caucasus" role="region">
-                  <div class="region-body-inner">
-                    
-                    
-                      <div class="country-chips">
-                        
-                          <a href="/posts/caucasus/georgia/" class="country-chip">
-                            
-                              <img src="/posts/caucasus/georgia/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Грузия</span>
-                          </a>
-                        
-                          <a href="/posts/caucasus/azerbaijan/" class="country-chip">
-                            
-                              <img src="/posts/caucasus/azerbaijan/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Азербайджан</span>
-                          </a>
-                        
-                          <a href="/posts/caucasus/armenia/" class="country-chip">
-                            
-                              <img src="/posts/caucasus/armenia/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Армения</span>
-                          </a>
-                        
-                      </div>
                     
                   </div>
                 </div>
-              </div>
+              </div> 
             
               
               <div class="region-item">
@@ -308,7 +575,14 @@
                   aria-expanded="false"
                   aria-controls="region-panel-asia">
                   <span class="region-name">Азия</span>
+                  
+                  
+                  
+                  
+                    
+                  
                   <span class="region-count">8</span>
+                  
                   <span class="region-chevron" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -320,6 +594,8 @@
                   <div class="region-body-inner">
                     
                     
+                    
+                      
                       <div class="country-chips">
                         
                           <a href="/posts/asia/vietnam/" class="country-chip">
@@ -380,9 +656,10 @@
                         
                       </div>
                     
+                    
                   </div>
                 </div>
-              </div>
+              </div> 
             
               
               <div class="region-item">
@@ -392,7 +669,14 @@
                   aria-expanded="false"
                   aria-controls="region-panel-other-country">
                   <span class="region-name">Другие страны</span>
+                  
+                  
+                  
+                  
+                    
+                  
                   <span class="region-count">2</span>
+                  
                   <span class="region-chevron" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -404,6 +688,8 @@
                   <div class="region-body-inner">
                     
                     
+                    
+                      
                       <div class="country-chips">
                         
                           <a href="/posts/other-country/egypt/" class="country-chip">
@@ -422,9 +708,10 @@
                         
                       </div>
                     
+                    
                   </div>
                 </div>
-              </div>
+              </div> 
             
               
               <div class="region-item">
@@ -434,7 +721,14 @@
                   aria-expanded="false"
                   aria-controls="region-panel-cis">
                   <span class="region-name">СНГ</span>
+                  
+                  
+                  
+                  
+                    
+                  
                   <span class="region-count">5</span>
+                  
                   <span class="region-chevron" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                       <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -446,6 +740,8 @@
                   <div class="region-body-inner">
                     
                     
+                    
+                      
                       <div class="country-chips">
                         
                           <a href="/posts/cis/belarus/" class="country-chip">
@@ -485,56 +781,15 @@
                         
                       </div>
                     
-                  </div>
-                </div>
-              </div>
-            
-              
-              <div class="region-item">
-                <button
-                  class="region-header"
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls="region-panel-central-asia">
-                  <span class="region-name">Средняя Азия</span>
-                  <span class="region-count">2</span>
-                  <span class="region-chevron" aria-hidden="true">
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <path d="M3 5L7 9L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                  </span>
-                </button>
-
-                <div class="region-body" id="region-panel-central-asia" role="region">
-                  <div class="region-body-inner">
-                    
-                    
-                      <div class="country-chips">
-                        
-                          <a href="/posts/central-asia/tajikistan/" class="country-chip">
-                            
-                              <img src="/posts/central-asia/tajikistan/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Таджикистан</span>
-                          </a>
-                        
-                          <a href="/posts/central-asia/uzbekistan/" class="country-chip">
-                            
-                              <img src="/posts/central-asia/uzbekistan/cover.jpg" alt="LiveRoad project" loading="lazy">
-                            
-                            <span class="country-chip-name">Узбекистан</span>
-                          </a>
-                        
-                      </div>
                     
                   </div>
                 </div>
-              </div>
-            
-          </div>
-        
+              </div> 
+             
+          </div> 
+         
 
-      
+       
 
     </div>
   </div>
@@ -619,6 +874,7 @@
 </section>
 
 
+</main>
 
 
 <footer>

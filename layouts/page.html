@@ -3,7 +3,7 @@
 <article class="post-single">
   <div class="container">
     <header class="post-header">
-      <h1>{{ .Title }}</h1>
+<h1>{{ .Title | safeHTML }}</h1>
       {{ if .Date }}
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 января 2006" }}</time>
       {{ end }}
@@ -13,7 +13,7 @@
       {{ .Content }}
     </div>
 
-    <footer class="post-footer">
+    <div class="post-footer">
       {{ with .GetTerms "tags" }}
         <div class="post-tags-footer">
           Теги:
@@ -23,7 +23,7 @@
         </div>
       {{ end }}
       <a href="{{ "/posts/" | relURL }}">← Все статьи</a>
-    </footer>
+    </div>
   </div>
 </article>
 

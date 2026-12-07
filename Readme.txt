@@ -14,3 +14,8 @@ hugo --destination docs --cleanDestinationDir --gc --minify
 
 hugo --destination docs --cleanDestinationDir --gc --baseURL "https://karpov-victor.github.io/liveroad/"
 hugo --destination docs --cleanDestinationDir --gc
+
+https://www.amcharts.com/svg-maps/
+
+Используемые для фильтрации фотографий теги:
+архитектура, природа, горы, море, закат, улица, люди, еда, храм, транспорт
