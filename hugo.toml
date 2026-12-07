@@ -21,3 +21,8 @@ canonifyURLs = false
 
 [outputs]
 home = ['html', 'rss', 'json']
+
+[params]
+  countries_count = 27 	# количество посещенных стран
+  years_traveling = 15 	# сколько лет активно путешествую
+  reports = 85			# сколько статей и отчетов написал

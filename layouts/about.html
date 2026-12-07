@@ -27,15 +27,15 @@
   <div class="container">
     <div class="stats-grid">
       <div>
-        <div class="stat-number">27</div>
+        <div class="stat-number">{{ .Site.Params.countries_count }}</div>
         <div class="stat-label">стран</div>
       </div>
       <div>
-        <div class="stat-number">14</div>
+        <div class="stat-number">{{ .Site.Params.years_traveling }}</div>
         <div class="stat-label">лет в пути</div>
       </div>
       <div>
-        <div class="stat-number">40+</div>
+        <div class="stat-number">{{ .Site.Params.reports }}+</div>
         <div class="stat-label">отчётов</div>
       </div>
     </div>
