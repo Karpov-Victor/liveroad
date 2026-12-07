@@ -2,6 +2,8 @@ http://localhost:1313
 http://localhost:1313/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/
 http://localhost:1313/liveroad/
 
+hugo server --bind 0.0.0.0 --baseURL http://192.168.0.107:1313/
+
 hugo --destination docs	собирает сайт и кладёт результат в docs
 
 hugo --destination docs --gc --minify

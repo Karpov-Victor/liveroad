@@ -8,18 +8,6 @@
         <img src="{{ "images/common/about.jpg" | relURL }}" alt="Виктор Карпов, автор блога LiveRoad">
       </div>
 
-      <div class="hero-content">
-        <span class="hero-kicker">Автор</span>
-        <h1>Виктор Карпов</h1>
-        <p class="hero-role">Путешествую сам и вожу других</p>
-        <p class="hero-intro">Меня зовут Виктор, и последние {{ .Site.Params.years_traveling }} лет я езжу по миру — сам и с группами...</p>
-        <div class="hero-actions">
-          <a href="{{ "/" | relURL }}#tours" class="btn-primary">Будущие поездки →</a>
-          <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог →</a>
-        </div>
-      </div>
-
-      <!-- Цифры — внутри hero-inner, чтобы на мобильном встать над фото -->
       <div class="hero-stats">
         <div>
           <div class="stat-number">{{ .Site.Params.countries_count }}</div>
@@ -32,6 +20,17 @@
         <div>
           <div class="stat-number">{{ .Site.Params.reports }}+</div>
           <div class="stat-label">статей</div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <span class="hero-kicker">Автор</span>
+        <h1>Виктор Карпов</h1>
+        <p class="hero-role">Путешествую сам и вожу других</p>
+        <p class="hero-intro">Меня зовут Виктор, и последние {{ .Site.Params.years_traveling }} лет я езжу по миру — сам и с группами.</p>
+        <div class="hero-actions">
+          <a href="{{ "/" | relURL }}#tours" class="btn-primary">Будущие поездки →</a>
+          <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог →</a>
         </div>
       </div>
 
