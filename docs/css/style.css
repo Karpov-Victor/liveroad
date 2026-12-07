@@ -845,31 +845,55 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
     color: #fff;
   }
+/* Общее правило — для всех экранов */
+.hero-actions .btn-primary,
+.hero-actions .btn-outline {
+  min-width: 200px;
+  text-align: center;
+}
+
 @media (max-width: 820px) {
   .hero {
     padding: 80px 0 48px;   /* было 140px 0 72px */
   }
+  .hero-actions {
+    justify-content: center;
+    margin-top: 12px;   /* опускаем кнопки чуть ниже */
+  }
 }
-/* Десктоп: фото слева, текст справа, цифры под обоими */
+
+/* Десктоп: фото слева, справа — колонка с текстом, цифрами и кнопками */
 .hero-inner {
   display: grid;
   grid-template-columns: 400px 1fr;
-  grid-template-areas:
-    "photo content"
-    "stats stats";
   gap: 40px 56px;
   align-items: center;
 }
 
-.hero-photo { grid-area: photo; }
-.hero-content { grid-area: content; }
-.hero-stats {
-  grid-area: stats;
+.hero-photo {
+  aspect-ratio: 3 / 4;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #374151;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 8px 20px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.hero-content {
   display: flex;
-  justify-content: center;
-  gap: 48px;
-  text-align: center;
-  padding-top: 8px;
+  flex-direction: column;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  margin: 20px 0 24px;
+}
+
+.hero-stats > div {
+  text-align: left;
 }
 
 /* Мобильный: фото → цифры → текст */
@@ -956,15 +980,16 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     border-color: #d65a3d;
     transform: translateY(-2px);
   }
-  .btn-outline {
-    background: transparent;
-    color: #ffb703;
-    border: 2px solid #ffb703;
-  }
-  .btn-outline:hover {
-    background: #ffb703;
-    color: #1a1a2e;
-  }
+.btn-outline {
+  background: #e76f51;
+  color: #fff;
+  border: 2px solid #e76f51;
+}
+.btn-outline:hover {
+  background: #d65a3d;
+  border-color: #d65a3d;
+  transform: translateY(-2px);
+}
 
   /* ===== Цифры ===== */
   .stats {
@@ -1230,6 +1255,103 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     color: #1a1a2e;
     transform: translateY(-2px);
   }
+
+/* ===== Контакты — призыв ===== */
+.contacts-cta {
+  padding: 40px 0;
+  background: #fdf6ec;          /* тёплый светлый фон, не тёмный */
+}
+
+.contacts-cta-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  background: #fff;
+  border-radius: 24px;
+  padding: 48px 32px;
+  border: 1px solid #f3e4d4;
+box-shadow:
+  0 40px 100px rgba(0, 0, 0, 0.32),   /* самая дальняя */
+  0 16px 40px rgba(0, 0, 0, 0.22),    /* средняя */
+  0 4px 12px rgba(0, 0, 0, 0.12),     /* ближняя */
+  0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+.contacts-cta h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.contacts-cta p {
+  color: #6b7280;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  max-width: 520px;
+  margin: 0 auto 28px;
+}
+
+.contacts-grid {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  background: #e76f51;
+  color: #fff;
+  border: 2px solid #e76f51;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.contact-btn:hover {
+  background: #d65a3d;
+  border-color: #d65a3d;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .contacts-cta {
+    padding: 48px 0;
+  }
+  .contacts-cta-inner {
+    padding: 32px 20px;
+    border-radius: 16px;
+  }
+  .contact-btn {
+    flex: 1 1 100%;
+    max-width: 280px;
+  }
+}
+
+.tour-photo {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4 / 2;      /* было 21 / 9 — стало выше */
+  background: #e5e7eb;
+  max-width: 960px;
+  margin: 0 auto;
+  margin-top: 32px;   /* расстояние от контактов до картинки */
+  margin-bottom: 32px;   /* расстояние от контактов до картинки */
+}
+
+@media (max-width: 820px) {
+  .tour-photo {
+    border-radius: 0;
+    margin-top: 0px;   /* расстояние от контактов до картинки */
+    margin-bottom: 0px;   /* расстояние от контактов до картинки */
+
+  }
+}
 
 /* ===== ===конец стилей страницы about =================== */
 /* ===== ========================================== */
