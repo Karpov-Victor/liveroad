@@ -4,6 +4,7 @@
   if (!grid) return;
   const photos = Array.from(grid.querySelectorAll('.photo'));
   const emptyMsg = document.getElementById('gallery-empty');
+const intro = document.getElementById('gallery-intro');
 
   const rows = {
     region:  document.querySelector('[data-filter="region"]'),
@@ -25,6 +26,14 @@
 
   /* ===== Применение ===== */
   function applyFilters() {
+
+  const hasFilter = state.region || state.country || state.tags.length > 0;
+  if (intro) intro.hidden = hasFilter;
+  grid.hidden = !hasFilter;
+  emptyMsg.hidden = true;
+  if (!hasFilter) return;
+
+
     let visibleCount = 0;
 
     photos.forEach(p => {

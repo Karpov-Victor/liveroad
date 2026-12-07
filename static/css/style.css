@@ -738,6 +738,35 @@ font-size: clamp(35px, 6.7vw, 71px);
     .photo-place { font-size: .85rem; }
   }
 
+.photo-grid[hidden] { display: none !important; }
+
+.gallery-intro-img {
+max-width: 520px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin: 0 auto 20px;
+  display: block;
+  object-fit: cover;   /* ← вот это режет */
+}
+
+.gallery-intro h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 800;
+  margin-bottom: 10px;
+text-align: center;
+margin-bottom: 2px;   /* меньше между h2 и p */
+}
+
+.gallery-intro p {
+  color: #6b7280;
+  font-size: clamp(16px, 1.4vw, 19px);
+  max-width: 520px;
+  margin: 0 auto;
+text-align: center;
+margin: 0 auto 8px;   /* больше между p и картинкой */
+}
+
 /* ===== Галерея конец===== */
 
 
@@ -1591,7 +1620,7 @@ font-size: clamp(35px, 6.7vw, 71px);
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin: 32px 0 28px;
+  margin: 32px 0 12px;
 }
 
 .filter-row {

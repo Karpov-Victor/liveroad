@@ -64,6 +64,18 @@
       <button class="chip chip-reset" id="filter-reset">Сбросить</button>
     </div>
 
+    <!-- ===== Заглушка, если нет фильтров при первом переходе ===== -->
+<div class="gallery-intro" id="gallery-intro">
+  <h2>Выберите, что показать</h2>
+  <p>Регион, страну или тег — и фотографии появятся здесь.</p>
+{{ with resources.Get "gallery/LiveRoad_logo.jpg" }}
+{{ $logo := .Resize "800x webp q85" }}
+  <img src="{{ $logo.RelPermalink }}" width="{{ $logo.Width }}" height="{{ $logo.Height }}" alt="LiveRoad" class="gallery-intro-img">
+{{ end }}
+
+</div>
+
+
     <!-- ===== ОДНА СЕТКА ===== -->
     <div class="photo-grid" id="photo-grid">
       {{ range $sortedPhotos }}
