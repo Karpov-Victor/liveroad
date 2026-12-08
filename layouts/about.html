@@ -4,38 +4,32 @@
   <div class="container">
     <div class="hero-inner">
 
+      <!-- ФОТО СЛЕВА -->
       <div class="hero-photo">
         <img src="{{ "images/common/about.jpg" | relURL }}" alt="Виктор Карпов, автор блога LiveRoad">
       </div>
 
+      <!-- ТЕКСТ СПРАВА (включая верхнюю строку) -->
       <div class="hero-content">
-        <span class="hero-kicker">Автор</span>
+        <span class="hero-kicker">Путешественник, фотограф и автор сайта</span>
         <h1>Виктор Карпов</h1>
         <p class="hero-role">Путешествую сам и вожу других</p>
-        <p class="hero-intro">
-<p class="about-quote">{{ hugo.Data.site_texts.about_me.quote_me_long | markdownify }}</p>
-</p>
+        
+        <p class="hero-intro">{{ hugo.Data.site_texts.about_me.quote_me_long  | markdownify }}</p>
+      </div>
 
-        <div class="hero-stats">
-          <div>
-            <div class="stat-number">{{ .Site.Params.countries_count }}</div>
-            <div class="stat-label">стран</div>
-          </div>
-          <div>
-            <div class="stat-number">{{ .Site.Params.years_traveling }}</div>
-            <div class="stat-label">лет в пути</div>
-          </div>
-          <div>
-            <div class="stat-number">{{ .Site.Params.reports }}+</div>
-            <div class="stat-label">статей</div>
-          </div>
-        </div>
+      <!-- НИЖНЯЯ ЧАСТЬ: ЦИФРЫ ПОД ФОТО -->
+      <div class="hero-stats">
+        <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">стран</div></div>
+        <div><div class="stat-number">{{ .Site.Params.years_traveling }}</div><div class="stat-label">лет в пути</div></div>
+        <div><div class="stat-number">{{ .Site.Params.reports }}+</div><div class="stat-label">статей</div></div>
+      </div>
 
-        <div class="hero-actions">
-          <a href="{{ "/" | relURL }}#tours" class="btn-primary">Будущие поездки</a>
-          <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог</a>
-	  <a href="#contacts" class="btn-outline">Связаться</a>
-        </div>
+      <!-- НИЖНЯЯ ЧАСТЬ: КНОПКИ ПОД ТЕКСТОМ (НА ОДНОМ УРОВНЕ С ЦИФРАМИ) -->
+      <div class="hero-actions">
+        <a href="{{ "/" | relURL }}#tours" class="btn-primary">Будущие поездки</a>
+        <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог</a>
+        <a href="#contacts" class="btn-outline">Связаться</a>
       </div>
 
     </div>
