@@ -2,18 +2,19 @@
 
 <section class="posts-list">
   <div class="container">
-    <div class="section-header">
-      <div>
-        <h1 class="section-title">{{ .Title }}</h1>
-        <p class="section-subtitle">Все статьи блога</p>
+    
+    <!-- ===== ЗАГОЛОВОК ===== -->
+    <section class="page-title-simple">
+      <div class="title-row">
+        <h1>{{ .Title }}</h1>
+        <p class="title-desc"></p>
       </div>
-    </div>
+    </section>
 
     <!-- Кнопки фильтрации по тегам -->
     <div class="tag-filters" id="tagFilters">
       <button class="tag-filter active" data-tag="">Все</button>
       
-      {{/* Проверяем, есть ли вообще теги в системе, чтобы не было ошибки first */}}
       {{ with .Site.Taxonomies.tags }}
         {{ range first 12 .ByCount }}
           <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">

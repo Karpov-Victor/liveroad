@@ -1,5 +1,14 @@
 ﻿{{ define "main" }}
 
+<!-- ===== ЗАГОЛОВОК (как на других страницах) ===== -->
+<div class="page-title-simple">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<p>{{ . }}</p>{{ end }}
+  </div>
+</div>
+
+<!-- ===== КАРУСЕЛЬ ===== -->
 <section class="tours-hero">
   <div class="container">
     <div class="carousel carousel-compact" id="tours-carousel">

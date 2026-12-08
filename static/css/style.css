@@ -138,6 +138,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 24px;
+    margin-top: 0px;
   }
   .card {
     background: #fff; border-radius: 16px; overflow: hidden;
@@ -660,7 +661,7 @@ font-size: clamp(35px, 6.7vw, 71px);
 
 /* ===== Заголовок страницы ===== */
   .page-hero {
-    padding: 72px 0 20px;
+    padding: 72px 0 0px;
     background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
     color: #fff;
     text-align: center;
@@ -1120,6 +1121,7 @@ color: #111827;
   .principles {
     padding: 24px 0 24px;
     background: #f9fafb;
+    margin-top: 0px;
   }
   .section-title {
     font-size: clamp(26px, 3vw, 36px);
@@ -1516,7 +1518,8 @@ box-shadow:
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin-top: 2rem;
+  /* margin-top: 2rem; */
+  margin-top: 0px;
   margin-bottom: 2rem;
   padding-left: 64px;   /* сдвиг вправо на 64px */
 }
@@ -1555,7 +1558,7 @@ box-shadow:
 
 /* Заголовок страницы */
 .countries-hero {
-  padding: 4rem 0 0.3rem;
+  padding: 4rem 0 0px;
 }
 
 .countries-hero h1 {
@@ -1774,6 +1777,7 @@ box-shadow:
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 24px;
+  margin-top: 0;
 }
 
 .tag-filter {
@@ -2080,11 +2084,13 @@ box-shadow:
 }
 .tours-hero {
   padding-bottom: 12px;
+  padding-top: 0;
 }
 
 .tours-page .card-grid {
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 24px;
+  margin-top: 0px;
 }
 /* ============== Страница future_tours (конец) ================ */
 
@@ -2094,7 +2100,8 @@ box-shadow:
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin: 32px 0 12px;
+  margin: 0px 0 12px;
+  margin-top: 0px; /* поднимаем фильтры вверх, перекрывая отступ секции */
 }
 
 .filter-row {
@@ -2546,3 +2553,73 @@ box-shadow:
   }
 }
 /* ==================== КОНЕЦ ГАМБУРГЕР МЕНЮ ================================= */
+/* ===== Компактный заголовок для Галереи и Стран ===== */
+.page-title-simple {
+  padding: 80px 0 10px;  /* Отступ сверху (под шапку), снизу 0 */
+  text-align: left;    /* Выравнивание по левому краю */
+}
+/* Сдвигаем заголовок вправо, чтобы он встал ровно над кнопками */
+.page-title-simple h1,
+.page-title-simple p {
+  padding-left: 60px; /* Подберите значение: 16px, 24px или 32px */
+}
+
+/* Убираем переопределение шрифта для h1, чтобы он наследовал стили по умолчанию */
+.page-title-simple h1 {
+  font-weight: 800;
+  margin-bottom: 4px;  /* Оставляем только небольшой отступ снизу */
+}
+
+.page-title-simple p {
+  font-size: 1rem;
+  color: #6b7280;
+  max-width: 640px;
+  margin: 0;           /* Убираем центрирование */
+}
+
+/* ===== Заголовок с описанием в строку (для страницы Статей) ===== */
+.title-row {
+  display: flex;
+  align-items: baseline; /* Выравниваем по базовой линии текста */
+  gap: 24px;             /* Расстояние между H1 и описанием */
+  flex-wrap: wrap;       /* На узких экранах текст перенесется под H1 */
+}
+
+.title-row h1 {
+  margin: 0;             /* Убираем лишние отступы у заголовка */
+}
+
+.title-desc {
+  font-size: 1.1rem;     /* Размер шрифта описания (можно чуть крупнее) */
+  color: #6b7280;        /* Серый цвет */
+  margin: 0;
+  max-width: 600px;      /* Ограничиваем ширину, чтобы текст не улетал далеко */
+}
+
+/* Убираем лишний отступ у секции статей */
+.posts-list {
+  padding-top: 0 !important;
+}
+
+/* Убираем верхние отступы у блоков, идущих сразу после заголовка */
+.filters,
+.countries-tabs,
+.tag-filters,
+.tours-page .card-grid {
+  margin-top: 0;
+}
+
+/* ===== Прижимаем футер к низу экрана ===== */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Высота на весь экран */
+}
+
+main {
+  flex: 1 0 auto; /* Растягиваем основной контент, чтобы вытолкнуть футер вниз */
+}
+
+footer {
+  flex-shrink: 0; /* Запрещаем футеру сжиматься */
+}

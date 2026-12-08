@@ -1,10 +1,18 @@
 ﻿{{ define "main" }}
 
-<!-- ===== ЗАГОЛОВОК ===== -->
+<!-- ===== ЗАГОЛОВОК ===== 
 <section class="page-hero countries-hero">
   <div class="container">
     <h1>{{ .Title }}</h1>
     <p>{{ .Content }}</p>
+  </div>
+</section>
+-->
+<!-- ===== обычный ЗАГОЛОВОК =====  -->
+<section class="page-title-simple">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<p>{{ . }}</p>{{ end }}
   </div>
 </section>
 
