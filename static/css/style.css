@@ -173,10 +173,10 @@
 
 .about-card {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 400px 1fr;   /* ← 300px — ширина фото */
   gap: 48px;
-  align-items: center;
-  max-width: 960px;
+  align-items: start;       /* ← фото прижато к верху, а не по центру */
+/*  max-width: 960px;          или уберите, если карточка должна быть шире */
   margin: 0 auto;
   background: #fff;
   border-radius: 24px;
@@ -224,12 +224,21 @@
   line-height: 1.55;
   color: #4b5563;
   margin-bottom: 24px;
-  max-width: 520px;
+/*  max-width: 520px; ширина текста */
+  max-width: 90%;    /* текст займёт всю доступную ширину колонки */
+}
+.about-quote a {
+  color: #2563eb;              /* синий, как у ссылок в статьях */
+  text-decoration: underline;  /* подчёркивание */
+  transition: color 0.2s;
+}
+.about-quote a:hover {
+  color: #1d4ed8;              /* темнее при наведении */
 }
 .about-stats {
   display: flex;
   gap: 36px;
-  margin-bottom: 28px;
+  margin-bottom: 8px;
   flex-wrap: wrap;
 }
 .about-actions {
@@ -840,11 +849,11 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
 /* ===== ========================================== */
 /* ===== страница about ===== */
 /* ===== Hero ===== */
-  .hero {
-    padding: 140px 0 72px;
-    background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
-    color: #fff;
-  }
+.hero {
+  padding: 140px 0 72px;
+  background: #fdf6ec;   /* тёплый светлый фон, как у блока «Обо мне» на главной */
+  color: #1f2937;        /* тёмный текст для контраста */
+}
 /* Общее правило — для всех экранов */
 .hero-actions .btn-primary,
 .hero-actions .btn-outline {
@@ -869,6 +878,7 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
   gap: 40px 56px;
   align-items: center;
 }
+
 
 .hero-photo {
   aspect-ratio: 3 / 4;
@@ -938,6 +948,7 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
     letter-spacing: -1px;
     line-height: 1.1;
     margin-bottom: 10px;
+color: #111827;
   }
   .hero-role {
     font-size: clamp(18px, 1.8vw, 24px);

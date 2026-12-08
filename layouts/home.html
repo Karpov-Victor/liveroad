@@ -54,18 +54,13 @@
   <div class="dots"></div>
 </div>
 
-
-
-<!-- ===== НАЧАЛО КАРТОЧКИ СВЕЖЕЕ ===== -->
 <!-- ===== НАЧАЛО КАРТОЧКИ СВЕЖЕЕ ===== -->
 <section id="fresh">
   <div class="container">
     <div class="section-header">
-      <div>
-        <h2 class="section-title">Свежее в блоге</h2>
-        <p class="section-subtitle">Что было в последних поездках</p>
-      </div>
-      <a href="posts/" class="section-link">Все записи →</a>
+      <h2 class="section-title">Свежее в блоге</h2>
+      <p class="section-subtitle">Что было в последних поездках</p>
+      <a href="{{ "posts/" | relURL }}" class="btn-all-countries">Все записи →</a>
     </div>
 
     {{ $allowed := where .Site.RegularPages "Params.select_article" true }}
@@ -168,7 +163,6 @@
   </div>
 </section>
 <!-- ===== КОНЕЦ КАРТОЧКИ СВЕЖЕЕ ===== -->
-<!-- ===== КОНЕЦ КАРТОЧКИ СВЕЖЕЕ ===== -->
 
 <!-- ===== ОБО МНЕ ===== -->
 <section class="about-section" id="about">
@@ -179,10 +173,10 @@
         <img src="{{ "images/common/about.jpg" | relURL }}" alt="Виктор, автор блога LiveRoad">
       </div>
       <div class="about-content">
-        <span class="about-kicker">Автор</span>
+        <span class="about-kicker">Создатель сайта, путешественник и фотограф</span>
 	<h2>Виктор Карпов</h2>
 	<p class="about-role">Путешествую сам и вожу других</p>
-        <p class="about-quote">Разрабатываю и организую авторские туры: маршрут собираю сам — логистика, транспорт, жильё, локации — и еду с группой от начала до конца. А в блоге делюсь статьями, впечатлениями и гайдами со своих поездок.</p>
+	<p class="about-quote">{{ hugo.Data.site_texts.about_me.quote_me_short | markdownify }}</p>
         <div class="about-stats">
 <div class="about-stats">
   <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">стран</div></div>
@@ -368,13 +362,10 @@
 <section class="alt-bg" id="gallery">
   <div class="container">
     <div class="section-header">
-      <div>
-        <h2 class="section-title">Галерея</h2>
-        <p class="section-subtitle">Фотографии из поездок</p>
-      </div>
-      <a href="{{ "gallery/" | relURL }}" class="section-link">Все фото →</a>
+      <h2 class="section-title">Галерея</h2>
+      <p class="section-subtitle">Фотографии из поездок</p>
+      <a href="{{ "gallery/" | relURL }}" class="btn-all-countries">Все фото →</a>
     </div>
-
     <div class="gallery-mosaic" id="gallery-mosaic"></div>
   </div>
 </section>

@@ -12,7 +12,9 @@
         <span class="hero-kicker">Автор</span>
         <h1>Виктор Карпов</h1>
         <p class="hero-role">Путешествую сам и вожу других</p>
-        <p class="hero-intro">Меня зовут Виктор, и последние {{ .Site.Params.years_traveling }} лет я езжу по миру — сам и с группами...</p>
+        <p class="hero-intro">
+<p class="about-quote">{{ hugo.Data.site_texts.about_me.quote_me_long | markdownify }}</p>
+</p>
 
         <div class="hero-stats">
           <div>
