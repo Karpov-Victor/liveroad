@@ -15,7 +15,8 @@
     {{ $postsSection := site.GetPage "/posts" }}
 
     {{ with $postsSection }}
-      {{ $regions := .Sections }}
+{{ $regionsUnsorted := where .Sections "Params.region" true }}
+{{ $regions := sort $regionsUnsorted "Params.region_weight" "asc" }}
 
       {{ if $regions }}
 

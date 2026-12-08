@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+
+
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114931368', 'ym');
+
+    ym(114931368, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114931368" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+
+
+
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="base" content="/">
+  <title>Италия — LiveRoad</title>
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header id="siteHeader"></header>
+
+<main id="content">
+  
+
+<section class="posts-list">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h1 class="section-title">Италия</h1>
+        <p class="section-subtitle">Все статьи блога</p>
+      </div>
+    </div>
+
+    
+    <div class="tag-filters" id="tagFilters">
+      <button class="tag-filter active" data-tag="">Все</button>
+      
+      
+      
+    </div>
+
+    
+    <div class="card-grid" id="postsGrid">
+      
+        <p>Пока нет статей.</p>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('.tag-filter');
+  const cards = document.querySelectorAll('.post-card');
+  const grid = document.getElementById('postsGrid');
+
+  
+  if (!grid || filterButtons.length === 0) return; 
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+
+      const selectedTag = this.getAttribute('data-tag');
+
+      
+      cards.forEach(card => {
+        const cardTagsAttr = card.getAttribute('data-tags') || '';
+        const cardTags = cardTagsAttr.split(' ').filter(Boolean);
+        
+        
+        if (selectedTag === '' || cardTags.includes(selectedTag)) {
+          card.style.display = ''; 
+        } else {
+          card.style.display = 'none'; 
+        }
+      });
+    });
+  });
+});
+</script>
+
+
+</main>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>LiveRoad (автор Карпов Виктор)</h4>
+        <p>Личный блог о странах, маршрутах и честных отчётах.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://instagram.com/LvRoad" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://dzen.ru/liveroad" target="_blank" rel="noopener noreferrer">Яндекс Дзен</a>
+      </div>
+    </div>
+    <div class="footer-bottom">Карпов Виктор. © 2026 LiveRoad. Все фото, если не оговорено, авторские.</div>
+  </div>
+</footer>
+
+<script> window.SITE_BASEURL = "\/"; </script>
+<script src="/js/menu.js" defer></script>
+
+
+</body>
+</html>
+
+

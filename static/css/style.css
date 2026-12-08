@@ -907,7 +907,7 @@ margin: 0 auto 8px;   /* больше между p и картинкой */
   justify-content: center; /* цифры по центру под фото */
   gap: 56px;
     margin: 0px 0 24px;
-    margin-top: -24px; /* поднимаем цифры на 12px вверх */
+    margin-top: -6px; /* поднимаем цифры на 12px вверх */
 }
 .hero-stats > div {
   text-align: left;
@@ -1078,7 +1078,7 @@ color: #111827;
   }
 
   .stat-number {
-    font-size: clamp(36px, 4vw, 56px);
+    font-size: clamp(28px, 3vw, 48px);
     font-weight: 800;
     color: #e76f51;
     line-height: 1;
@@ -1435,6 +1435,7 @@ box-shadow:
   gap: 0.5rem;
   margin-top: 2rem;
   margin-bottom: 2rem;
+  padding-left: 64px;   /* сдвиг вправо на 64px */
 }
 
 .countries-tab {

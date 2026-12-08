@@ -28,9 +28,9 @@
       {{ range .Pages }}
         <a href="{{ .RelPermalink }}" class="card post-card"
            data-tags="{{ range .Params.tags }}{{ . | urlize }} {{ end }}">
-          {{ with .Params.cover }}
-            <div class="card-img"><img src="{{ . | relURL }}" alt="{{ $.Title }}"></div>
-          {{ end }}
+{{ with .Resources.GetMatch "cover.*" }}
+  <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
+{{ end }}
           <div class="card-body">
             {{ if .Date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
