@@ -84,7 +84,7 @@
             {{ end }}
           {{ end }}
           <div class="card-body">
-            {{ if .Date }}
+            {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
             {{ end }}
             <h3>{{ .Title }}</h3>
@@ -116,7 +116,7 @@
             {{ end }}
           {{ end }}
           <div class="card-body">
-            {{ if .Date }}
+            {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
             {{ end }}
             <h3>{{ .Title }}</h3>
@@ -144,7 +144,7 @@
             {{ end }}
           {{ end }}
           <div class="card-body">
-            {{ if .Date }}
+            {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
             {{ end }}
             <h3>{{ .Title }}</h3>

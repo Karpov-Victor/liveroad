@@ -33,18 +33,24 @@
   <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
 {{ end }}
           <div class="card-body">
-            {{ if .Date }}
+            {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
             {{ end }}
             <h3>{{ .Title }}</h3>
-            {{ with .Summary }}
-              <p>{{ . | plainify | truncate 120 }}</p>
-            {{ end }}
+{{ with .Description }}
+  <p>{{ . }}</p>
+{{ else }}
+  {{ with .Summary }}
+    <p>{{ . | plainify | truncate 120 }}</p>
+  {{ end }}
+{{ end }}
+{{ if .Site.Params.show_card_tags }}
             <div class="post-tags">
               {{ range .Params.tags }}
                 <span class="post-tag">#{{ . }}</span>
               {{ end }}
             </div>
+{{ end }}
           </div>
         </a>
       {{ else }}

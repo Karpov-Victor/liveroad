@@ -27,4 +27,7 @@ home = ['html', 'rss', 'json']
   countries_count = 27 	# количество посещенных стран
   years_traveling = 15 	# сколько лет активно путешествую
   reports = 85			# сколько статей и отчетов написал
+  show_future_tours = true  # или false, чтобы скрыть туры и показать заглушку
+  show_card_date = false  # false — скрыть даты в карточках, true — показывать
+  show_card_tags = false  # false — скрыть теги в карточках, true — показывать
 

@@ -1,0 +1,38 @@
+﻿{{ define "main" }}
+
+<!-- ===== ЗАГОЛОВОК (как на других страницах) ===== -->
+<div class="page-title-simple">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<p>{{ . }}</p>{{ end }}
+  </div>
+</div>
+
+<!-- ===== КАРУСЕЛЬ ===== -->
+<section class="tours-hero">
+  <div class="container">
+    <div class="carousel carousel-compact" id="tours-carousel">
+      {{ range $i, $t := hugo.Data.future_tours }}
+        <div class="slide {{ if eq $i 0 }}active{{ end }}"
+             style="background-image:url('{{ $t.image | relURL }}')">
+          <a href="#">
+            <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
+            <h2>{{ $t.date }}</h2>
+            <p>{{ $t.description }}</p>
+            <span class="cta">Подробнее →</span>
+          </a>
+        </div>
+      {{ end }}
+
+      <button class="arrow prev" aria-label="Назад">‹</button>
+      <button class="arrow next" aria-label="Вперёд">›</button>
+      <div class="dots"></div>
+    </div>
+  </div>
+</section>
+
+{{ end }}
+
+{{ define "scripts" }}
+<script src="{{ "js/script.js" | relURL }}" defer></script>
+{{ end }}

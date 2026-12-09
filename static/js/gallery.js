@@ -25,57 +25,86 @@ const intro = document.getElementById('gallery-intro');
   }
 
   /* ===== Применение ===== */
-  function applyFilters() {
-
+function applyFilters() {
   const hasFilter = state.region || state.country || state.tags.length > 0;
   if (intro) intro.hidden = hasFilter;
   grid.hidden = !hasFilter;
   emptyMsg.hidden = true;
-  if (!hasFilter) return;
 
-
-    let visibleCount = 0;
-
-    photos.forEach(p => {
-      const tags = (p.dataset.tags || '').split('|').filter(Boolean);
-      const okRegion  = !state.region  || p.dataset.region  === state.region;
-      const okCountry = !state.country || p.dataset.country === state.country;
-      const okTag = state.tags.length === 0 || state.tags.every(t => tags.includes(t));
-      const show = okRegion && okCountry && okTag;
-      p.hidden = !show;
-      if (show) visibleCount++;
-    });
-
-    emptyMsg.hidden = visibleCount > 0;
-
-    chipsIn(rows.country).forEach(c => {
-      const cr = c.dataset.region || '';
-      const isAll = c.dataset.value === '';
-      c.hidden = !isAll && !!state.region && cr !== state.region;
-    });
+  // Если фильтров нет — просто скрываем все карточки и выходим
+  if (!hasFilter) {
+    photos.forEach(p => p.classList.remove('visible'));
+    return;
   }
 
-  /* ===== Регион и страна — одиночный выбор ===== */
-  ['region', 'country'].forEach(key => {
-    const row = rows[key];
-    row.addEventListener('click', e => {
-      const chip = e.target.closest('.chip[data-value]');
-      if (!chip) return;
+  let visibleCount = 0;
 
-      state[key] = chip.dataset.value;
+  photos.forEach(p => {
+    const tags = (p.dataset.tags || '').split('|').filter(Boolean);
+    const okRegion  = !state.region  || p.dataset.region  === state.region;
+    const okCountry = !state.country || p.dataset.country === state.country;
+    const okTag = state.tags.length === 0 || state.tags.every(t => tags.includes(t));
+    const show = okRegion && okCountry && okTag;
 
-      if (key === 'region' && state.country) {
-        const countryChip = chipsIn(rows.country).find(c => c.dataset.value === state.country);
-        if (countryChip && countryChip.dataset.region && countryChip.dataset.region !== state.region) {
-          state.country = '';
-        }
-      }
-
-      setActive(row, state[key]);
-      setActive(rows.country, state.country);
-      applyFilters();
-    });
+    if (show) {
+      p.classList.add('visible');
+      visibleCount++;
+    } else {
+      p.classList.remove('visible');
+    }
   });
+
+  emptyMsg.hidden = visibleCount > 0;
+
+  chipsIn(rows.country).forEach(c => {
+    const cr = c.dataset.region || '';
+    const isAll = c.dataset.value === '';
+    c.hidden = !isAll && !!state.region && cr !== state.region;
+  });
+}
+
+  /* ===== Регион и страна — одиночный выбор ===== */
+['region', 'country'].forEach(key => {
+  const row = rows[key];
+  row.addEventListener('click', e => {
+    const chip = e.target.closest('.chip[data-value]');
+    if (!chip) return;
+
+    state[key] = chip.dataset.value;
+
+    // Если выбран регион — автоматически выбираем первую страну этого региона
+    if (key === 'region' && state.region) {
+      // Находим все страны, относящиеся к этому региону
+      const countryChips = chipsIn(rows.country).filter(c => 
+        c.dataset.value && c.dataset.region === state.region
+      );
+      
+      if (countryChips.length > 0) {
+        state.country = countryChips[0].dataset.value;
+      } else {
+        state.country = '';
+      }
+    }
+
+    // Если выбрана страна — сбрасываем регион (если он не совпадает)
+    if (key === 'country' && state.country) {
+      const countryChip = chipsIn(rows.country).find(c => c.dataset.value === state.country);
+      if (countryChip && countryChip.dataset.region && countryChip.dataset.region !== state.region) {
+        // Если регион не выбран или не совпадает — обновляем регион
+        state.region = countryChip.dataset.region || '';
+      }
+    }
+
+    // Если выбран "Все" в регионе — сбрасываем страну
+    if (key === 'region' && !state.region) {
+      state.country = '';
+    }
+
+    setActive(rows.region, state.region);
+    setActive(rows.country, state.country);
+    applyFilters();
+  });
+});
 
   /* ===== Теги — мультивыбор ===== */
   const tagRow = rows.tag;
@@ -128,7 +157,7 @@ const intro = document.getElementById('gallery-intro');
   let currentIndex = 0;
 
   function openLightbox(photo) {
-    currentPhotos = photos.filter(p => !p.hidden);
+    currentPhotos = photos.filter(p => p.classList.contains('visible'));
     currentIndex = currentPhotos.indexOf(photo);
     renderLightbox();
     lightbox.showModal();
