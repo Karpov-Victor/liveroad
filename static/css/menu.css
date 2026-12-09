@@ -86,3 +86,39 @@ nav a:hover, nav a[aria-current="page"] { color: #ffb703; }
 @media (max-width: 1000px) and (min-width: 821px) {
   nav a { font-size: 18px; }
 }
+
+@media (max-width: 820px) {
+  .nav-head {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+  }
+  .nav-title {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #fff;
+  }
+  .nav-title span {
+    color: #ffb703;
+  }
+.nav-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 18px;
+}
+.nav-foot a {
+  color: rgba(255,255,255,.7);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.nav-foot a:hover { color: #ffb703; }
+}
+.nav-foot a span {
+  margin-left: 8px;
+}

@@ -8,6 +8,9 @@
       <span></span><span></span><span></span>
     </button>
     <nav id="mainNav">
+<div class="nav-head">
+<span class="nav-title">Live<span>Road</span></span>
+</div>
       <ul>
         <li><a href="${base}countries/">Страны</a></li>
         <li><a href="${base}posts/">Статьи</a></li>
@@ -15,6 +18,26 @@
         <li><a href="${base}gallery/">Галерея</a></li>
         <li><a href="${base}about/">Обо мне</a></li>
       </ul>
+<div class="nav-foot">
+  <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">
+    <svg class="nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M21.9 4.6l-3.3 15.6c-.2 1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.9 13.1l-4.9-1.5c-1-.3-1-1 .2-1.5l19.1-7.4c.9-.3 1.6.2 1.3 1.9z"/>
+    </svg>
+    <span>Telegram</span>
+  </a>
+  <a href="https://instagram.com/LvRoad" target="_blank" rel="noopener noreferrer">
+    <svg class="nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.2 2.3.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.9-.4 2.3-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.2-2.3-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.3-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.9.4-2.3.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.3-.4 1.3-.1 1.7-.1 4.9-.1zM12 6.9a5.1 5.1 0 100 10.2 5.1 5.1 0 000-10.2zm0 8.4a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-8.6a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/>
+    </svg>
+    <span>Instagram</span>
+  </a>
+  <a href="https://dzen.ru/liveroad" target="_blank" rel="noopener noreferrer">
+    <svg class="nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3.5v6.5h6.5A6.5 6.5 0 0112 18.5V12H5.5A6.5 6.5 0 0112 5.5z"/>
+    </svg>
+    <span>Дзен</span>
+  </a>
+</div>
     </nav>
   `;
 

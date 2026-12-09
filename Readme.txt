@@ -16,6 +16,7 @@ hugo --destination docs --cleanDestinationDir --gc --minify
 
 hugo --destination docs --cleanDestinationDir --gc --baseURL "https://karpov-victor.github.io/liveroad/"
 hugo --destination docs --cleanDestinationDir --gc
+hugo --cleanDestinationDir --gc
 
 https://www.amcharts.com/svg-maps/
 
