@@ -2736,7 +2736,7 @@ footer {
   
   /* Уменьшаем кнопку "Подробнее" в карусели туров */
   .slide-actions .cta {
-    padding: 6px 12px !important;      /* Было 10px 24px — стало меньше */
+    padding: 12px 24px !important;      /* Было 10px 24px — стало меньше */
     font-size: 8px !important;        /* Было 13-15px — уменьшили */
     border-width: 1.5px;    /* Тоньше рамка */
     letter-spacing: 0.5px;  /* Чуть меньше разрядка */
@@ -2781,4 +2781,113 @@ footer {
 /* Класс, который JS добавляет, чтобы показать карточку */
 .photo.visible {
   display: block;
+}
+
+/* ===== Модальное окно для туров ===== */
+dialog.tour-modal-box {
+  max-width: 500px !important; /* Ширина: уменьшили с 900px до 750px */
+  width: 90% !important;
+  height: auto !important;     /* Высота подстраивается под контент */
+  max-height: 300px !important; /* Высота: увеличили с 300px до 400px (чтобы было просторнее) */
+  overflow-y: auto !important; /* Если текст не влезет — появится скролл */
+  border-radius: 16px !important;
+  border: none !important;
+  padding: 30px 40px !important; /* Внутренние отступы: увеличили сверху/снизу с 20 до 30px */
+  text-align: center !important;
+  
+  /* Цвета */
+  background-color: #1f2937 !important; /* Фон: темно-серый (как в Tailwind gray-800) */
+  color: #f3f4f6 !important; /* Цвет текста: светло-серый (почти белый) */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6) !important; /* Тень: сделали чуть глубже для темного окна */
+  
+  /* Классическое центрирование */
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  margin: 0 !important;
+  
+  /* Убираем лишние отступы */
+  overflow: hidden !important; 
+}
+
+/* Затемнение фона позади модалки */
+dialog.tour-modal-box::backdrop {
+  background: rgba(0, 0, 0, 0.7) !important; /* Чуть сильнее затемнили фон сайта */
+  backdrop-filter: blur(3px);
+}
+
+/* Заголовок внутри модалки */
+dialog.tour-modal-box h2 {
+  color: #ffb703 !important; /* Оставили твой фирменный желтый цвет для акцента */
+  font-size: 1.6rem !important;
+  margin-top: 0 !important;
+  margin-bottom: 15px !important;
+}
+
+/* Текст внутри модалки */
+dialog.tour-modal-box p {
+  color: #d1d5db !important; /* Цвет текста: светло-серый (для мягкого чтения) */
+  font-size: 1.1rem !important;
+  line-height: 1.5 !important;
+  margin-bottom: 25px !important;
+}
+
+/* Скрываем крестик во всех модальных окнах туров */
+dialog.tour-modal-box .lb-close {
+  display: none !important;
+}
+
+/* Контейнер для кнопок в модалке */
+.modal-actions {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 8px !important; /* Расстояние между кнопками */
+  margin-top: 20px !important;
+  width: 100%; /* Растягиваем контейнер на всю ширину модалки */
+}
+
+/* Применяем стили к обеим кнопкам внутри контейнера */
+.modal-actions .btn-primary {
+  flex: 0 1 150px !important; /* Главная магия: обе кнопки займут ровно по 50% ширины (минус gap) */
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important; /* Центрируем текст внутри кнопки */
+  max-width: 220px !important; /* Ограничиваем максимальную ширину, чтобы они не были слишком огромными */
+  margin: 0 auto !important;
+}
+
+/* ===== Модальное окно на мобильных ===== */
+@media (max-width: 768px) {
+  dialog.tour-modal-box {
+    width: 95% !important;         /* Занимает почти всю ширину экрана */
+    max-width: none !important;    /* Снимаем ограничение в 500px */
+    padding: 20px 20px !important; /* Уменьшаем отступы внутри, чтобы больше влезло текста */
+    max-height: 90vh !important;   /* Ограничиваем высоту, чтобы не улетело за экран */
+    overflow-y: auto !important;   /* Включаем прокрутку, если текст не влезет */
+  }
+
+  dialog.tour-modal-box h2 {
+    font-size: 1.3rem !important;  /* Чуть уменьшаем заголовок */
+    margin-bottom: 10px !important;
+margin-top: 40px !important;
+  }
+
+  dialog.tour-modal-box p {
+    font-size: 0.95rem !important; /* Уменьшаем шрифт текста, чтобы влезло больше */
+    line-height: 1.4 !important;
+    margin-bottom: 15px !important;
+
+  }
+
+  .modal-actions {
+    flex-direction: column !important; /* Кнопки ставим друг под другом */
+    gap: 10px !important;
+  }
+
+  .modal-actions .btn-primary {
+    flex: 0 1 auto !important;    /* Сбрасываем жесткую ширину */
+    width: 100% !important;       /* Кнопки на всю ширину окна */
+    max-width: none !important;
+  }
 }

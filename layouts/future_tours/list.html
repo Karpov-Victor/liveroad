@@ -12,29 +12,37 @@
   <!-- ===== КАРУСЕЛЬ (если туры включены) ===== -->
   <section class="tours-hero">
     <div class="container">
-      <div class="carousel carousel-compact" id="tours-carousel">
-        {{ range $i, $t := hugo.Data.future_tours }}
-<div class="slide {{ if eq $i 0 }}active{{ end }}"
-     style="background-image:url('{{ $t.image | relURL }}')">
-  
-  <!-- Ссылка с текстом (без кнопки) -->
-  <a href="#">
-    <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
-    <h2>{{ $t.date }}</h2>
-    <p>{{ $t.description }}</p>
-  </a>
+<div class="carousel carousel-compact" id="tours-carousel">
+  {{ range $i, $t := hugo.Data.future_tours }}
+    <div class="slide {{ if eq $i 0 }}active{{ end }}"
+         style="background-image:url('{{ $t.image | relURL }}')">
+      
+      <!-- Ссылка с текстом (без кнопки) -->
+      <a href="#">
+        <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
+        <h2>{{ $t.date }}</h2>
+        <p>{{ $t.description }}</p>
+      </a>
 
-  <!-- Отдельный блок с кнопками -->
-  <div class="slide-actions">
-    <a href="#" class="cta">Подробнее →</a>
-    <!-- <a href="/about/#contacts" class="cta">Связаться →</a> -->
-  </div>
-</div>
+      <!-- Отдельный блок с кнопками -->
+      <div class="slide-actions">
+        {{ if $t.ready }}
+          <!-- Если тур готов, ведем на его страницу -->
+          <a href="{{ $t.link | default "/#contacts" }}" class="cta">Подробнее →</a>
+        {{ else }}
+          <!-- Если тур не готов, открываем модалку -->
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
         {{ end }}
-        <button class="arrow prev" aria-label="Назад">‹</button>
-        <button class="arrow next" aria-label="Вперёд">›</button>
-        <div class="dots"></div>
       </div>
+    </div>
+  {{ end }}
+  
+  <button class="arrow prev" aria-label="Назад">‹</button>
+  <button class="arrow next" aria-label="Вперёд">›</button>
+  <div class="dots"></div>
+</div>
     </div>
     <!-- Кнопка "Связаться" под каруселью (видна всегда) -->
     <div class="tours-contact">
@@ -55,7 +63,28 @@
   </section>
 {{ end }}
 
+<!-- Модальное окно для туров -->
+<dialog id="tour-modal" class="tour-modal-box">
+  <button class="lb-close" onclick="document.getElementById('tour-modal').close()" aria-label="Закрыть">×</button>
+  <h2>{{  hugo.Data.site_texts.future_tours.tour_isnt_ready_title  }}</h2>
+  <p>{{  hugo.Data.site_texts.future_tours.tour_isnt_ready_long  }}</p>
+  <!-- Блок с кнопками -->
+<div class="modal-actions">
+  <!-- Обе кнопки теперь используют одинаковый класс btn-primary -->
+  <button class="btn-primary" onclick="document.getElementById('tour-modal').close()">
+    ОК
+  </button>
+  
+  <a href="{{ "about/" | relURL }}#contacts" class="btn-primary">
+    Связаться
+  </a>
+</div>
+</dialog>
+
+
 {{ end }}
+
+
 
 {{ define "scripts" }}
 <script src="{{ "js/script.js" | relURL }}" defer></script>

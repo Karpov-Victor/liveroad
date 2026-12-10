@@ -35,63 +35,76 @@
   
   <section class="tours-hero">
     <div class="container">
-      <div class="carousel carousel-compact" id="tours-carousel">
-        
-<div class="slide active"
-     style="background-image:url('/images/future_tours/kazakhstan.jpg')">
+<div class="carousel carousel-compact" id="tours-carousel">
   
-  
-  <a href="#">
-    <span class="kicker">🇰🇿 Казахстан</span>
-    <h2>Август 2027</h2>
-    <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
-  </a>
+    <div class="slide active"
+         style="background-image:url('/images/future_tours/kazakhstan.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇰🇿 Казахстан</span>
+        <h2>Август 2027</h2>
+        <p>Алматы, Чарынский каньон, озеро Иссык. 8 дней.</p>
+      </a>
 
-  
-  <div class="slide-actions">
-    <a href="#" class="cta">Подробнее →</a>
-    
-  </div>
-</div>
+      
+      <div class="slide-actions">
         
-<div class="slide "
-     style="background-image:url('/images/future_tours/morocco.jpg')">
-  
-  
-  <a href="#">
-    <span class="kicker">🇲🇦 Марокко</span>
-    <h2>Сентябрь 2027</h2>
-    <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
-  </a>
-
-  
-  <div class="slide-actions">
-    <a href="#" class="cta">Подробнее →</a>
-    
-  </div>
-</div>
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
         
-<div class="slide "
-     style="background-image:url('/images/future_tours/dombai.jpg')">
-  
-  
-  <a href="#">
-    <span class="kicker">🇷🇺 Домбай, Россия</span>
-    <h2>август 2027</h2>
-    <p>Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)</p>
-  </a>
-
-  
-  <div class="slide-actions">
-    <a href="#" class="cta">Подробнее →</a>
-    
-  </div>
-</div>
-        
-        <button class="arrow prev" aria-label="Назад">‹</button>
-        <button class="arrow next" aria-label="Вперёд">›</button>
-        <div class="dots"></div>
       </div>
+    </div>
+  
+    <div class="slide "
+         style="background-image:url('/images/future_tours/morocco.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇲🇦 Марокко</span>
+        <h2>Сентябрь 2027</h2>
+        <p>Марракеш, Сахара, Фес. Группа до 6 человек.</p>
+      </a>
+
+      
+      <div class="slide-actions">
+        
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
+        
+      </div>
+    </div>
+  
+    <div class="slide "
+         style="background-image:url('/images/future_tours/dombai.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇷🇺 Домбай, Россия</span>
+        <h2>август 2027</h2>
+        <p>Приэльбрусье, Кавказские минеральные воды (Пятигорск, Есентуки, Железноводск, Кисловодск)</p>
+      </a>
+
+      
+      <div class="slide-actions">
+        
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
+        
+      </div>
+    </div>
+  
+  
+  <button class="arrow prev" aria-label="Назад">‹</button>
+  <button class="arrow next" aria-label="Вперёд">›</button>
+  <div class="dots"></div>
+</div>
     </div>
     
     <div class="tours-contact">
@@ -99,6 +112,27 @@
     </div>
   </section>
 
+
+
+
+<dialog id="tour-modal" class="tour-modal-box">
+  <button class="lb-close" onclick="document.getElementById('tour-modal').close()" aria-label="Закрыть">×</button>
+  <h2>Тур находиться в разработке
+</h2>
+  <p>Я сейчас собираю маршрут и уточняю детали. Если вы хотите поехать именно в это место, напишите мне — я учту ваши пожелания и сообщу, как только ситуация прояснится!
+</p>
+  
+<div class="modal-actions">
+  
+  <button class="btn-primary" onclick="document.getElementById('tour-modal').close()">
+    ОК
+  </button>
+  
+  <a href="/about/#contacts" class="btn-primary">
+    Связаться
+  </a>
+</div>
+</dialog>
 
 
 

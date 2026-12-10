@@ -1,6 +1,6 @@
 ﻿{{ define "main" }}
 
-<!-- ===== ЗАГОЛОВОК (как на других страницах) ===== -->
+<!-- ===== ЗАГОЛОВОК ===== -->
 <div class="page-title-simple">
   <div class="container">
     <h1>{{ .Title }}</h1>
@@ -8,28 +8,52 @@
   </div>
 </div>
 
-<!-- ===== КАРУСЕЛЬ ===== -->
-<section class="tours-hero">
-  <div class="container">
-    <div class="carousel carousel-compact" id="tours-carousel">
-      {{ range $i, $t := hugo.Data.future_tours }}
-        <div class="slide {{ if eq $i 0 }}active{{ end }}"
-             style="background-image:url('{{ $t.image | relURL }}')">
-          <a href="#">
-            <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
-            <h2>{{ $t.date }}</h2>
-            <p>{{ $t.description }}</p>
-            <span class="cta">Подробнее →</span>
-          </a>
-        </div>
-      {{ end }}
+{{ if and .Site.Params.show_future_tours hugo.Data.future_tours }}
+  <!-- ===== КАРУСЕЛЬ (если туры включены) ===== -->
+  <section class="tours-hero">
+    <div class="container">
+      <div class="carousel carousel-compact" id="tours-carousel">
+        {{ range $i, $t := hugo.Data.future_tours }}
+<div class="slide {{ if eq $i 0 }}active{{ end }}"
+     style="background-image:url('{{ $t.image | relURL }}')">
+  
+  <!-- Ссылка с текстом (без кнопки) -->
+  <a href="#">
+    <span class="kicker">{{ $t.flag }} {{ $t.destination }}</span>
+    <h2>{{ $t.date }}</h2>
+    <p>{{ $t.description }}</p>
+  </a>
 
-      <button class="arrow prev" aria-label="Назад">‹</button>
-      <button class="arrow next" aria-label="Вперёд">›</button>
-      <div class="dots"></div>
-    </div>
+  <!-- Отдельный блок с кнопками -->
+  <div class="slide-actions">
+    <a href="#" class="cta">Подробнее →</a>
+    <!-- <a href="/about/#contacts" class="cta">Связаться →</a> -->
   </div>
-</section>
+</div>
+        {{ end }}
+        <button class="arrow prev" aria-label="Назад">‹</button>
+        <button class="arrow next" aria-label="Вперёд">›</button>
+        <div class="dots"></div>
+      </div>
+    </div>
+    <!-- Кнопка "Связаться" под каруселью (видна всегда) -->
+    <div class="tours-contact">
+      <a href="/about/#contacts" class="cta">Связаться →</a>
+    </div>
+  </section>
+
+{{ else }}
+  <!-- ===== ЗАГЛУШКА (если туры отключены или их нет) ===== -->
+  <section class="tours-empty">
+    <div class="container">
+      <div class="tours-empty-inner">
+        <h2>Туров пока нет</h2>
+        <p>Но это не значит, что мы не поедем! Напишите мне, и мы вместе придумаем маршрут вашей мечты.</p>
+        <a href="/about/#contacts" class="btn-primary">Связаться со мной</a>
+      </div>
+    </div>
+  </section>
+{{ end }}
 
 {{ end }}
 
