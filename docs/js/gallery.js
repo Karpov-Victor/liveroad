@@ -2,6 +2,12 @@
   /* ===== Элементы ===== */
   const grid = document.getElementById('photo-grid');
   if (!grid) return;
+
+const galleryCount = parseInt(
+  document.querySelector('[data-gallery-count]')?.dataset.galleryCount || '12',
+  10
+);
+
   const photos = Array.from(grid.querySelectorAll('.photo'));
   const emptyMsg = document.getElementById('gallery-empty');
 const intro = document.getElementById('gallery-intro');
@@ -27,15 +33,26 @@ const intro = document.getElementById('gallery-intro');
   /* ===== Применение ===== */
 function applyFilters() {
   const hasFilter = state.region || state.country || state.tags.length > 0;
-  if (intro) intro.hidden = hasFilter;
-  grid.hidden = !hasFilter;
-  emptyMsg.hidden = true;
 
-  // Если фильтров нет — просто скрываем все карточки и выходим
+  // Если фильтров нет — показываем N случайных фото
   if (!hasFilter) {
+    if (intro) intro.hidden = true;
+    grid.hidden = false;
+    emptyMsg.hidden = true;
+
+    // Перемешиваем все фото и показываем первые N
+    const shuffled = [...photos].sort(() => Math.random() - 0.5);
+    const visible = shuffled.slice(0, galleryCount);
     photos.forEach(p => p.classList.remove('visible'));
+    visible.forEach(p => p.classList.add('visible'));
+
+    emptyMsg.hidden = visible.length > 0;
     return;
   }
+
+  if (intro) intro.hidden = true;
+  grid.hidden = false;
+  emptyMsg.hidden = true;
 
   let visibleCount = 0;
 

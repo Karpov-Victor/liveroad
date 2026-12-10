@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Армения on LiveRoad project</title>
-		<link>https://liveroad.me/posts/caucasus/armenia/</link>
+		<link>http://localhost:1313/posts/caucasus/armenia/</link>
 		<description>Recent content in Армения on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,13 +12,13 @@
 		
 			<lastBuildDate>Thu, 20 Nov 2025 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://liveroad.me/posts/caucasus/armenia/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/posts/caucasus/armenia/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Армения - страна монастырей и красивой природы</title>
-				<link>https://liveroad.me/posts/caucasus/armenia/arm-2025-11-20-general/</link>
+				<link>http://localhost:1313/posts/caucasus/armenia/arm-2025-11-20-general/</link>
 				<pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/posts/caucasus/armenia/arm-2025-11-20-general/</guid>
-				<description>&lt;p&gt;В августе 2025 года наконец-то осуществилась моя идея по организации авторского тура в Армению. Я давно хотел посетить эту страну и сравнить её с Грузией и Азербайджаном, в которых побывал ранее. Закрыть Кавказский гештальт, так сказать. Забегая вперед могу сказать, что все три страны этого Кавказского региона красивы и интересны, в каждой есть своя изюминка.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/caucasus/armenia/arm-2025-11-20-general/arm-general-1-title.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>http://localhost:1313/posts/caucasus/armenia/arm-2025-11-20-general/</guid>
+				<description>&lt;p&gt;В августе 2025 года наконец-то осуществилась моя идея по организации авторского тура в Армению. Я давно хотел посетить эту страну и сравнить её с Грузией и Азербайджаном, в которых побывал ранее. Закрыть Кавказский гештальт, так сказать. Забегая вперед могу сказать, что все три страны этого Кавказского региона красивы и интересны, в каждой есть своя изюминка.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/caucasus/armenia/arm-2025-11-20-general/arm-general-1-title.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -39,7 +39,7 @@
 {{ $uniqueCountries := $countries | uniq | sort }}
 {{ $uniqueTags := $tags | uniq | sort }}
 
-<main>
+<main data-gallery-count="{{ .Site.Params.gallery_pic_show_count }}">
   <div class="container">
     <!-- ===== ФИЛЬТРЫ ===== -->
     <div class="filters" id="gallery-filters">
@@ -70,8 +70,8 @@
       <button class="chip chip-reset" id="filter-reset">Сбросить</button>
     </div>
 
-    <!-- ===== Заглушка, если нет фильтров при первом переходе ===== -->
-<div class="gallery-intro" id="gallery-intro">
+    <!-- ===== Заглушка, если нет фильтров при первом переходе (hidden - показывать или скрывать заглушку)===== -->
+<div class="gallery-intro" id="gallery-intro" hidden>
   <h2>Выберите, что показать</h2>
   <p>Регион, страну или тег — и фотографии появятся здесь.</p>
 {{ with resources.Get "gallery/LiveRoad_logo.jpg" }}

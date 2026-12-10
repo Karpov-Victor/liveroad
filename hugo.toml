@@ -30,4 +30,5 @@ home = ['html', 'rss', 'json']
   show_future_tours = true  # или false, чтобы скрыть туры и показать заглушку
   show_card_date = false  # false — скрыть даты в карточках, true — показывать
   show_card_tags = false  # false — скрыть теги в карточках, true — показывать
+  gallery_pic_show_count = 12  # Сколько случайных фотографий показывать при включении режима "Случайные"
 
