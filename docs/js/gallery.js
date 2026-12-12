@@ -187,8 +187,10 @@ function applyFilters() {
     const img = photo.querySelector('img');
     lbImg.src = photo.href || img.src;
     lbImg.alt = img.alt;
-    lbCountry.textContent = photo.dataset.country || '';
-    lbPlace.textContent = photo.dataset.place || '';
+    lbCountry.textContent = photo.dataset.region || '';
+  lbPlace.textContent = [photo.dataset.place, photo.dataset.country]
+    .filter(Boolean)
+    .join(', '); 
     lbDesc.textContent = photo.dataset.desc || '';
     const multiple = currentPhotos.length > 1;
     btnPrev.style.display = multiple ? '' : 'none';
