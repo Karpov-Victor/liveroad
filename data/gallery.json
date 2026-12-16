@@ -1469,6 +1469,306 @@
     "order": 1619,
     "tags": ["культура", "еда"]
   },
+  {
+    "src": "gallery/cyprus-southern/DSC5700_Cyprus_Paphos.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Пафос",
+    "desc": "Волны разбиваются о прибрежные скалы у берегов Пафоса.",
+    "visible": true,
+    "order": 1701,
+    "tags": ["море", "пляж", "скалы", "природа", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC5732_Cyprus_Paphos.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Пафос",
+    "desc": "Золотой закат над морем у Пафоса: солнце отражается в воде, а каменистый берег тонет в тёплом свете.",
+    "visible": true,
+    "order": 1702,
+    "tags": ["закат", "море", "скалы", "природа", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC5854_Cyprus_Paphos.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Пафос",
+    "desc": "Античные руины Пафоса: упавшие колонны среди камней",
+    "visible": true,
+    "order": 1703,
+    "tags": ["археология", "руины", "история", "архитектура", "культура"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC5905_Cyprus_Paphos.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Пафос",
+    "desc": "Жизнь местных жителей на набережной Пафоса",
+    "visible": true,
+    "order": 1704,
+    "tags": ["город", "набережная", "люди", "море"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC5978_Cyprus_Larnaka.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Ларнака",
+    "desc": "Ночная Ларнака: древние крепостные стены, подсвеченные фонарями",
+    "visible": true,
+    "order": 1705,
+    "tags": ["город", "ночь", "море", "архитектура"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC5988_Cyprus_Cape_Greco.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Мыс Греко",
+    "desc": "Бирюзовая бухта мыса Греко: прозрачная вода, скалистый берег и узкая тропинка вдоль обрыва.",
+    "visible": true,
+    "order": 1706,
+    "tags": ["море", "бухта", "природа", "скалы", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6025_Cyprus_Cape_Greco.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Мыс Греко",
+    "desc": "Пляж мыса Греко: синие зонтики, бирюзовая вода и множество отдыхающих под жарким солнцем.",
+    "visible": true,
+    "order": 1707,
+    "tags": ["пляж", "море", "отдых", "люди", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6083_Cyprus_Cape_Greco.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Мыс Греко",
+    "desc": "Лодки в прозрачной лазурной бухте мыса Греко, окружённой скалистыми берегами.",
+    "visible": true,
+    "order": 1708,
+    "tags": ["море", "бухта", "лодки", "природа", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6147_Cyprus_ship_Protaros-Capo_Greco.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Протарас — Мыс Греко",
+    "desc": "Дайвер исследует подводный мир у берегов Кипра",
+    "visible": true,
+    "order": 1709,
+    "tags": ["море", "природа"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6211_Cyprus_Larnaka.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Ларнака",
+    "desc": "Закат на деревянном пирсе Ларнаки: старинные фонари в золотых лучах заходящего солнца",
+    "visible": true,
+    "order": 1710,
+    "tags": ["закат", "город", "архитектура"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6239_Cyprus_Ayia_Napa.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Айя-Напа",
+    "desc": "Пляж Айя-Напы: цивильный и дикие пляжи сосествуют рядом друг с другом.",
+    "visible": true,
+    "order": 1711,
+    "tags": ["море", "отдых", "люди", "природа", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6277_Cyprus_Ayia_Napa.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Айя-Напа",
+    "desc": "Скалистые берега Айя-Напы",
+    "visible": true,
+    "order": 1712,
+    "tags": ["море", "природа", "вода"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6349_Cyprus_Ayia_Napa.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Айя-Напа",
+    "desc": "Скалистые берега Айя-Напы на закате",
+    "visible": true,
+    "order": 1713,
+    "tags": ["море", "скалы"]
+  },
+  {
+    "src": "gallery/cyprus-southern/DSC6377_Cyprus_Ayia_Napa.jpg",
+    "region": "Европа",
+    "country": "Кипр (южный)",
+    "place": "Айя-Напа",
+    "desc": "Скалы Айя-Напы - излюбленное место молодоженов для фотосессии",
+    "visible": true,
+    "order": 1714,
+    "tags": ["закат", "люди", "море"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7343_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Панорама Праги с высоты: черепичные крыши исторического центра на переднем плане и современные стеклянные башни на горизонте.",
+    "visible": true,
+    "order": 1801,
+    "tags": ["город", "панорама", "архитектура"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7355_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Уютный пражский сквер и нарядные особняки с башенками в стиле неоренессанс.",
+    "visible": true,
+    "order": 1802,
+    "tags": ["архитектура", "город", "природа"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7393_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Вацлавская площадь, Прага",
+    "desc": "Национальный музей и конная статуя святого Вацлава на Вацлавской площади — сердце чешской истории и символ Праги.",
+    "visible": true,
+    "order": 1803,
+    "tags": ["история", "культура", "архитектура", "город"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7413_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Оживлённая пражская улица",
+    "visible": true,
+    "order": 1804,
+    "tags": ["город", "улица", "люди", "архитектура"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7469_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "р. Влтава, Прага",
+    "desc": "Вид на Пражский град и собор Святого Вита через Влтаву",
+    "visible": true,
+    "order": 1805,
+    "tags": ["река", "панорама", "город", "архитектура"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7485_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Карлов мост, Прага",
+    "desc": "Карлов мост и Староместская мостовая башня над Влтавой",
+    "visible": true,
+    "order": 1806,
+    "tags": ["река", "архитектура", "город"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7488_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "р. Влтава, Прага",
+    "desc": "Пражский град в обрамлении зелёных ветвей",
+    "visible": true,
+    "order": 1807,
+    "tags": ["замок", "река", "панорама", "природа", "город"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7496_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "р. Влтава, Прага",
+    "desc": "Золотой вечер над Влтавой: лодка, белые лебеди и силуэт Пражского града с собором на холме.",
+    "visible": true,
+    "order": 1808,
+    "tags": ["река", "закат", "город", "панорама"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7534_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Сумерки на пражской улице: тёплые фонари и старинные фасады засыпающего города",
+    "visible": true,
+    "order": 1809,
+    "tags": ["город", "ночь", "улица", "архитектура"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7564_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "р. Влтава, Прага",
+    "desc": "Набережная Влтавы и здание Национального театра",
+    "visible": true,
+    "order": 1810,
+    "tags": ["река", "архитектура", "город"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7626_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Карлов мост и Староместская мостовая башня над Влтавой",
+    "visible": true,
+    "order": 1811,
+    "tags": ["панорама", "город", "архитектура", "река"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7648_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Карлов мост и Староместская мостовая башня над Влтавой",
+    "visible": true,
+    "order": 1812,
+    "tags": ["панорама", "город", "архитектура", "река"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7732_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Пражская обсерватория открыта для всех желающий",
+    "visible": true,
+    "order": 1813,
+    "tags": ["город", "архитектура"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7752_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Прага",
+    "desc": "Вид на Прагу",
+    "visible": true,
+    "order": 1814,
+    "tags": ["город", "панорама"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7862_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "Национальный театр, Прага",
+    "desc": "Национальный театр в Прага - монументальное сооружение в стиле неоренессанс, расположенное на берегу Влтавы",
+    "visible": true,
+    "order": 1815,
+    "tags": ["город", "улица", "ночь"]
+  },
+  {
+    "src": "gallery/czech-republic/DSC7988_Prague.jpg",
+    "region": "Европа",
+    "country": "Чехия",
+    "place": "р. Влтава, Прага",
+    "desc": "Трамвайчик на улицах чешской столицы",
+    "visible": true,
+    "order": 1816,
+    "tags": ["город", "архитектура"]
+  },
  {
     "src": "gallery/karelia/DSC3496_Karelia.jpg",
     "region": "СНГ",
