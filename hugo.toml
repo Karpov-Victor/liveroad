@@ -6,10 +6,11 @@
 baseURL = "https://liveroad.me/"
 # baseURL = "https://karpov-victor.github.io/liveroad/"
 # baseURL = "http://localhost:1313"
-locale = 'en-us'
 title = 'LiveRoad project'
 relativeURLs = false
 canonifyURLs = false
+defaultContentLanguage = 'ru'
+defaultContentLanguageInSubdir = false
 
 [taxonomies]
   tag = "tags"
@@ -32,3 +33,16 @@ home = ['html', 'rss', 'json']
   show_card_tags = false  # false — скрыть теги в карточках, true — показывать
   gallery_pic_show_count = 12  # Сколько случайных фотографий показывать при включении режима "Случайные"
 
+
+# Мультиязычность
+[languages]
+  [languages.ru]
+    contentDir = 'content'
+    label = 'Русский'
+    locale = 'ru-RU'
+    weight = 1
+  [languages.en]
+    contentDir = 'content/en'
+    label = 'English'
+    locale = 'en-US'
+    weight = 2
