@@ -1,4 +1,5 @@
 ﻿---
+translationKey: "geo-general-key"
 title: "Грузия. Общая информация"
 description: "Статьи про Мальту"
 date: 2026-12-01

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<meta charset="UTF-8">
+
+<link rel="icon" type="image/x-icon" href="/images/favicon/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
+
+
+
+
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="base" content="/">
+  <title>Tips, life hacks, recommendations — LiveRoad</title>
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header id="siteHeader"></header>
+
+<main id="content">
+  
+
+<section class="posts-list">
+  <div class="container">
+    
+    
+    <section class="page-title-simple">
+      <div class="title-row">
+        <h1>Tips, life hacks, recommendations</h1>
+        <p class="title-desc"></p>
+      </div>
+    </section>
+
+    
+    <div class="tag-filters" id="tagFilters">
+      <button class="tag-filter active" data-tag="">All</button>
+      
+      
+    </div>
+
+    
+    <div class="card-grid" id="postsGrid">
+      
+        <a href="/en/posts/general/2023-04-02-car-travel/" class="card post-card"
+           data-tags="">
+
+  <div class="card-img"><img src="/posts/general/2023-04-02-car-travel/cover.jpg" alt="Tips, life hacks, recommendations"></div>
+
+          <div class="card-body">
+            
+            <h3>Road trips that got out of hand.</h3>
+
+  <p>Water in the tank instead of gasoline, power steering failure, a broken dashboard — that&#39;s the reality I had to deal with.</p>
+
+
+          </div>
+        </a>
+      
+        <a href="/en/posts/general/2021-11-10-two-hours-airport/" class="card post-card"
+           data-tags="">
+
+  <div class="card-img"><img src="/posts/general/2021-11-10-two-hours-airport/cover.jpg" alt="Tips, life hacks, recommendations"></div>
+
+          <div class="card-body">
+            
+            <h3>Why do you need to arrive at the airport 2 hours before your flight?</h3>
+
+  <p>Arrive at the airport at least two hours before your flight! But why? Let&#39;s try to figure it out together.</p>
+
+
+          </div>
+        </a>
+      
+        <a href="/en/posts/general/2021-07-03-dainty/" class="card post-card"
+           data-tags="">
+
+  <div class="card-img"><img src="/posts/general/2021-07-03-dainty/cover.jpg" alt="Tips, life hacks, recommendations"></div>
+
+          <div class="card-body">
+            
+            <h3>Watch your step — there&#39;s a delicacy underfoot!</h3>
+
+  <p>Snails? Can you eat them? That&#39;s what the kids asked me...</p>
+
+
+          </div>
+        </a>
+      
+        <a href="/en/posts/general/2021-04-06-travel-secrets-pricing/" class="card post-card"
+           data-tags="">
+
+  <div class="card-img"><img src="/posts/general/2021-04-06-travel-secrets-pricing/cover.jpg" alt="Tips, life hacks, recommendations"></div>
+
+          <div class="card-body">
+            
+            <h3>Travel secrets. Pricing.</h3>
+
+  <p>We break down what travel expenses consist of and why, even within a single country, the numbers are always different.</p>
+
+
+          </div>
+        </a>
+      
+        <a href="/en/posts/general/2021-03-21-health-insurance/" class="card post-card"
+           data-tags="">
+
+  <div class="card-img"><img src="/posts/general/2021-03-21-health-insurance/cover.jpg" alt="Tips, life hacks, recommendations"></div>
+
+          <div class="card-body">
+            
+            <h3>Страховка в путешествии. Надо?</h3>
+
+  <p>В статье разбирамся так ли нужна страховка в путешествии или можно сэкономить</p>
+
+
+          </div>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const filterButtons = document.querySelectorAll('.tag-filter');
+  const cards = document.querySelectorAll('.post-card');
+  const grid = document.getElementById('postsGrid');
+
+  
+  if (!grid || filterButtons.length === 0) return; 
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+
+      const selectedTag = this.getAttribute('data-tag');
+
+      
+      cards.forEach(card => {
+        const cardTagsAttr = card.getAttribute('data-tags') || '';
+        const cardTags = cardTagsAttr.split(' ').filter(Boolean);
+        
+        
+        if (selectedTag === '' || cardTags.includes(selectedTag)) {
+          card.style.display = ''; 
+        } else {
+          card.style.display = 'none'; 
+        }
+      });
+    });
+  });
+});
+</script>
+
+
+</main>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>LiveRoad (author Victor Karpov)</h4>
+        <p>A personal blog about countries, routes, and honest trip reports.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contacts</h4>
+        <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://instagram.com/LvRoad" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://dzen.ru/liveroad" target="_blank" rel="noopener noreferrer">Yandex Dzen</a>
+      </div>
+    </div>
+    <div class="footer-bottom">Victor Karpov. © 2026 LiveRoad. All photos are copyrighted unless otherwise noted. (en-US)</div>
+  </div>
+</footer></footer>
+
+<script> window.SITE_BASEURL = "\/"; </script>
+<script src="/js/menu.js" defer></script>
+
+
+</body>
+</html>
+
+

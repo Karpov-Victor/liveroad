@@ -17,7 +17,7 @@
 </section>
 
 {{/* 1. Данные из JSON */}}
-{{ $allPhotos := hugo.Data.gallery }}
+{{- $allPhotos := index hugo.Data .Site.Language.Lang "gallery" -}}
 {{ $sortedPhotos := sort $allPhotos "order" }}
 
 {{/* 2. Собираем уникальные регионы, страны и теги */}}
@@ -44,36 +44,36 @@
     <!-- ===== ФИЛЬТРЫ ===== -->
     <div class="filters" id="gallery-filters">
       <div class="filter-row" data-filter="region">
-        <span class="filter-label">Регион:</span>
-        <button class="chip active" data-value="">Все</button>
+        <span class="filter-label">{{ T "gallery_title_region" }}:</span>
+        <button class="chip active" data-value="">{{ T "gallery_btn_all" }}</button>
         {{ range $uniqueRegions }}
           <button class="chip" data-value="{{ . }}">{{ . }}</button>
         {{ end }}
       </div>
 
       <div class="filter-row" data-filter="country">
-        <span class="filter-label">Страна:</span>
-        <button class="chip active" data-value="">Все</button>
+        <span class="filter-label">{{ T "gallery_title_country" }}:</span>
+        <button class="chip active" data-value="">{{ T "gallery_btn_all" }}</button>
         {{ range $uniqueCountries }}
           <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}">{{ . }}</button>
         {{ end }}
       </div>
 
       <div class="filter-row" data-filter="tag">
-        <span class="filter-label">Тег:</span>
-        <button class="chip active" data-value="">Все</button>
+        <span class="filter-label">{{ T "gallery_title_tag" }}:</span>
+        <button class="chip active" data-value="">{{ T "gallery_btn_all" }}</button>
         {{ range $uniqueTags }}
           <button class="chip" data-value="{{ . }}">{{ . }}</button>
         {{ end }}
       </div>
 
-      <button class="chip chip-reset" id="filter-reset">Сбросить</button>
+      <button class="chip chip-reset" id="filter-reset">{{ T "gallery_btn_reset" }}</button>
     </div>
 
     <!-- ===== Заглушка, если нет фильтров при первом переходе (hidden - показывать или скрывать заглушку)===== -->
 <div class="gallery-intro" id="gallery-intro" hidden>
-  <h2>Выберите, что показать</h2>
-  <p>Регион, страну или тег — и фотографии появятся здесь.</p>
+  <h2>{{ T "gallery_title_what_show_h2" }}</h2>
+  <p>{{ T "gallery_title_what_show_p" }}</p>
 {{ with resources.Get "gallery/LiveRoad_logo.jpg" }}
 {{ $logo := .Resize "800x webp q85" }}
   <img src="{{ $logo.RelPermalink }}" width="{{ $logo.Width }}" height="{{ $logo.Height }}" alt="LiveRoad" class="gallery-intro-img">
@@ -109,7 +109,7 @@
       {{ end }}
     </div>
 
-    <p class="gallery-empty" id="gallery-empty" hidden>Ничего не найдено.</p>
+    <p class="gallery-empty" id="gallery-empty" hidden>{{ T "gallery_title_nothing_found" }}.</p>
 
   </div>
 </main>

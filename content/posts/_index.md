@@ -1,4 +1,5 @@
 ﻿---
+translationKey: "all-posts"
 title: "Все статьи"
 description: "Все статьи сайта"
 ---

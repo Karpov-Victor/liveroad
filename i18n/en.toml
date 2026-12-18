@@ -1,5 +1,39 @@
-footer_about_title = "LiveRoad (author Viсtor Karpov)"
+# {{ T "general_text_contact" }}
+
+# ===================================================================
+# General (общие для всех страниц, глобальные тексты)
+# ===================================================================
+general_text_all = "All"
+general_text_contact = "Contact"
+
+# ===================================================================
+# Footer (Подвал - Footer)
+# ===================================================================
+footer_about_title = "LiveRoad (author Victor Karpov)"
 footer_about_desc = "A personal blog about countries, routes, and honest trip reports."
 footer_contacts_title = "Contacts"
-footer_copyright = "Viсtor Karpov. © 2026 LiveRoad. All photos are copyrighted unless otherwise noted."
+footer_copyright = "Victor Karpov. © 2026 LiveRoad. All photos are copyrighted unless otherwise noted."
 footer_yandex_dzen = "Yandex Dzen"
+
+
+# ===================================================================
+# gallery.html (Галерея - Gallery)
+# ===================================================================
+gallery_title_region = "Region"
+gallery_title_country = "Country"
+gallery_title_tag = "Tag"
+gallery_btn_reset = "Reset"
+gallery_btn_all = "All"
+gallery_title_what_show_h2 = "Choose what to display"
+gallery_title_what_show_p = "A region, country, or tag — and the photos will appear here."
+gallery_title_nothing_found = "Nothing found"
+gallery_lightbox_close = "Close"
+gallery_lightbox_previous = "Previous photo"
+gallery_lightbox_next = "Next photo"
+
+# ===================================================================
+# posts.html (Посты - Posts)
+# ===================================================================
+posts_filter_all = "All"
+posts_title_empty = "No posts yet"
+posts_date_format = "January 2, 2006"

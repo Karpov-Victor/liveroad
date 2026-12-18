@@ -1,4 +1,5 @@
 ﻿---
+translationKey: "mlt-2021-04-25-exit-the-matrix-key"
 title: 'Мальта. Выйти из "матрицы".'
 description: "Статьи про Мальту"
 date: 2021-04-24

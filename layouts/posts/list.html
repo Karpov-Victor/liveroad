@@ -13,7 +13,7 @@
 
     <!-- Кнопки фильтрации по тегам -->
     <div class="tag-filters" id="tagFilters">
-      <button class="tag-filter active" data-tag="">Все</button>
+      <button class="tag-filter active" data-tag="">{{ T "general_text_all" }}</button>
       
       {{ with .Site.Taxonomies.tags }}
         {{ range first 12 .ByCount }}
