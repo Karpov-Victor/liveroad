@@ -5,7 +5,7 @@
     <header class="post-header">
 <h1>{{ .Title | safeHTML }}</h1>
       {{ if .Date }}
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 января 2006" }}</time>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
       {{ end }}
     </header>
 
@@ -22,7 +22,7 @@
           {{ end }}
         </div>
       {{ end }}
-      <a href="{{ "/posts/" | relURL }}">← Все статьи</a>
+      <a href="{{ "/posts/" | relURL }}">← {{ T "posts_title_all_articles" }}</a>
     </div>
   </div>
 </article>

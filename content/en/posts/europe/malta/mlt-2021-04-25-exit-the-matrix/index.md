@@ -1,52 +1,52 @@
 ﻿---
 translationKey: "mlt-2021-04-25-exit-the-matrix-key"
-title: 'Мальта. Выйти из "матрицы".'
-description: "Статьи про Мальту"
+title: 'Malta. Exiting the "Matrix".'
+description: "Articles about Malta"
 date: 2021-04-24
 ---
 
-Не знаю как вы, а я вот очень люблю фильм "Матрица" братьев (или сестёр?) Вачовски. Тем, кто до сих пор не посмотрел этот фильм, настоятельно рекомендую к просмотру первую часть.
+I don't know about you, but I really love the movie "The Matrix" by the Wachowskis (brothers or sisters?). To those who still haven't watched this film, I strongly recommend watching the first part.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-trinity.png" alt="Кадр из к/ф 'Матрица'" caption="Кадр из к/ф «Матрица»" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-1-trinity.jpg" alt="Still from the movie 'The Matrix'" caption="Still from the movie «The Matrix»" >}}
 
-Сюжет основан на идеалистической мысли о том, что мир вокруг может быть для нас всего лишь иллюзией. Так вот, главные герои в фильме, выходили из матрицы в реальную жизнь с помощью телефонов-автоматов.
+The plot is based on the idealistic idea that the world around us may be nothing more than an illusion. So, the main characters in the film exited the Matrix into real life using payphones.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-2-sent-julias.jfif" alt="Сент-Джулиас'" caption="Сент-Джулиас" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-2-sent-julias.jfif" alt="St. Julian's" caption="St. Julian's" >}}
 
-И что я вам хочу сказать? Искусственный интеллект, видимо учёл этот факт, и во всем мире количество стационарных телефонов стало стремительно сокращаться.
+And what I want to tell you? Artificial intelligence apparently took this fact into account, and the number of landline phones around the world began to decline rapidly.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-3-matrix-mdina.jfif" alt="Слева - кадр из фильма «Матрица», справа - телефонная будка в Мдине" caption="Слева - кадр из фильма «Матрица», справа - телефонная будка в Мдине" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-3-matrix-mdina.jfif" alt="Left - a still from the movie «The Matrix», right - a phone booth in Mdina" caption="Left - a still from the movie «The Matrix», right - a phone booth in Mdina" >}}
 
-А на Мальте нет! Здесь по прежнему можно найти довольно большое количество телефонных будок!
+But not in Malta! Here you can still find quite a large number of phone booths!
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-4-marsaxlokk.jfif" alt="Марсашлокк" caption="Марсашлокк" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-4-marsaxlokk.jfif" alt="Marsaxlokk" caption="Marsaxlokk" >}}
 
-Телефонные будки и ящики для писем стали чуть ли не местной достопримечательностью.
+Phone booths and mailboxes have become almost a local attraction.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-5-mdina.jfif" alt="Мдина" caption="Мдина" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-5-mdina.jfif" alt="Mdina" caption="Mdina" >}}
 
-По их образу и подобию делают копилки и прочую сувенирную продукцию, размещают на открытках и календарях.
+They are used as models for piggy banks and other souvenir products, and appear on postcards and calendars.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-6-valetta.jfif" alt="Валетта" caption="Валетта" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-6-valetta.jfif" alt="Valletta" caption="Valletta" >}}
 
-Что особенно приятно, местные власти стараются поддерживать их в чистоте и порядке, они функционируют. Конечно, всегда найдутся вандалы, которые разрисуют чистые стены. Обидно :(
+What is especially pleasant is that local authorities try to keep them clean and in order — they are still functional. Of course, there will always be vandals who will paint over clean walls. Sad :(
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-7-goout.jfif" alt="Пора выйти из матрицы" caption="Пора выйти из матрицы" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-7-goout.jfif" alt="Time to exit the Matrix" caption="Time to exit the Matrix" >}}
 
-Обратите внимание на следующую фотографию: аккуратный цветник, и в нём мощеная часть, где стоит телефон-автомат. Его не стали убирать, хотя, сейчас, в мире мобильных телефонов, никто таким не пользуется.
+Pay attention to the next photo: a neat flowerbed, and in it a paved area with a payphone. They didn't remove it, even though in today's world of mobile phones nobody uses such things.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-8-flowers.jfif" alt="о. Гозо" caption="о. Гозо" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-8-flowers.jfif" alt="Gozo island" caption="Gozo island" >}}
 
-А вот ящиками для писем пользуются. Они имеют яркий красный цвет и по прежнему актуальны для тех, кто отправляет не только электронную почту.
+But mailboxes are still in use. They are bright red and still relevant for those who send more than just email.
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-9-mailbox.jfif" alt="Ящик для писем в Валетте" caption="Ящик для писем в Валетте" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-9-mailbox.jfif" alt="Mailbox in Valletta" caption="Mailbox in Valletta" >}}
 
-Вот такая небольшая фотоподборка телефонных будок на Мальте. Оставайтесь на связи, подписывайтесь на канал и пишите комментарии, я обязательно на них отвечу!
+That's a small photo collection of phone booths in Malta. Stay connected, subscribe to the channel and write comments — I will definitely reply!
 
-{{< figure src="mlt-2021-04-25-exit-the-matrix-10-me.jfif" alt="Увидите будку - выходите из матрицы, или хотя бы фотографируйтесь)" caption="Увидите будку - выходите из матрицы, или хотя бы фотографируйтесь)" >}}
+{{< figure src="mlt-2021-04-25-exit-the-matrix-10-me.jfif" alt="See a booth - exit the Matrix, or at least take a photo)" caption="See a booth - exit the Matrix, or at least take a photo)" >}}
 
-Фото и текст: Виктор Карпов
+Photo and text: Victor Karpov
 
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+Group with my photos: [https://vk.com/gomelwed](https://vk.com/gomelwed)
 
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+Travel group: [https://vk.com/liveroad](https://vk.com/liveroad)

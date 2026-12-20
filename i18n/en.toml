@@ -3,6 +3,7 @@
 # ===================================================================
 # General (общие для всех страниц, глобальные тексты)
 # ===================================================================
+date_format = "January 2, 2006"
 general_text_all = "All"
 general_text_contact = "Contact"
 
@@ -34,6 +35,7 @@ gallery_lightbox_next = "Next photo"
 # ===================================================================
 # posts.html (Посты - Posts)
 # ===================================================================
+posts_title_all_articles = "All articles"
 posts_filter_all = "All"
-posts_title_empty = "No posts yet"
+posts_title_empty = "There are no articles yet. But I’m already working on them. Stay tuned."
 posts_date_format = "January 2, 2006"

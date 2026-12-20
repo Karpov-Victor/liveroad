@@ -33,9 +33,13 @@
   <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
 {{ end }}
           <div class="card-body">
-            {{ if and .Date .Site.Params.show_card_date }}
-              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
-            {{ end }}
+{{ if and .Date .Site.Params.show_card_date }}
+  <span class="card-tag">
+{{ if and .Date .Site.Params.show_card_date }}
+  <span class="card-tag">{{ .Date | time.Format ":date_long" }}</span>
+{{ end }}
+  </span>
+{{ end }}
             <h3>{{ .Title }}</h3>
 {{ with .Description }}
   <p>{{ . }}</p>
@@ -54,7 +58,7 @@
           </div>
         </a>
       {{ else }}
-        <p>Пока нет статей.</p>
+        <p>{{ T "posts_title_empty" }}</p>
       {{ end }}
     </div>
   </div>
