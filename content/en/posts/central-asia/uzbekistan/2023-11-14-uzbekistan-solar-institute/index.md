@@ -1,123 +1,123 @@
 ﻿---
 translationKey: "2023-11-14-uzbekistan-solar-institute-key"
-title: "Узбекистан. Институт Солнца - для тех, кто не успел прожариться."
-description: "Институт Солнца в Паркенте - один из самых крупных гелиоконцентраторов в мире"
+title: "Uzbekistan: The Solar Institute — For Those Who Haven't Quite Roasted Yet"
+description: "The Solar Institute in Parkent is one of the largest solar concentrators in the world"
 date: 2023-11-14
 select_article: true
 ---
+The second-largest solar furnace in the world, 1 megawatt of solar energy, instant heating up to 3,000 degrees — all of this is the Solar Institute near Tashkent. Plus, cooking shashlik with solar energy — an undocumented perk for the institute's staff. Read about this interesting attraction in my article below.
 
-Вторая по величине гелиопечь в мире, 1 мегаватт солнечной энергии, мгновенный нагрев до 3-х тысяч градусов - всё это институт Солнца возле Ташкента. И еще жарка шашлыков солнечной энергией - недокументированная возможность для работников НИИ. Читайте об этой интересной достопримечательности в моей статье ниже.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-1-institute-in-sun.jpg" alt="The Solar Institute in the rays of the sun!" caption="The Solar Institute in the rays of the sun!" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-1-institute-in-sun.jpg" alt="Институт Солнца в лучах солнца!" caption="Институт Солнца в лучах солнца!" >}}
+In the last days of my stay in Uzbekistan, I quite by chance learned about a solar energy institute near Tashkent. Intrigued, I visited it and was very pleased with the trip. Its proper name is the International Solar Energy Institute (ISEI), and it was founded in 2013, though the complex itself was built back in the Soviet Union on a huge stone plateau. This location was meant to protect the institute from earthquakes. During movements of the earth's crust, all the buildings would simply move together with the giant natural foundation.
 
-В последние дни моего пребывания в Узбекистане я совершенно случайно узнал о институте солнечной энергии недалеко от Ташкента. Заинтересовавшись, я посетил его и остался очень доволен поездкой. Правильно он называется Международный институт солнечной энергии (МИСЭ) и был основан в 2013 году, хотя построили сам комплекс еще в Советском союзе на огромном каменном плато. Такое местоположение должно было защитить институт от землетрясений. В процессе движения земной коры все строения просто двигались бы вместе с гигантским природным фундаментом.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-2-crevice.jpg" alt="A crevice next to the complex." caption="A crevice next to the complex." >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-2-crevice.jpg" alt="Расщелина рядом с комплексом." caption="Расщелина рядом с комплексом." >}}
+Getting there. The institute is located beyond the city of Parkent, about 30 km from Tashkent. You can get there in several ways. The simplest is a taxi, costing about 70–90 thousand sum (around $6–7). You'll be taken right to the institute. This is the best option if a group is going!
 
-**Дорога.** Институт находится за городом Паркент, где-то в 30 км от Ташкента. Добраться до него можно несколькими путями. Самый простой - такси, стоит около 70 - 90 тыс сум (около 6-7 долларов). Вас довезут прямо до института. Лучший вариант, если едет компания!
+The next option is by bus from the Mashinosazlar metro station to the city of Parkent. This relatively small town doesn't recognize plov — you won't find it here, but there's shashlik on every corner. From Parkent, take a shared taxi (I wrote about what that is in my article on getting around Uzbekistan) to the crossroads toward the settlement of Changhi, and then walk to the Institute. I was heading toward Changhi, got distracted, and started moving very actively away from the institute. Luckily, I managed to stop the taxi driver in time and walked back toward the institute, since it's clearly visible from the road.
 
-Следующий вариант на автобусе от станции метро Машиносазлар до города Паркент. Этот относительно небольшой город не признает плов, здесь вы его не найдете, зато шашлыки на каждом шагу. Из Паркента на шеринговом такси (о том, что это такое я писал в статье про передвижение по Узбекистану) доезжаете до перекрестка в сторону н.п. Чанги, а потом пешком топаете к Институту. Я ехал в сторону Чанги, зазевался, и стал очень активно удаляться от института. Хорошо, что вовремя успел остановить таксиста и пошёл назад в сторону НИИ, благо он хорошо виден с дороги.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-3-road.jpg" alt="The institute is clearly visible from the road, so if you start moving away from it, it's time to get out of the vehicle" caption="The institute is clearly visible from the road, so if you start moving away from it, it's time to get out of the vehicle" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-3-road.jpg" alt="Институт хорошо виден с дороги, так что если вы начинаете удаляться от него, то самое время вылезать из транспорта" caption="Институт хорошо виден с дороги, так что если вы начинаете удаляться от него, то самое время вылезать из транспорта" >}}
+Construction of the institute began back in 1981 in the Soviet Union to study solar energy. It took about 5 years to build, and then another year to commission the solar furnace. One of the goals was studying the effect of solar activity on materials in a vacuum. I'll write later about why, but for now try to guess. Walking to the institute uphill in the heat is quite an experience, but what won't you do in the pursuit of science! On the plus side, you can look at a small crevice by the road. It looks lovely!
 
-Строить институт начали еще в 1981 году в Советском союзе для изучения солнечной энергии. Строили около 5 лет, а потом еще год вводили в эксплуатацию солнечную печь. Одна из целей - изучение влияния солнечной активности на материалы в вакууме. Позже я напишу для чего, а вы пока попробуйте угадать. Идти к институту по жаре в гору, то еще удовольствие, но чего не сделаешь ради стремления к науке! Зато, можно посмотреть на небольшую расщелину у дороги. Смотрится симпатично!
+{{< figure src="2023-11-14-uzbekistan-solar-institute-4-view-road.jpg" alt="Views along the road to the institute" caption="Views along the road to the institute" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-4-view-road.jpg" alt="Виды по дороге к институту" caption="Виды по дороге к институту" >}}
+So, you've made it to the institute; entry is by ticket, which you need to buy. It's a good idea to also take a guide who can tell you interestingly about the various projects developed by Uzbek scientists. But you can also walk around on your own — it's just advisable to read about the complex on the special stands at the ticket office, so that your visit doesn't turn into aimless wandering around "some buildings and mirrors."
 
-Итак, до института вы добрались, вход по билетикам, которые надо купить. По-хорошему неплохо еще взять экскурсовода, который сможет интересно рассказать о различных проектах, которые разрабатывают узбекские учёные. Но можете походить и самостоятельно, желательно только прочитать о комплексе на специальных стендах у кассы, что бы ваше посещение комплекса не превратилось в бесцельное брожение вокруг "каких-то зданий и зеркал".
+{{< figure src="2023-11-14-uzbekistan-solar-institute-5-manual.jpg" alt="At the entrance there's a brief map with a description of the institute" caption="At the entrance there's a brief map with a description of the institute" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-5-manual.jpg" alt="У входа висит краткая карта с описанием института" caption="У входа висит краткая карта с описанием института" >}}
+The first building is a museum consisting of a small hall with exhibits telling about the institute's work. Remember I mentioned materials and vacuum? Here's your answer: this is exactly where they tested in practice how the skin of the first Soviet space shuttle would react to various external influences, primarily heat in a vacuum.
 
-Первым зданием, является музей, состоящий из небольшого зала, в котором представлены экспонаты, рассказывающие о работе института. Помните я говорил о материалах и вакууме? Вот вам ответ: именно здесь на практике проверяли, как будет реагировать обшивка первого cсоветского космического челнока на различные внешние воздействия, в первую очередь жар в вакууме.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-6-victor-with-cladding.jpg" alt="One of the skin panels of the Buran that went to space is kept at the institute" caption="One of the skin panels of the Buran that went to space is kept at the institute" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-6-victor-with-cladding.jpg" alt="Одна из пластин обшивки «Бурана», побывавшего в космосе, находится в институте" caption="Одна из пластин обшивки «Бурана», побывавшего в космосе, находится в институте" >}}
+There are also several huge chandeliers here. The first, in the main hall, represents the Sun. Hanging from the ceiling, it reflects beautifully off the giant mirrors on the wall.
 
-Еще здесь находятся несколько огромных люстр. Первая, находящаяся в главном зале олицетворяет Солнце. Свисая с потолка, она красиво отражается от гигантских зеркал на стене.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-7-chandelier-sun.jpg" alt="The 'Sun' chandelier" caption="The 'Sun' chandelier" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-7-chandelier-sun.jpg" alt="Люстра «Солнце»" caption="Люстра «Солнце»" >}}
+The second chandelier — "Parade of Planets" — hangs in the stairwell area, which allowed it to be not as wide as the "Solar" one, but longer instead.
 
-Вторая люстра - "Парад планет" висит в районе лестничного пролёта, что позволило сделать её не такой широкой как "Солнечную", но зато более длинной.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-8-chandelier-parade-of-planets.jpg" alt="The 'Parade of Planets' chandelier. I wonder how they wash and dust them?" caption="The 'Parade of Planets' chandelier. I wonder how they wash and dust them?" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-8-chandelier-parade-of-planets.jpg" alt="Люстра «Парад планет». Интересно, как они их моют и протирают от пыли?" caption="Люстра «Парад планет». Интересно, как они их моют и протирают от пыли?" >}}
+Both chandeliers are made of Murano Venetian glass. They are the cultural pride of the institute, and guides always draw attention to them. But chandeliers — even if not such big ones — we've seen in our lives, whereas solar concentrators the size of a ten-story building — no. And this is the main attraction of the complex.
 
-Обе люстры сделаны из муранского венецианского стекла. Они являются культурной гордостью института и экскурсоводы на них всегда обращают внимание. Но люстры-то, пусть и не такие большие, мы в своей жизни видели, а вот концентраторы солнечной энергии величиной в десятиэтажный дом - нет. А это и есть главная достопримечательность комплекса.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-9-main-hub.jpg" alt="The main concentrator of the solar complex" caption="The main concentrator of the solar complex" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-9-main-hub.jpg" alt="Главный концентатор гелиокомплекса" caption="Главный концентатор гелиокомплекса" >}}
+A photograph can't convey its scale. You have to see it. And even better — climb to the top via a special technical staircase, from where you get a wonderful view of the valley on one side and the mirrors on the other.
 
-Фотография не в состоянии передать его масштабность. Это надо увидеть. а еще лучше - подняться на вершину по специальной технологической лестнице, откуда открывается замечательный вид на долину с одной стороны и на зеркала с другой.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-10-main-hub-view.jpg" alt="The view from the main concentrator" caption="The view from the main concentrator" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-10-main-hub-view.jpg" alt="Вид с главного концентратора" caption="Вид с главного концентратора" >}}
+I should mention that access to the concentrator is open — nobody watches the staircase. So you can walk around there relatively freely.
 
-Надо сказать, что вход на концентратор свободный, никто за лестницей не смотрит. Поэтому ходить-бродить там можно относительно свободно.
+Let me explain how it all works in miniature. We all remember how, as children, on a bright sunny day, we burned pictures onto benches or special boards using a magnifying glass. Just as a magnifying glass gathers the points of light passing through it into one focal spot, a mirror gathers them into one point by reflection. That's the principle behind the "sun boiler" on a special platform for tourists.
 
-Расскажу, как это всё работает в миниатюре. Все мы помним, как в детстве в яркий солнечный день, выжигали на скамейках специальных дощечках картинки с помощью увеличительного стекла. Но точно также как увеличительное стекло собирает проходящие через него точки в одном месте фокусировки, зеркало собирает их в одной точке отраженными. По этому принципу устроен "солнцекипятильник" на специальной площадке для туристов.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-11-teapot.jpg" alt="We place the kettle at the focal point of the sun's rays and prepare for tea" caption="We place the kettle at the focal point of the sun's rays and prepare for tea" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-11-teapot.jpg" alt="Устанавливаем чайник в точку фокусировки солнечных лучей и готовимся к чаепитию" caption="Устанавливаем чайник в точку фокусировки солнечных лучей и готовимся к чаепитию" >}}
+Sunlight reflects off the mirror and is directed to the focal point, where a kettle is placed and the water boils. Free energy for brewing tea! Or for lighting a fire.
 
-Солнечные лучи отражаются от зеркала, направляются в точку фокусировки, где устанавливается чайник, вода закипает. Дармовая энергия для заваривания чая! Или для разжигания костра.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-12-burning-stick.jpg" alt="Rays focused at one point easily set a stick on fire" caption="Rays focused at one point easily set a stick on fire" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-12-burning-stick.jpg" alt="Сфокусированные в одной точке лучи без проблем зажигают палку" caption="Сфокусированные в одной точке лучи без проблем зажигают палку" >}}
+Now I'll explain how this works on a larger scale. To do that, on the top floor of the solar concentrator we'll go right up to the reflective panels, from where the mirror panels are clearly visible.
 
-Теперь я расскажу как всё это дело работает в масштабах побольше. Для этого на последнем этаже гелиоконцентратора подойдём вплотную к отражающим панелям, откуда очень хорошо видны зеркальные панели.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-13-many-mirrors.jpg" alt="270 days a year — that's how many sunny days there are in Parkent — light falls on 10,700 small mirrors assembled into large panels." caption="270 days a year — that's how many sunny days there are in Parkent — light falls on 10,700 small mirrors assembled into large panels." >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-13-many-mirrors.jpg" alt="270 дней в году, а именно столько солнечных дней в Паркенте, свет падает на 10700 зеркал небольших зеркал, собранных в большие панели." caption="270 дней в году, а именно столько солнечных дней в Паркенте, свет падает на 10700 зеркал небольших зеркал, собранных в большие панели." >}}
+{{< figure src="2023-11-14-uzbekistan-solar-institute-14-mirror.jpg" alt="One of the mirror panels consists of almost 200 mirrors. This is the first stage of reflection." caption="One of the mirror panels consists of almost 200 mirrors. This is the first stage of reflection." >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-14-mirror.jpg" alt="Одна из зеркальных панелей, состоит почти из 200 зеркал. Это первый этап отражения." caption="Одна из зеркальных панелей, состоит почти из 200 зеркал. Это первый этап отражения." >}}
+The mirror panels direct sunbeams to special spots on the curved mirror of the concentrator, thus forming one giant sunbeam on it! A sunbeam the size of a ten-story building — that's already very hot!
 
-Зеркальные панели направляют солнечные зайчики в специальные места изогнутого зеркала концентратора, таким образом на нём формируется один гигантский солнечный заяц! Солнечный зайчик размером с десятиэтажку - это уже очень жарко!
+{{< figure src="2023-11-14-uzbekistan-solar-institute-15-concentrator.jpg" alt="The solar concentrator" caption="The solar concentrator" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-15-concentrator.jpg" alt="Гелиоконцентратор" caption="Гелиоконцентратор" >}}
+Next, sunlight reflects off the parabolically curved mirror of the solar concentrator and is focused in the central building. The mirror system is designed so that all the sun's rays ultimately land on the main solar receiver, which is only 40 by 40 centimeters, where all the magic happens.
 
-Далее солнечный свет отражается от параболически изогнутого зеркала гелиоконцентратора и фокусируется в центральном здании. Система зеркал построена таким образом, что все солнечные лучи в конечном счете попадают на главный солнцеприемник размерами всего 40 на 40 сантиметров, где и происходят всякие чудеса.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-16-panels.jpg" alt="The panels are designed so that they can rotate." caption="The panels are designed so that they can rotate." >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-16-panels.jpg" alt="Панели устроены таким образом, что могут поворачиваться." caption="Панели устроены таким образом, что могут поворачиваться." >}}
+The ability to rotate the mirrors simultaneously makes it possible to scatter or gather the rays in one place, thereby achieving almost instantaneous temperatures above 3,000 degrees. And liquid nitrogen helps, when needed, to cool all this down relatively quickly. Such manipulations are necessary for studying and producing various materials. One of them is a special polyethylene for greenhouses.
 
-Возможность одновременного поворота зеркал дает возможность рассеять или собрать лучи в одном месте, тем самым достигнуть почти мгновенной температуры больше 3 тысяч градусов. А жидкий азот помогает при необходимости всё это дело относительно быстро охладить. Такие манипуляции необходимы для изучения и получения различных материалов. Один из них - специальный полиэтилен для парников.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-17-greenhouse.jpg" alt="Guess which greenhouse is made from ordinary film that breaks down in the sun" caption="Guess which greenhouse is made from ordinary film that breaks down in the sun" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-17-greenhouse.jpg" alt="Угадайте какой парник сделан из обычной плёнки, разрушающейся на солнце" caption="Угадайте какой парник сделан из обычной плёнки, разрушающейся на солнце" >}}
+The central greenhouse is made from ordinary film, which broke down under UV light in less than one season. The other two greenhouses are made from "clever" film and, according to the staff, last significantly longer. Test samples of this film have been sent to various countries, including China and Belarus. But not to Russia — they didn't tell us why... The institute also produces a highly effective welding flux that you'll never buy in retail.
 
-Центральный парник сделан их обычной плёнки, которая разрушилась под действием ультрафиолета меньше чем за 1 сезон. Два других парника из "хитрой" плёнки, по словам работников держатся значительно дольше. Опытные образцы этой плёнки отправлены в разные страны, в том числе в Китай и Беларусь. А вот в Россию нет, нам не сказали почему... Также в институте создают высокоэффективный сварочный флюс, который в розничной продаже и не купишь никогда.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-18-flux.jpg" alt="An advertisement for flux that can't be bought )" caption="An advertisement for flux that can't be bought )" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-18-flux.jpg" alt="Реклама флюса, который нельзя купить )" caption="Реклама флюса, который нельзя купить )" >}}
+Besides producing polyethylene, clever fluxes for the space industry, and hydrogels that don't lose their properties for several years, the researchers also do genuinely important things. For example, they fry shashlik using solar rays in the fresh mountain air. They also observe the stars in a small observatory located near the complex.
 
-Помимо создания полиэтилена, хитрых флюсов для космической промышленности, гидрогелей, не теряющих свои свойства несколько лет, научные работники занимаются и действительно важными делами. Например, жарят шашлыки на солнечных лучах на свежем горном воздухе. А также наблюдают за звездами в небольшой обсерватории, расположенной возле комплекса.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-19-cooking-meat.jpg" alt="A special system for cooking shashlik" caption="A special system for cooking shashlik" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-19-cooking-meat.jpg" alt="Специальная система для жарки шашлыков" caption="Специальная система для жарки шашлыков" >}}
+The institute itself is located at an altitude of about 1,100 meters. And this altitude was chosen for a reason. The air here is cleaner and thinner than at sea level. Plus, the nearest large industrial city is about 40 km away.
 
-Сам институт находится на высоте около 1100 метров. И такая высота выбрана не просто так. Воздух здесь и чище и его толщина меньше, чем на уровне моря. Да и до ближайшего крупного города с промышленным производством около 40 км.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-20-height.jpg" alt="No liquid nitrogen available, so instead here's a photo with an altitude sign" caption="No liquid nitrogen available, so instead here's a photo with an altitude sign" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-20-height.jpg" alt="Вместо жидкого азота нет, так что вместо него фотография с указателем высоты" caption="Вместо жидкого азота нет, так что вместо него фотография с указателем высоты" >}}
+Now for a somewhat different, more gloomy reality. Despite the museum, the miracle polyethylene film, and the shashlik, the institute's building looks somewhat depressing.
 
-Ну а теперь немного другой, более мрачной реальности. Несмотря на музей, чудо-полиэтиленовую плёнку и шашлыки, здание института выглядит несколько удручающее.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-21-yard.jpg" alt="The inner courtyard of the Solar Institute" caption="The inner courtyard of the Solar Institute" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-21-yard.jpg" alt="Внутренний двор института солнца" caption="Внутренний двор института солнца" >}}
+Somehow space technology and the study of stars don't quite go together with broken windows in the inner courtyard. I hope that smart marketers will manage to push their inventions onto the market, the institute will become very, very rich, and everything will be restored.
 
-Как-то не вяжутся космические технологии и изучение звезды с разбитыми окнами внутреннего двора. Надеюсь, что грамотные маркетологи смогут пропихнуть на рынок свои изобретения, институт станет богатым-богатым и все будет восстановлено.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-22-solar-panel.jpg" alt="A photovoltaic power station at the Solar Institute" caption="A photovoltaic power station at the Solar Institute" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-22-solar-panel.jpg" alt="Фотоэлектростанция в институте солнца" caption="Фотоэлектростанция в институте солнца" >}}
+For now, the institute gets part of its electricity from its own modern photovoltaic station with a capacity of 10 kW. That's how modernity, decay, and promising technologies coexist in this most interesting place.
 
-Пока же институт получает часть электроэнергии на собственной современной фотоэлектростанции, мощность которой составляет 10 кВт. Вот так и уживаются современность, разруха, и перспективные технологии в этом интереснейшем месте.
+{{< figure src="2023-11-14-uzbekistan-solar-institute-23-animal.jpg" alt="A donkey, as if from the Middle Ages, and a 1-megawatt solar concentrator — all of Uzbekistan in one frame" caption="A donkey, as if from the Middle Ages, and a 1-megawatt solar concentrator — all of Uzbekistan in one frame" >}}
 
-{{< figure src="2023-11-14-uzbekistan-solar-institute-23-animal.jpg" alt="Ослик, как-будто из средних веков, и гелиоконцентратор на 1 мегаватт - весь Узбекистан в одном кадре" caption="Ослик, как-будто из средних веков, и гелиоконцентратор на 1 мегаватт - весь Узбекистан в одном кадре" >}}
+I never once regretted spending almost the entire daylight hours on the institute and the road. It was very interesting and engaging. I recommend it to everyone!
 
-Я ни разу не пожалел, что потратил на институт с дорогой почти весь световой день. Это было очень интересно и занимательно. Рекомендую всем!
+How to get there: Taxi or bus to Parkent, then a shared taxi.
 
-Как добраться: Такси или автобус до Паркента и потом шеринговое такси.
+How much time: The more the better; at least an hour to an hour and a half.
 
-Сколько времени: Чем больше тем лучше, минимум час - полтора
+Ticket price: I can't say for sure, but I think 50–60 thousand sum.
 
-Сколько стоит билет: Точно не скажу, но кажется 50-60 тыс сумм
+Should you take a guide: Yes, take one. Or read up about the institute yourself beforehand.
 
-Брать ли экскурсовода: Да, брать. Или почитайте заранее сами о институте
+That's the article. If you're interested, let me know in the comments and I'll post a few more photos. Subscribe to my channel! Cheers!
 
-Вот такая получилась статья. Если интересно, дайте знать в комментариях я закину еще несколько фото. Подписывайтесь на мой канал! Счастливо!
+Photo and text: Victor Karpov
 
-Фото и текст: Виктор Карпов
+Channel on Yandex Zen: https://dzen.ru/liveroad
 
-Канал на Яндекс Дзене: [https://dzen.ru/liveroad](https://dzen.ru/liveroad)
+Also check out my VK groups:
 
-Смотрите также мои группы в контакте:
+VK group with my photos: https://vk.com/gomelwed
 
-Группа в ВК с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+VK travel group: https://vk.com/liveroad
 
-Группа в ВК о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)

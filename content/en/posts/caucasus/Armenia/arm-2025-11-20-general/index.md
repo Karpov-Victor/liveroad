@@ -6,80 +6,80 @@ date: 2025-11-20
 select_article: true
 ---
 
-В августе 2025 года наконец-то осуществилась моя идея по организации авторского тура в Армению. Я давно хотел посетить эту страну и сравнить её с Грузией и Азербайджаном, в которых побывал ранее. Закрыть Кавказский гештальт, так сказать. Забегая вперед могу сказать, что все три страны этого Кавказского региона красивы и интересны, в каждой есть своя изюминка.
+In August 2025, my idea of organizing an author's tour to Armenia finally came to fruition. I had long wanted to visit this country and compare it with Georgia and Azerbaijan, which I had visited earlier. To close the Caucasian gestalt, so to speak. Looking ahead, I can say that all three countries of this Caucasian region are beautiful and interesting, and each has its own special charm.
 
-{{< figure src="arm-general-1-title.jfif" alt="Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия" caption="Слева вверху - Армения, слева внизу - Азербайджан, справа - Грузия" >}}
+{{< figure src="arm-general-1-title.jfif" alt="Top left - Armenia, bottom left - Azerbaijan, right - Georgia" caption="Top left - Armenia, bottom left - Azerbaijan, right - Georgia" >}}
 
-Как правило, посещение Армении начинается или с пересечения наземной границы (Бавра, Гогован) со стороны Грузии или с прилета в аэропорт Гюмри или Еревана. Я и группа, которую я организовал, прилетели в столицу Армении рано утром, и взяв предварительно забронированную прокатную машину, сразу двинулись на осмотр достопримечательностей.
+As a rule, a trip to Armenia begins either by crossing the land border (Bavra, Gogavan) from Georgia or by flying into Gyumri or Yerevan airport. My group and I arrived in the Armenian capital early in the morning, picked up a pre-booked rental car, and immediately set off to explore the sights.
 
-{{< figure src="arm-general-2-road.jfif" alt="По пути к «гравитационной аномалии»" caption="По пути к «гравитационной аномалии»" >}}
+{{< figure src="arm-general-2-road.jfif" alt="On the way to the 'gravity anomaly'" caption="On the way to the 'gravity anomaly'" >}}
 
-Пользуясь случаем хочу выразить свою огромную признательность всем, кто провел это путешествие вместе со мной. Спасибо вам огромное за компанию, за поддержку и за хорошее настроение на протяжении всей поездки! Ребята, вы все - просто супер! Мне было очень приятно с вами путешествовать!
+Taking this opportunity, I would like to express my enormous gratitude to everyone who made this journey with me. Thank you so much for your company, your support, and the great mood throughout the entire trip! Guys, you are all simply superb! It was a real pleasure traveling with you!
 
-{{< figure src="arm-general-3-friends.jfif" alt="Сколько мы этими ногами исходили..." caption="Сколько мы этими ногами исходили..." >}}
+{{< figure src="arm-general-3-friends.jfif" alt="How many miles we walked on these feet..." caption="How many miles we walked on these feet..." >}}
 
-Наша поездка по Армении выглядела примерно так: несколько дней вокруг Еревана, потом Гюмри - Дилижан с озером Севан - Ехеднадзор - Татев и Горис - возвращение в Ереван. Вышло около 1700 км. Немало, учитывая то, что это были горные дороги.
+Our trip around Armenia looked roughly like this: a few days around Yerevan, then Gyumri – Dilijan with Lake Sevan – Yeghegnadzor – Tatev and Goris – and back to Yerevan. It came to about 1,700 km. Quite a lot, considering these were mountain roads.
 
-{{< figure src="arm-general-4-map.png" alt="Ереван - оезро Кари - Гегард - Вагаршапат - Гюмри - оз.Севан - Татев - это лишь часть из того, что мы посетили" caption="Ереван - оезро Кари - Гегард - Вагаршапат - Гюмри - оз.Севан - Татев - это лишь часть из того, что мы посетили" >}}
+{{< figure src="arm-general-4-map.png" alt="Yerevan - Lake Kari - Geghard - Vagharshapat - Gyumri - Lake Sevan - Tatev - this is just part of what we visited" caption="Yerevan - Lake Kari - Geghard - Vagharshapat - Gyumri - Lake Sevan - Tatev - this is just part of what we visited" >}}
 
-Первым вопросом, который мне надо было решить при планировании, был: осматривать Ереван сразу или ехать вглубь страны? Обычно я стараюсь город вылета оставлять на самый конец поездки, чтобы был некоторый запас по времени перед отлётом. Но в этот раз логистически было правильнее сделать наоборот. И, как оказалось, это было хорошее решение.
+The first question I had to settle when planning was whether to explore Yerevan right away or head deeper into the country. Usually I try to leave the departure city until the very end of the trip, so there's some time buffer before the flight. But this time, logistically it made more sense to do the opposite. And as it turned out, that was a good decision.
 
-{{< figure src="arm-general-5-erevan.jfif" alt="Ночной Ереван" caption="Ночной Ереван" >}}
+{{< figure src="arm-general-5-erevan.jfif" alt="Yerevan at night" caption="Yerevan at night" >}}
 
-Дело в том, что после великолепной горной Армении, которую мы увидели на востоке страны в конце нашего путешествия, столица может показаться сильно шумной и быстрой. Я уже неоднократно убеждался, что в случае наличия шумных мегаполисов и тихой природы в одной поездке, города, по возможности, стоит осматривать в первую очередь. Хотя тут, конечно, дело вкуса каждого человека и логистики того или иного путешествия.
+The thing is, after the magnificent mountainous Armenia we saw in the east of the country at the end of our journey, the capital might seem very noisy and fast-paced. I have already been convinced many times that when a trip combines noisy metropolises and quiet nature, it's worth seeing the cities first whenever possible. Though here, of course, it comes down to everyone's personal taste and the logistics of a particular trip.
 
-{{< figure src="arm-general-6-arsnadzor.jfif" alt="Дозорный пункт Арснадзор" caption="Дозорный пункт Арснадзор" >}}
+{{< figure src="arm-general-6-arsnadzor.jfif" alt="Arsnadzor observation post" caption="Arsnadzor observation post" >}}
 
-Самыми известными достопримечательностями возле Еревана являются храм Гарни, монастырь Гегард и природная достопримечательность "Симфония камней".
+The most famous sights near Yerevan are the Garni Temple, the Geghard Monastery, and the natural landmark known as the "Symphony of Stones."
 
-{{< figure src="arm-general-7-garni.jfif" alt="Храм Гарни" caption="Храм Гарни" >}}
+{{< figure src="arm-general-7-garni.jfif" alt="Garni Temple" caption="Garni Temple" >}}
 
-Все три достопримечательности находятся недалеко друг от друга и легко осматриваются за один день. Храм Гарни - языческий, построенные еще тогда, когда Армения не была христианской, а вот монастырь Гегард, высеченный в скале, уже христианский. Время постройки разнесенное в веках, разные характеры строений и совершенно непохожие религии - их, тем не менее, объединяет вера людей в высшие силы, которые мы не всегда в состоянии понять и принять.
+All three attractions are located close to each other and are easily seen in a single day. The Garni Temple is pagan, built back when Armenia was not yet Christian, while the Geghard Monastery, carved into the rock, is already Christian. Separated by centuries in their construction, with different characters of buildings and completely dissimilar religions — they are nevertheless united by people's faith in higher powers that we are not always able to understand and accept.
 
-{{< figure src="arm-general-8-stone-symphony.jfif" alt="Симфония камней" caption="Симфония камней" >}}
+{{< figure src="arm-general-8-stone-symphony.jfif" alt="Symphony of Stones" caption="Symphony of Stones" >}}
 
-А вот Симфония камней - это природная достопримечательность. Планета, как будто говорит: "А зацените, как я могу". И действительно, глядя на эти каменные стены, не верится, что такие интересные соты могли появиться без участия человека. В отличие от Еревана, который является столицей и самым крупным городом страны.
+The Symphony of Stones, on the other hand, is a natural attraction. The planet seems to be saying: "Hey, check out what I can do." And indeed, looking at these stone walls, you can hardly believe that such interesting honeycomb formations could appear without human involvement. Unlike Yerevan, which is the capital and the largest city in the country.
 
-{{< figure src="arm-general-9-erevan.jfif" alt="Ереван" caption="Ереван" >}}
+{{< figure src="arm-general-9-erevan.jfif" alt="Yerevan" caption="Yerevan" >}}
 
-Современный город с неоднозначными скульптурами является полной противоположностью древним монастырям, раскиданным по всей стране. Собственно старые монастыри, находящиеся в очень красивых местах и есть то, ради чего люди и паломники приезжают в Армению
+A modern city with ambiguous sculptures is the complete opposite of the ancient monasteries scattered throughout the country. In fact, the old monasteries, located in very beautiful places, are exactly what people and pilgrims come to Armenia for.
 
-{{< figure src="arm-general-10-agarcin.jfif" alt="Монастырь Агарцин, Армения" caption="Монастырь Агарцин, Армения" >}}
+{{< figure src="arm-general-10-agarcin.jfif" alt="Haghartsin Monastery, Armenia" caption="Haghartsin Monastery, Armenia" >}}
 
-Ну и, конечно же, прекраснейшая природа! Например, озеро Севан - это самое большое озеро Кавказа. Чистая вода и красивые виды, побережье этого озера заслуживает отдельного посещения хотя бы на недельку. Поверьте, получите массу удовольствия.
+And, of course, the most beautiful nature! For example, Lake Sevan is the largest lake in the Caucasus. With its clear water and beautiful views, the shore of this lake deserves a separate visit of at least a week. Trust me, you will get a lot of pleasure.
 
-{{< figure src="arm-general-11-sevan.jfif" alt="Озеро Севан - самое большое озеро Кавказа." caption="Озеро Севан - самое большое озеро Кавказа." >}}
+{{< figure src="arm-general-11-sevan.jfif" alt="Lake Sevan - the largest lake in the Caucasus." caption="Lake Sevan - the largest lake in the Caucasus." >}}
 
-А вот восток страны является горным. Всем любителям просторов и красивых пейзажей надо сюда. Здесь можно отдохнуть от города и насладиться красивыми видами.
+The east of the country is mountainous. Anyone who loves open spaces and beautiful landscapes should come here. Here you can take a break from the city and enjoy the beautiful views.
 
-{{< figure src="arm-general-12-wings-tatev.jfif" alt="Вид из кабинки канатной дороги «Крылья Татева»" caption="Вид из кабинки канатной дороги «Крылья Татева»" >}}
+{{< figure src="arm-general-12-wings-tatev.jfif" alt="View from the cabin of the 'Wings of Tatev' cable car" caption="View from the cabin of the 'Wings of Tatev' cable car" >}}
 
-Также в восточной части страны находятся два из трех самых известных водопадов: "Волосы русалки" и "Шакинский водопад". Они отличаются друг от друга, но оба очень достойные, и я настоятельно рекомендую их посетить.
+Also in the eastern part of the country are two of the three most famous waterfalls: "Mermaid's Hair" and "Shaki Waterfall." They differ from each other, but both are very worthwhile, and I strongly recommend visiting them.
 
-{{< figure src="arm-general-13-waterfall.jfif" alt="Водопад «Волосы русалки» («Волосы невесты»)" caption="Водопад «Волосы русалки» («Волосы невесты»)" >}}
+{{< figure src="arm-general-13-waterfall.jfif" alt="'Mermaid's Hair' ('Bride's Hair') waterfall" caption="'Mermaid's Hair' ('Bride's Hair') waterfall" >}}
 
-Отдельно я бы хотел упомянуть такую природную достопримечательность, как "Чёртов мост". Фактически это пещера под дорогой, по которой протекает горная река. По эмоциональному воздействию на меня это оказалась одна из самых сильных достопримечательностей за всю мою жизнь. Очень круто! Как-будто попал в какую-то другую реальность. Обязательно напишу про неё отдельную статью.
+I would particularly like to mention such a natural attraction as the "Devil's Bridge." It is essentially a cave under a road with a mountain river flowing through it. In terms of emotional impact on me, it turned out to be one of the most powerful attractions in my entire life. Really awesome! As if I had landed in some other reality. I will definitely write a separate article about it.
 
-{{< figure src="arm-general-14-devil-bridge.jfif" alt="«Чёртов мост» в Армении - затерянный мир прямо под автомобильной дорогой." caption="«Чёртов мост» в Армении - затерянный мир прямо под автомобильной дорогой." >}}
+{{< figure src="arm-general-14-devil-bridge.jfif" alt="The 'Devil's Bridge' in Armenia - a lost world right under a highway." caption="The 'Devil's Bridge' in Armenia - a lost world right under a highway." >}}
 
-Ну и разумеется нельзя не отметить армянские вина, особенно гранатовое. Село Арени является самым известным местом по производству вин, так сказать виноградно-винное сердце страны. Сюда мы заехали в конце поездки, посетили винный погреб завода и купили разных виды этого благородного напитка домой.
+And, of course, one cannot fail to mention Armenian wines, especially pomegranate wine. The village of Areni is the most famous wine-producing place, so to speak, the grape-and-wine heart of the country. We stopped here at the end of the trip, visited the winery's cellar, and bought various types of this noble drink to take home.
 
-{{< figure src="arm-general-15-vine.jfif" alt="Погреб винного завода в Арени" caption="Погреб винного завода в Арени" >}}
+{{< figure src="arm-general-15-vine.jfif" alt="Winery cellar in Areni" caption="Winery cellar in Areni" >}}
 
-В общем за 9 дней мы посетили все самые известные достопримечательности Армении, прониклись духовностью старых монастырей, ощутили мощь и силу водопадов, увидели синие просторы озера Севан, красоту и суровость армянских гор.
+In total, over 9 days we visited all the most famous sights of Armenia, absorbed the spirituality of the old monasteries, felt the power and strength of the waterfalls, saw the blue expanses of Lake Sevan, and the beauty and ruggedness of the Armenian mountains.
 
-{{< figure src="arm-general-16-sarahat.jfif" alt="Смотровая площадка Сарахат, Армения" caption="Смотровая площадка Сарахат, Армения" >}}
+{{< figure src="arm-general-16-sarahat.jfif" alt="Sarahat viewpoint, Armenia" caption="Sarahat viewpoint, Armenia" >}}
 
-Если у вас еще есть мысли на счет поездки в Армению, то даже не сомневайтесь: эта страна достойна того, чтобы выделить на неё хотя бы неделю, а лучше две!
+If you are still thinking about a trip to Armenia, don't hesitate: this country deserves at least a week, and preferably two!
 
-Если вам нравятся такого рода путешествия и вы бы хотели присоединиться к моим авторским турам, напишите мне! А если нравится читать и рассматривать фотографии, то подписывайтесь на канал, чтобы не пропустить новые статьи.
+If you enjoy this kind of travel and would like to join my author's tours, write to me! And if you like reading and looking at photos, subscribe to the channel so you don't miss new articles.
 
-Ну а всем, кто уже подписался: спасибо, что по прежнему в числе моих подписчиков :). Оставайтесь на связи. Счастливо!
+And to everyone who has already subscribed: thank you for still being among my subscribers :). Stay in touch. Cheers!
 
-Фото и текст: Виктор Карпов
+Photo and text: Viktor Karpov
 
-Смотрите также мои группы в контакте:
+Also check out my VK groups:
 
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+Group with my photos: https://vk.com/gomelwed
 
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+Travel group: https://vk.com/liveroad

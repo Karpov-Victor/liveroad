@@ -1,60 +1,58 @@
 ﻿---
 translationKey: "2023-10-17-uzbekistan-where-is-sea-key"
-title: "Узбекистан. Куда исчезло Аральское море и при чём тут хлопок."
-description: "Как погоня за «белым золотом» превратила четвёртое по величине море планеты в пустыню с заброшенными маяками."
+title: "Uzbekistan: Where Did the Aral Sea Go, and What Does Cotton Have to Do with It?"
+description: "How the pursuit of 'white gold' turned the fourth-largest lake on the planet into a desert with abandoned lighthouses."
 date: 2023-10-17
 select_article: true
 ---
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-1-desert.jpg" alt="Пустыня на месте высохшего Аральского моря, Узбекистан" caption="Пустыня на месте высохшего Аральского моря, Узбекистан" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-1-desert.jpg" alt="Desert on the site of the dried-up Aral Sea, Uzbekistan" caption="Desert on the site of the dried-up Aral Sea, Uzbekistan" >}}
 
-Нынче Узбекистан считается страной без моря, хотя еще 70 лет назад, здесь было вполне себе такое моречко, с кучей рыбы, суднами на водной глади, рыбаками и маяками. Со всем тем, что присуще нормальному, хоть и не очень большому морю.
+Today Uzbekistan is considered a country without a sea, even though just 70 years ago there was quite a respectable sea here — with plenty of fish, ships on the water, fishermen, and lighthouses. Everything you would expect from a normal, if not very large, sea.
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-2-fishermen.jpg" alt="Рыбаки на аральском море (фото из интернета)" caption="Рыбаки на аральском море (фото из интернета)" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-2-fishermen.jpg" alt="Fishermen on the Aral Sea (photo from the internet)" caption="Fishermen on the Aral Sea (photo from the internet)" >}}
 
-Как же так произошло, что четвертое по величине закрытое море вдруг практически перестало существовать? Дело в том, что уже в 30 годы XX века правительство Советского союза начало изымать воду для полива хлопка, который имел важное значение для легкой промышленности и военной отрасли развивающейся страны. Процесс уничтожения моря начался...
+So how did it happen that the fourth-largest inland sea suddenly practically ceased to exist? The thing is, as early as the 1930s, the Soviet government began taking water to irrigate cotton, which was important for the light industry and the military sector of the developing country. The process of destroying the sea had begun...
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-3-lighthouse.jpg" alt="Маяк в городе Муйнак" caption="Маяк в городе Муйнак" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-3-lighthouse.jpg" alt="A lighthouse in the town of Muynak" caption="A lighthouse in the town of Muynak" >}}
 
-Хлопок рос, поля зеленели, воды, казалось бы, меньше не стало. Потом вторая мировая, день победы, пятилетки за три года. Немного разобравшись с послевоенной разрухой, правительство приняло решение увеличить посевные площади и увеличить водоотбор для ирригации полей. Сказано - сделано! Давай стране больше хлопка!
+Cotton grew, the fields turned green, and the water didn't seem to decrease. Then came World War II, Victory Day, and five-year plans completed in three years. After dealing somewhat with the post-war devastation, the government decided to increase the sown area and increase water withdrawal for field irrigation. No sooner said than done! Give the country more cotton!
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-4-flower.jpg" alt="Хлопок растёт на полях,а не добывается из аптечной ваты )" caption="Хлопок растёт на полях,а не добывается из аптечной ваты )" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-4-flower.jpg" alt="Cotton grows in fields, not made from medical cotton wool )" caption="Cotton grows in fields, not made from medical cotton wool )" >}}
 
-Водоотбор осуществлялся из рек Амударья и Сырдарья, - одних из самых больших рек Узбекистана. Для роста хлопку надо довольно много воды. Но в реке же её много!? Вон, целое море наполняется! На всех хватит! Поэтому посевные площади продолжали активно увеличиваться, вода из рек отводиться, а поля орошаться.
+Water was drawn from the Amu Darya and Syr Darya rivers — among the largest rivers in Uzbekistan. Cotton needs quite a lot of water to grow. But there's plenty of water in the river, right? A whole sea is being filled by it! There's enough for everyone! So the sown areas continued to grow actively, water was diverted from the rivers, and the fields were irrigated.
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-5-flower-with-water.jpg" alt="Орошение хлопковых полей. Видите канал? Вода их него могла бы быть частью Аральского моря" caption="Орошение хлопковых полей. Видите канал? Вода их него могла бы быть частью Аральского моря" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-5-flower-with-water.jpg" alt="Irrigation of cotton fields. See that canal? The water from it could have been part of the Aral Sea" caption="Irrigation of cotton fields. See that canal? The water from it could have been part of the Aral Sea" >}}
 
-Но радость длилась недолго. Начиная с 60-х годов XX века Аральское море стало резко мелеть. Видимо, в начале этому не придали какого-то серьезного значения. И, насколько я знаю, никаких контрдействий не предприняли. Навряд ли кто-то отчитывался о уровне моря на самый верх, вот о количестве хлопка точно отчитывались. Растёт? Растёт! Много? Много! Супер! Продолжаем!
+But the joy didn't last long. Starting in the 1960s, the Aral Sea began to shrink rapidly. Apparently, at first no one attached much serious importance to this. And as far as I know, no countermeasures were taken. It's unlikely anyone reported the sea level all the way to the top — but they definitely reported the amount of cotton. Is it growing? Yes, it's growing! A lot? A lot! Great! Keep going!
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-6-flower-field.jpg" alt="Хлопковое поле" caption="Хлопковое поле" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-6-flower-field.jpg" alt="A cotton field" caption="A cotton field" >}}
 
-И вот за 5 лет с 60 по 65 годы уровень моря снизился на 70 сантиметров. Учитывая площадь моря это много. Очень. Средняя глубина моря раньше составляла 16 метров, 70 сантиметров - это почти 5%. Думаете немного? Представьте, что вам снизили зарплату на 5%. То-то же!
+And so, over the five years from 1960 to 1965, the sea level dropped by 70 centimeters. Given the area of the sea, that's a lot. A lot. The average depth of the sea used to be 16 meters, so 70 centimeters is almost 5%. Think that's not much? Imagine your salary being cut by 5%. Exactly!
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-7-unopened-flowers.jpg" alt="Нераскрывшиеся хлопковые бутоны" caption="Нераскрывшиеся хлопковые бутоны" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-7-unopened-flowers.jpg" alt="Unopened cotton buds" caption="Unopened cotton buds" >}}
 
-Проблема заключалась еще и в том, что при ирригации полей до хлопка реально доходило только 50% отведенной воды. Половина терялась где-то по пути. Усушка, утруска. Так бывает. В какой-то момент спохватились, но было уже поздно. Море стало мелеть на глазах. В начале 70-х стало окончательно понятно, что очень скоро морю может наступить конец. Но страна требовала хлопок и каких-то серьезных действий, направленных на восстановление моря, проведено не было. Через 15 лет море распалось на две части и как Аральское фактически перестало существовать.
+The problem was also that, with field irrigation, only 50% of the diverted water actually reached the cotton. Half was lost somewhere along the way. Evaporation, seepage. That's how it goes. At some point they woke up, but it was already too late. The sea was shrinking before their eyes. By the early 1970s it became finally clear that the sea might soon come to an end. But the country demanded cotton, and no serious action aimed at restoring the sea was taken. Fifteen years later the sea split into two parts and, as the Aral Sea, effectively ceased to exist.
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-8-bottom-sea.jpg" alt="Дно бывшего Аральского моря" caption="Дно бывшего Аральского моря" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-8-bottom-sea.jpg" alt="The bottom of the former Aral Sea" caption="The bottom of the former Aral Sea" >}}
 
-Теперь на месте Аральского моря находится пустыня Аралкум. Сейчас, даже если прекратить забор воды, восстановить море уже не получится. Оно утрачено для человечества навсегда. Справедливости ради, стоит отметить, что еще в середине XIX века некоторые климатологи называли Аральское море "ошибкой природы" и уже тогда предлагали использовать поступающую в него воду для промышленных нужд. Так что... может так и было задумано?
+Now the Aralkum Desert lies where the Aral Sea used to be. Even if water withdrawal were stopped now, the sea could no longer be restored. It is lost to humanity forever. In fairness, it's worth noting that back in the mid-19th century some climatologists called the Aral Sea "a mistake of nature" and even then proposed using the water flowing into it for industrial needs. So... maybe this was the plan all along?
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-9-coast-sea.jpg" alt="Верхняя точка - бывший берег Аральского моря, нижняя - его дно" caption="Верхняя точка - бывший берег Аральского моря, нижняя - его дно" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-9-coast-sea.jpg" alt="The upper point is the former shore of the Aral Sea, the lower one is its bottom" caption="The upper point is the former shore of the Aral Sea, the lower one is its bottom" >}}
 
-Наверное, говорить о том, что море было прям бездарно уничтожено не совсем корректно. Грубо говоря мы поменяли море с его рыбой, ондатрой и прочими водными прелестями на майки и трусы. Правда попутно рыба пропала, животные померли, а песчаные бури разносят химикаты, которые поступали на дно море с полей, на такие расстояния, что яды со дна аральского моря обнаружены даже у пингвинов Антарктиды. Морских птиц тоже не стало, и это не потому что они улетели на юг. Теперь пеликана можно встретить разве что в музее.
+Probably it's not entirely fair to say the sea was simply senselessly destroyed. Roughly speaking, we traded a sea with its fish, muskrats, and other aquatic delights for T-shirts and underwear. True, along the way the fish disappeared, the animals died, and sandstorms carry chemicals that flowed onto the sea floor from the fields over such distances that poisons from the bottom of the Aral Sea have been found even in penguins in Antarctica. Sea birds are gone too, and not because they flew south. Now you can only meet a pelican in a museum.
 
-{{< figure src="2023-10-17-uzbekistan-where-is-sea-10-bird.jpg" alt="Пеликан, который находится в музее бывшего морского города Муйнак" caption="Пеликан, который находится в музее бывшего морского города Муйнак" >}}
+{{< figure src="2023-10-17-uzbekistan-where-is-sea-10-bird.jpg" alt="A pelican in the museum of the former seaside town of Muynak" caption="A pelican in the museum of the former seaside town of Muynak" >}}
 
-Сейчас осталась жалкая сверх солёная лужа, назвать которую морем можно ну с ооочень большой натяжкой. Некоторые ездят туда на экскурсию. Но большая часть туристов добирается только до Муйнака (бывшего морского города). Стоит ли туда ехать, чтобы посмотреть на дно бывшего моря и, если да, то как добраться, я расскажу в следующей статье.
+Now all that remains is a pathetic, super-salty puddle that you could call a sea only with a very, very big stretch. Some people go there on excursions. But most tourists only get as far as Muynak (a former seaside town). Whether it's worth going there to see the bottom of the former sea, and if so, how to get there — I'll tell you in the next article.
 
-P. S. В 80-е годы XX века для восстановления Аральского моря было предложено отвести реки Сибири, вначале Иртыш и Обь, затем Енисей и Лену. Планировалось прорыть мега-канал в 2,5 тысячи километров. Многие ученые выступили против, номенклатура Узбекистана - "За". Началось противостояние учёных и "кабинетчиков", которому не суждено было завершиться. В связи с распадом Союза эти планы так и остались на бумаге. Иначе мы, возможно, получили бы степь и на месте Сибири.
+P. S. In the 1980s, to restore the Aral Sea, it was proposed to divert the Siberian rivers — first the Irtysh and Ob, then the Yenisei and Lena. A mega-canal 2,500 kilometers long was planned. Many scientists opposed it, while the Uzbek nomenklatura was "in favor." A confrontation began between scientists and "armchair officials" that was never destined to end. Due to the collapse of the Union, these plans remained on paper. Otherwise, we might have gotten a steppe in place of Siberia too.
 
-Фото и текст: Виктор Карпов
+Photo and text: Victor Karpov
 
-Канал на Яндекс Дзене: [https://dzen.ru/liveroad](https://dzen.ru/liveroad)
+Channel on Yandex Zen: https://dzen.ru/liveroad
 
-Смотрите также мои группы в контакте:
+Also check out my VK groups:
 
-Группа в ВК с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+VK group with my photos: https://vk.com/gomelwed
 
-Группа в ВК о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
-
-
+VK travel group: https://vk.com/liveroad

@@ -1,77 +1,75 @@
 ﻿---
 translationKey: "2023-10-14-uzbekistan-impressions-2-week-key"
-title: "Узбекистан. Впечатления за 2 недели."
-description: "Как проехать полстраны своим ходом и не пожалеть: главные открытия и эмоции из поездки."
+title: "Uzbekistan: Impressions from Two Weeks"
+description: "How to travel across half the country on your own and not regret it: the main discoveries and emotions from the trip."
 date: 2023-10-14
 select_article: true
 ---
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-1-square.jpg" alt="Площадь Регистан, Самарканд, Узбекистан" caption="Площадь Регистан, Самарканд, Узбекистан" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-1-square.jpg" alt="Registan Square, Samarkand, Uzbekistan" caption="Registan Square, Samarkand, Uzbekistan" >}}
 
-О стране, еде и людях в моих кратких заметках, написанных после посещения Узбекистана. Я колесил больше двух недель на автобусах, поездах, машинах по стране и теперь мне есть что вам рассказать. Итак, всем привет! Меня зовут Виктор Карпов (и я не анонимный путешественник :). Недавно я вернулся из своей самостоятельной поездки по Узбекистану, где провёл чуть больше полумесяца. Обязательно напишу о своей поездке подробнее, а сейчас хотелось бы поделиться основными впечатлениями.
+Here are my brief notes about the country, the food, and the people, written after visiting Uzbekistan. I traveled around the country for more than two weeks by bus, train, and car, and now I have plenty to tell you. So, hello everyone! My name is Victor Karpov (and I'm not an anonymous traveler :). I recently returned from my independent trip to Uzbekistan, where I spent a little over half a month. I will definitely write about my trip in more detail, but for now I'd like to share my main impressions.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-2-station.jpg" alt="Железнодорожный вокзал Хивы" caption="Железнодорожный вокзал Хивы" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-2-station.jpg" alt="Khiva railway station" caption="Khiva railway station" >}}
 
-- В Узбекистане много, очень много красивых медресе (мусульманские учебные заведения, где изучают религию и Коран). Они выглядят необычно и интересно для европейцев. По-восточному. Но! Все они смотрятся примерно одинаково и принципиально не отличаются друг от друга. Если вы увидели одно медресе, то остальные будут плюс-минус такими же.
+Uzbekistan has many, very many beautiful madrasahs (Muslim educational institutions where religion and the Quran are studied). They look unusual and interesting to Europeans. In an Eastern way. But! They all look roughly the same and don't fundamentally differ from one another. Once you've seen one madrasah, the rest will be more or less the same.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-3-medrese.jpg" alt="Медресе Кукельдаш, Ташкент" caption="Медресе Кукельдаш, Ташкент" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-3-medrese.jpg" alt="Kukeldash Madrasah, Tashkent" caption="Kukeldash Madrasah, Tashkent" >}}
 
-- Хива, Самарканд, Бухара - это действительно ТОП. Хорошо сохранившиеся, древнейшие города планеты. Это то, что обязательно надо посетить! Хива мне особенно понравилась, как будто в мультике про Алладина оказываешься.
+Khiva, Samarkand, and Bukhara are truly TOP. Well-preserved, ancient cities of the planet. These are places you absolutely must visit! I especially liked Khiva — it feels like you've stepped into a cartoon about Aladdin.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-4-hiva-street.jpg" alt="Старые улочки Хивы, Не хватает только ковра-самолёта" caption="Старые улочки Хивы, Не хватает только ковра-самолёта" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-4-hiva-street.jpg" alt="Old streets of Khiva. All that's missing is a flying carpet" caption="Old streets of Khiva. All that's missing is a flying carpet" >}}
 
-- Жители Узбекистана никуда не ездят. Я за всё время не встретил ни одного местного, который бы посетил и Хиву и Бухару, и Самарканд. Наверняка, они есть, но мне не попались. У меня создалось впечатление, что выйти дальше своего двора для узбеков - это уже событие.
+The people of Uzbekistan don't travel anywhere. In all my time there, I didn't meet a single local who had visited Khiva, Bukhara, and Samarkand. Surely they exist, but I didn't come across any. I got the impression that going beyond one's own yard is already an event for Uzbeks.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-5-road.jpg" alt="Дороги Узбекистана в Чимганских горах" caption="Дороги Узбекистана в Чимганских горах" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-5-road.jpg" alt="Roads of Uzbekistan in the Chimgan Mountains" caption="Roads of Uzbekistan in the Chimgan Mountains" >}}
 
-- Шашлык, много шашлыка, еще больше шашлыка. Рубленное мясо, мясо кусочками, еще какие-то варианты - выбор велик. И самое приятное, то, что его действительно хорошо готовят. Едят с лепешкой и луком с уксусом. Шашлык и лепешка - основная уличная еда Узбекистана. Еще манты, самса и плов. Всё очень вкусное.
+Shashlik, lots of shashlik, even more shashlik. Minced meat, meat in pieces, and other variations — the choice is huge. And the best part is that it's actually well prepared. It's eaten with flatbread and onions with vinegar. Shashlik and flatbread are the main street food of Uzbekistan. Also manti, samsa, and plov. Everything is very tasty.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-6-cooking.jpg" alt="Приготовление шашлыка на рынке в Маргилане" caption="Приготовление шашлыка на рынке в Маргилане" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-6-cooking.jpg" alt="Making shashlik at a market in Margilan" caption="Making shashlik at a market in Margilan" >}}
 
-- Плов, за редким исключением, продается с 11 до 14 часов. То есть вечером вы его не поедите (центр плова в Ташкенте - единственное место, где я нашел вечерний плов). Но днём поесть плов - это праздник живота!
+Plov, with rare exceptions, is sold from 11 am to 2 pm. That means you won't get it in the evening (the Plov Center in Tashkent is the only place where I found evening plov). But having plov for lunch is a real feast!
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-7-food.jpg" alt="Повар накладывает плов в ресторане Беш казан, Ташкент" caption="Повар накладывает плов в ресторане Беш казан, Ташкент" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-7-food.jpg" alt="A cook serving plov at the Besh Qozon restaurant, Tashkent" caption="A cook serving plov at the Besh Qozon restaurant, Tashkent" >}}
 
-- Дыни и арбузы - дешево, очень. Дыни часто продаются поштучно. Но купить вкусную дыню надо постараться, сортов очень много и не все прям такие сладкие, некоторые являются какими-то салатными вариантами и по вкусу больше похожи на огурец.
+Melons and watermelons are cheap — very. Melons are often sold by the piece. But you have to make an effort to buy a tasty melon: there are many varieties, and not all are really sweet — some are more like salad varieties and taste closer to cucumber.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-8-market.jpg" alt="Узбекский рынок" caption="Узбекский рынок" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-8-market.jpg" alt="Uzbek market" caption="Uzbek market" >}}
 
-- Отношение к иностранцам двоякое. От: ты - турист и тебя везде хотят обмануть и содрать денег (даже люди с туризмом не связанные!), до: ты гость и таксист (человек связанный с туризмом) не хочет брать плату за поездку. Чрезмерная хитрожопость и искреннее гостеприимство. Так и не разобрался чего больше.
+Attitudes towards foreigners are ambivalent. From: you're a tourist and everyone wants to cheat you and squeeze money out of you (even people not connected to tourism!), to: you're a guest and a taxi driver (a person connected to tourism) doesn't want to charge you for the ride. Excessive cunning and sincere hospitality. I still haven't figured out which there is more of.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-9-hero.jpg" alt="Герой узбекского фольклора Ходжи Насреддин - яркий пример неоднозначности нации" caption="Герой узбекского фольклора Ходжи Насреддин - яркий пример неоднозначности нации" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-9-hero.jpg" alt="Khoja Nasreddin, a hero of Uzbek folklore — a vivid example of the nation's ambiguity" caption="Khoja Nasreddin, a hero of Uzbek folklore — a vivid example of the nation's ambiguity" >}}
 
-- Местные жители приветливые и дружелюбные. Мне за время поездки встретилось много замечательных людей, готовых совершенно безвозмездно помочь. Вообще узбеки, если откинуть финансовые вопросы в сторону, всегда вам помогут (найти машину, подвезти, рассказать дорогу). Правда вот потом может оказаться, что это была платная услуга и стоит она ого-го. ... или бесплатная, как повезёт. Такое отношение к туристам наблюдается во многих странах в туристических местах, но в Узбекистане, на мой взгляд, переходит все границы.
+Local residents are welcoming and friendly. During my trip I met many wonderful people ready to help completely for free. Generally, if you set financial matters aside, Uzbeks will always help you (find a car, give you a ride, show you the way). True, it might later turn out that it was a paid service and costs a fortune... or it was free — it's a gamble. This attitude towards tourists can be seen in many countries in tourist areas, but in Uzbekistan, in my opinion, it goes beyond all bounds.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-10-women.jpg" alt="Милые женщины, улыбаясь, пропустят тебя в туалет, а потом скажут платить. при том, что вход в комплекс платный, и нигде таблички об оплате за туалет нет" caption="Милые женщины, улыбаясь, пропустят тебя в туалет, а потом скажут платить. при том, что вход в комплекс платный, и нигде таблички об оплате за туалет нет" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-10-women.jpg" alt="Nice women will smile and let you into the toilet, then tell you to pay — even though entry to the complex is paid and there are no signs anywhere about paying for the toilet" caption="Nice women will smile and let you into the toilet, then tell you to pay — even though entry to the complex is paid and there are no signs anywhere about paying for the toilet" >}}
 
-- Достопримечательности. За них везде надо платить. Причём плата для местных и туристов разная. Плати, плати, плати - вот главный лозунг узбекского туризма. Причём это официально, есть кассы (где, правда, никогда не дают билеты), приказы министерства с ценами. Я понимаю, что во всех странах за достопримечательности надо платить, но в Узбекистане желание властей (и местных жителей) содрать с туристов деньги побило все рекорды. Поездив по Узбекистану, мне стало казаться, что платным является даже осмотр придорожного камня.
+Sights. You have to pay for them everywhere. And the price is different for locals and tourists. Pay, pay, pay — that's the main slogan of Uzbek tourism. And it's official: there are ticket offices (which, admittedly, never give you tickets), and ministry orders with prices. I understand that in all countries you have to pay for sights, but in Uzbekistan the authorities' (and locals') desire to squeeze money out of tourists has broken all records. After traveling around Uzbekistan, I began to feel that even looking at a roadside stone was a paid experience.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-11-rook.jpg" alt="Знаменитый камень, засветившийся в советских фильмах про Чингачгука. Его удалось сфотографировать бесплатно :)" caption="Знаменитый камень, засветившийся в советских фильмах про Чингачгука. Его удалось сфотографировать бесплатно :)" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-11-rook.jpg" alt="The famous stone that appeared in Soviet films about Chingachgook. I managed to photograph it for free :)" caption="The famous stone that appeared in Soviet films about Chingachgook. I managed to photograph it for free :)" >}}
 
-- Осень - замечательная пора для поездки. Летом примерно полтора месяца "чиля" - 40 дней адской жары. Даже для местных. Не вздумайте ехать летом в Узбекистан.
+Autumn is a wonderful time for a trip. In summer there are about six weeks of "chillya" — 40 days of hellish heat. Even for locals. Don't even think about going to Uzbekistan in summer.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-12-warm-autumn.jpg" alt="Осень - еще очень тепло, иногда жарко, но уже далеко не пекло" caption="Осень - еще очень тепло, иногда жарко, но уже далеко не пекло" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-12-warm-autumn.jpg" alt="Autumn — still very warm, sometimes hot, but no longer scorching" caption="Autumn — still very warm, sometimes hot, but no longer scorching" >}}
 
-- Природы как таковой нет. Кругом степь. Многие сотни километров. Вы можете ехать несколько часов на поезде и видеть только песок с кустарниками. Но местами есть горы и водохранилища, там хорошо и красиво!
+There is no nature as such. Steppe all around. For many hundreds of kilometers. You can ride a train for several hours and see only sand and shrubs. But in some places there are mountains and reservoirs — those are nice and beautiful!
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-13-river.jpg" alt="Высохшее русло реки" caption="Высохшее русло реки" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-13-river.jpg" alt="A dried-up riverbed" caption="A dried-up riverbed" >}}
 
-- Национальная авиакомпания страны, Узбекские авиалинии, - класс! Новые самолёты с мультимедийными экранами в подголовниках, отличная еда на борту, приветливый экипаж. Рекомендую!
+The national airline, Uzbekistan Airways, is great! New planes with multimedia screens in the headrests, excellent food on board, friendly crew. I recommend it!
 
 {{< figure src="2023-10-14-uzbekistan-impressions-2-week-14-airbus.jpg" alt="Airbus A320 Neo" caption="Airbus A320 Neo" >}}
 
-И в заключение хочу сказать, что поездкой я остался доволен, объехал всю страну, пообщался с множеством интересных людей. Но 2 недели, наверное, многовато в связи с тем, что нет таких явных мест, где можно расслабиться и отдохнуть. 7-10 дней - вот, наверное, оптимальное время, которое стоит потратить на страну. Если понравится, то лучше будет еще раз слетать.
+And in conclusion, I want to say that I was satisfied with the trip: I traveled around the whole country and talked to many interesting people. But two weeks is probably a bit much, given that there are no obvious places where you can relax and unwind. 7–10 days is probably the optimal time to spend on the country. If you like it, it's better to fly there again.
 
-{{< figure src="2023-10-14-uzbekistan-impressions-2-week-15-victor.jpg" alt="На берегу Чиркейского водохранилища" caption="На берегу Чиркейского водохранилища" >}}
+{{< figure src="2023-10-14-uzbekistan-impressions-2-week-15-victor.jpg" alt="On the shore of the Chirkey Reservoir" caption="On the shore of the Chirkey Reservoir" >}}
 
-А что вам, если были, понравилось и не понравилось в Узбекистане? Пишите в комментариях на моем [канале](https://dzen.ru/a/ZSqQQP06lDES1klf), давайте обсудим!
+And what did you like and dislike about Uzbekistan, if you've been there? Write in the comments on my channel, let's discuss!
 
+Photo and text: Victor Karpov
 
+Also check out my VK groups:
 
-Фото и текст: Виктор Карпов
+Group with my photos: https://vk.com/gomelwed
 
-Смотрите также мои группы в контакте:
-
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
-
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+Travel group: https://vk.com/liveroad

@@ -1,61 +1,61 @@
 ﻿---
 translationKey: "2023-11-14-uzbekistan-top-10-attractions-key"
-title: "Узбекистан. Топ-10 самых эмоциональных мест"
-description: "Узбекситан. ТОП-10 самых эмоциональных достопримечательностей страны"
+title: "Uzbekistan: Top 10 Most Emotional Places"
+description: "Uzbekistan: The TOP 10 most emotional attractions in the country"
 date: 2023-11-14
 select_article: true
 ---
 
-В этой статье я опишу ТОП-10 достопримечательностей Узбекистана, которые вызвали у меня больше всего положительных эмоций. Посмотреть на что-то древнее, популярное и имеющее историческую ценность - несомненно здорово, но запомнятся вам достопримечательности, которые по тем или иным причинам оставили эмоциональный след в вашем сердце. Перечислять буду в порядке посещения, так что не удивляетесь, если увидите что-то прям туристическое и популярное в конце списка.
+In this article I'll describe the TOP 10 attractions in Uzbekistan that gave me the most positive emotions. Seeing something ancient, popular, and historically valuable is certainly great, but what you'll remember are the attractions that, for one reason or another, left an emotional mark on your heart. I'll list them in the order I visited them, so don't be surprised if you see something very touristy and popular at the end of the list.
 
-**Старые улочки Хивы** - это место, где время как-будто замерло. На большей части территории старого города толпы туристов и продавцов. Но если немножко поискать, то можно найти такие места, где никого нет. Этим местам по 200-300-400 лет или даже больше. И никого! Очень атмосферно.
+**The old streets of Khiva** — this is a place where time seems to stand still. Most of the old city is full of crowds of tourists and vendors. But if you look around a little, you can find places where there's nobody at all. These places are 200–300–400 years old, or even more. And nobody there! Very atmospheric.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-1-hiva.jpg" alt="Немного поискав, вы найдёте места, где нет туристов, только вы и история города." caption="Немного поискав, вы найдёте места, где нет туристов, только вы и история города." >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-1-hiva.jpg" alt="With a little searching, you'll find places with no tourists — just you and the history of the city." caption="With a little searching, you'll find places with no tourists — just you and the history of the city." >}}
 
-**Бывшее Аральское море.** Я уже писал два поста: про [гибель Аральского моря](https://dzen.ru/a/ZSv8H_06lDESIibS) [](https://dzen.ru/a/ZSv8H_06lDESIibS)и [как добраться до места, где оно когда-то было](https://dzen.ru/a/ZS2bXNSVZFgDvsLj). Возможно, посещение бывшего Аральского моря, а точнее его дня, не всем будет интересно, особенно учитывая длительную дорогу. Но место своеобразное, оно точно запомнится.
+**The former Aral Sea.** I've already written two posts: about the death of the Aral Sea and how to get to the place where it once was. Perhaps visiting the former Aral Sea — or rather, its bottom — won't be interesting to everyone, especially given the long journey. But the place is unusual, and it will definitely stick in your memory.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-2-aralsea.jpg" alt="Фото на фоне ржавых судов, лежащих на песке. Ну где еще такое сделаешь?" caption="Фото на фоне ржавых судов, лежащих на песке. Ну где еще такое сделаешь?" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-2-aralsea.jpg" alt="A photo against the backdrop of rusty ships lying on the sand. Where else could you take one?" caption="A photo against the backdrop of rusty ships lying on the sand. Where else could you take one?" >}}
 
-**Бухара.** Я так и не смог выделить какой-то одно место в Бухаре, которое вот прям как-то запомнилось. Старая часть города вся интересная, там везде можно походить и что-то посмотреть. Ну а как по другому может быть в одном из трех самых туристических городов страны? Не зацикливайтесь на названиях медресе и мечетей, просто ходите, отдыхайте и наслаждайтесь видами города.
+**Bukhara.** I never managed to single out any one place in Bukhara that really stood out in my memory. The old part of the city is interesting all over — you can walk around and look at things everywhere. And how else could it be in one of the three most touristy cities in the country? Don't get fixated on the names of madrasahs and mosques — just walk, relax, and enjoy the views of the city.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-3-buhara.jpg" alt="Бухара - город для про прогулок." caption="Бухара - город для про прогулок." >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-3-buhara.jpg" alt="Bukhara — a city for strolling." caption="Bukhara — a city for strolling." >}}
 
-**Мавзолей Гур Эмир в Самарканде ночью.** Именно ночью, или хотя бы вечером, когда схлынут толпы туристов, когда можно посидеть и посмотреть на это грандиозное строение, где покоится Тамерлан - один из самых известных завоевателей человечества.
+**The Gur-e-Amir Mausoleum in Samarkand at night.** Specifically at night, or at least in the evening, when the crowds of tourists have ebbed away, when you can sit and look at this grandiose structure where Tamerlane rests — one of the most famous conquerors in human history.
 
-{{< figure src="cover.jpg" alt="Мавзолей Гур Эмир особенно красив в ночной иллюмиации" caption="Мавзолей Гур Эмир особенно красив в ночной иллюмиации" >}}
+{{< figure src="cover.jpg" alt="The Gur-e-Amir Mausoleum is especially beautiful in its night illumination" caption="The Gur-e-Amir Mausoleum is especially beautiful in its night illumination" >}}
 
-**Площадь Регистан в Самарканде** - вот она смотрится внушительно и днём и ночью. Три огромных медресе, производят впечатление и днём и ночью. Грандиозность этих строений не оценить на фото, их надо увидеть в живую.
+**Registan Square in Samarkand** — now this looks impressive both day and night. Three huge madrasahs make an impression both day and night. The grandeur of these buildings can't be appreciated in photos — you have to see them in person.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-5-registan.jpg" alt="Площадь Регистан в Самарканде - главная достопримечательность города" caption="Площадь Регистан в Самарканде - главная достопримечательность города" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-5-registan.jpg" alt="Registan Square in Samarkand — the main attraction of the city" caption="Registan Square in Samarkand — the main attraction of the city" >}}
 
-**Комплекс Султан Саодат в Термезе.** Это очень старый и неплохо сохранившийся комплекс произвел на меня и моих попутчиков очень хорошее впечатление. Сам город Термез находится вдали от "туристических троп", поэтому комплекс не очень известен и оттого смог сохранить свою аутентичность. Будете в Термезе - вот прям очень рекомендую!
+**The Sultan Saodat Complex in Termez.** This very old and well-preserved complex made a very good impression on me and my travel companions. The city of Termez itself is far from the "tourist trails," so the complex isn't very well known and has therefore managed to preserve its authenticity. If you're in Termez — I highly recommend it!
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-6-saodat.jpg" alt="Некоторым кирпичным кладкам комплекса Султан Саодат больше 1000 лет!" caption="Некоторым кирпичным кладкам комплекса Султан Саодат больше 1000 лет!" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-6-saodat.jpg" alt="Some of the brickwork in the Sultan Saodat complex is over 1,000 years old!" caption="Some of the brickwork in the Sultan Saodat complex is over 1,000 years old!" >}}
 
-**Город Наманган** ни разу не считается туристическим, может быть из-за этого он мне и запомнился. Это довольно крупный город, в котором жизнь течет "по-узбекски": уличные торговцы, лепешки, еда. Здесь у меня не возникало чувства, что "это для туристов". В Намангане "для местных". Это было неожиданно и интересно. Специально сюда ехать может и не стоит. но если будете в Маргилане, то не поленитесь, посетите его. Кстати, в Намангане делают самые красивые лепешки в Узбекистане.
+**The city of Namangan** isn't considered touristy at all, and maybe that's why I remember it. It's a fairly large city where life flows "the Uzbek way": street vendors, flatbreads, food. Here I never had the feeling that "this is for tourists." In Namangan, it's "for locals." It was unexpected and interesting. It may not be worth going there specially, but if you're in Margilan, don't be lazy — visit it. By the way, Namangan makes the most beautiful flatbreads in Uzbekistan.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-7-food.jpg" alt="Ну «кирпичиком» нас не удивишь" caption="Ну «кирпичиком» нас не удивишь" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-7-food.jpg" alt="Well, 'brick-shaped' bread won't surprise us" caption="Well, 'brick-shaped' bread won't surprise us" >}}
 
-**Шёлковая фабрика "Ёдгорлик" в Маргилане.** Не самая известная достопримечательность страны, в путеводителях она идёт обычно "можно заехать". Но в действительности она оказалась самой интересной достопримечательностью ферганской долины. Я смог увидеть весь процесс получения шёлковой одежды: от раскрутки кокона до готового изделия. Лично мне было очень интеерсно!
+**The Yodgorlik Silk Factory in Margilan.** Not the best-known attraction in the country — in guidebooks it's usually listed as "worth a stop." But in reality it turned out to be the most interesting attraction in the Fergana Valley. I was able to see the entire process of making silk clothing: from unwinding the cocoon to the finished product. Personally, I found it very interesting!
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-8-silk.jpg" alt="Несколько ткачих до сих пор ткут вручную" caption="Несколько ткачих до сих пор ткут вручную" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-8-silk.jpg" alt="Several weavers still weave by hand" caption="Several weavers still weave by hand" >}}
 
-**Чимганские горы и Чарвакское водохранилище.** Сюда я попал уже в конце своего путешествия, после многочасовых созерцаний Узбекских степей. Может быть поэтому огромные просторы, горы и водохранилище были как глоток воды после жаркой пустыни. Горы всегда красивы, и Чимганские - не исключение.
+**The Chimgan Mountains and Charvak Reservoir.** I got here at the very end of my trip, after many hours of contemplating the Uzbek steppes. Maybe that's why the vast expanses, mountains, and reservoir were like a sip of water after a hot desert. Mountains are always beautiful, and the Chimgan ones are no exception.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-11-mountain.jpg" alt="Чимганские горы - наконец-то что-то отличное от степей и колючек" caption="Чимганские горы - наконец-то что-то отличное от степей и колючек" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-11-mountain.jpg" alt="The Chimgan Mountains — finally something different from steppes and thorny bushes" caption="The Chimgan Mountains — finally something different from steppes and thorny bushes" >}}
 
-**Институт Солнца в Пакренте.** Совершенно случайно узнал о этом месте, добрался до него и оно мне настолько запомнилось и впечатлило, что я решил включить его в свой ТОП. Институт был построен для концентрации и изучения солнечной энергии. Так, именно здесь, испытывали обшивку космического челнока "Буран". Вообще в мире таких институтов всего два. Так что уже только из-за этого его можно посетить. а её из некоторых частей института открываются красивые виды.
+**The Solar Institute in Parkent.** I learned about this place completely by chance, made it there, and it stuck in my memory and impressed me so much that I decided to include it in my TOP list. The institute was built to concentrate and study solar energy. It was here, in fact, that they tested the skin of the Buran space shuttle. There are only two such institutes in the world. So even for that reason alone, it's worth a visit. Plus, some parts of the institute offer beautiful views.
 
-{{< figure src="2023-11-14-uzbekistan-top-10-attractions-12-solar.jpg" alt="На фото - главный концентратор, который фокусирует солнечные лучи в здании в центре" caption="На фото - главный концентратор, который фокусирует солнечные лучи в здании в центре" >}}
+{{< figure src="2023-11-14-uzbekistan-top-10-attractions-12-solar.jpg" alt="The photo shows the main concentrator, which focuses the sun's rays into the building in the center" caption="The photo shows the main concentrator, which focuses the sun's rays into the building in the center" >}}
 
-Разумеется, это далеко не полный список мест, которые мне понравились и запомнились. но вот почему-то именно они приходят в первую очередь на ум, когда я вспоминаю о Узбекистане. Иногда это связано с крутизной самого места (площадь Регистан, например), иногда с тем, что лично мне было это место чем-то интересно. Для поиска таких мест надо только немного сойти в сторонку от проторенных туристических дорог, оставить хоть ненадолго экскурсовода и окунуться в жизнь страны.
+Of course, this is far from a complete list of places I liked and remembered. But for some reason, these are the ones that come to mind first when I think of Uzbekistan. Sometimes it's because of how cool the place itself is (Registan Square, for example), sometimes because this place was personally interesting to me for some reason. To find such places, you just need to step a little off the beaten tourist paths, leave the guide behind for a while, and immerse yourself in the life of the country.
 
-Спасибо всем, кто дочитал статью! Я пишу их для вас, дорогие друзья, поэтому буду рад, если вы подпишетесь на мой [канал](https://dzen.ru/LiveRoad) на яндексе и поставите лайк. Всем счастливо!
+Thank you to everyone who read the article to the end! I write these for you, dear friends, so I'd be glad if you subscribe to my channel on Yandex and leave a like. Cheers to all!
 
-Фото и текст: Виктор Карпов
+Photo and text: Viktor Karpov
 
-Смотрите также мои группы в контакте:
+Also check out my VK groups:
 
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+Group with my photos: https://vk.com/gomelwed
 
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+Travel group: https://vk.com/liveroad
