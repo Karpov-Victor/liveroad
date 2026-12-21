@@ -2,10 +2,14 @@
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <div class="footer-col">
-        <h4>{{ T "footer_about_title" }}</h4>
-        <p>{{ T "footer_about_desc" }}</p>
+      <div class="footer-col footer-col--brand">
+        <img src="{{ "images/Logo_OBW_150.webp" | relURL }}" alt="LiveRoad" class="footer-logo" width="84" height="28">
+        <div class="footer-brand-text">
+          <h4>{{ T "footer_about_title" }}</h4>
+          <p>{{ T "footer_about_desc" }}</p>
+        </div>
       </div>
+
       <div class="footer-col">
         <h4>{{ T "footer_contacts_title" }}</h4>
         <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -13,6 +17,6 @@
         <a href="https://dzen.ru/liveroad" target="_blank" rel="noopener noreferrer">{{ T "footer_yandex_dzen" }}</a>
       </div>
     </div>
-    <div class="footer-bottom">{{ T "footer_copyright" }} ({{ .Site.Language.Locale }})</div>
+    <div class="footer-bottom">{{ T "footer_copyright" }} {{ T "general_main_slogan" }} {{ T "general_title_photo" }} ({{ .Site.Language.Locale }})</div>
   </div>
-</footer></footer>
+</footer>

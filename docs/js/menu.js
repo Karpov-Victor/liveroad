@@ -1,24 +1,52 @@
 (function () {
-  const base = window.SITE_BASEURL || '/'; 
+  const base = window.SITE_BASEURL || '/';
+  const header = document.getElementById('siteHeader');
+  if (!header) return;
 
-  const headerHTML = `
-    <a class="logo" href="${base}">LiveRoad<span> авторские путешествия по миру</span></a>
-    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
+  const d = header.dataset;
+
+const i18n = {
+  countries: d.navCountries || 'Countries',
+  posts: d.navPosts || 'Posts',
+  tours: d.navTours || 'Tours',
+  gallery: d.navGallery || 'Gallery',
+  about: d.navAbout || 'About me',
+  menu: d.navMenu || 'Menu',
+  logoTagline: d.logoTagline || 'авторские путешествия без границ!',
+  logoTaglineShort: d.logoTaglineShort || 'авторские путешествия',
+  logoSubtitle: d.logoSubtitle || 'с вылетами из Минска, Москвы',
+  logoAlt: d.logoAlt || 'LiveRoad — авторские путешествия по миру'
+};
+
+const headerHTML = `
+<a class="logo" href="${base}">
+  <img src="${base}images/Logo_OBW_150.webp" alt="${i18n.logoAlt}" class="logo-img">
+  <span class="logo-text">
+    <span class="logo-line">
+      <span class="logo-name">LiveRoad</span>
+      <span class="logo-tagline-full"> - ${i18n.logoTagline}</span>
+      <span class="logo-tagline-short"> - ${i18n.logoTaglineShort}</span>
+    </span>
+    <small>${i18n.logoSubtitle}</small>
+  </span>
+</a>
+
+    <button class="burger" id="burger" aria-label="${i18n.menu}" aria-expanded="false" aria-controls="mainNav">
       <span></span><span></span><span></span>
     </button>
     <nav id="mainNav">
       
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
       <div class="nav-head mobile-only">
-        <span class="nav-title">Live<span>Road</span></span>
+<a class="nav-title" href="${base}"><span>LiveRoad</span></a>
       </div>
       
       <ul>
-        <li><a href="${base}countries/">Страны</a></li>
-        <li><a href="${base}posts/">Статьи</a></li>
-        <li><a href="${base}future_tours/">Туры</a></li>
-        <li><a href="${base}gallery/">Галерея</a></li>
-        <li><a href="${base}about/">Обо мне</a></li>
+        <li><a href="${base}countries/">${i18n.countries}</a></li>
+        <li><a href="${base}posts/">${i18n.posts}</a></li>
+        <li><a href="${base}future_tours/">${i18n.tours}</a></li>
+        <li><a href="${base}gallery/">${i18n.gallery}</a></li>
+        <li><a href="${base}about/">${i18n.about}</a></li>
       </ul>
       
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
@@ -44,9 +72,6 @@
       </div>
     </nav>
   `;
-
-  const header = document.getElementById('siteHeader');
-  if (!header) return;
 
   header.innerHTML = headerHTML;
 
@@ -77,7 +102,7 @@
     if (!pathOnly || pathOnly === base) return;
 
     let cleanHref = pathOnly.replace(/^\//, '');
-    
+
     if (cleanHref && currentPath.endsWith(cleanHref)) {
       a.setAttribute('aria-current', 'page');
     }

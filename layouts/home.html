@@ -6,46 +6,46 @@
   <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.jpg" | relURL }}')">
     <a href="{{ "about/" | relURL }}">
       <span class="kicker">LiveRoad</span>
-      <h1>{{ .Site.Params.countries_count }} стран за {{ .Site.Params.years_traveling }} лет</h1>
-      <p>Статьи, советы и впечатления — без прикрас и стоковых открыток.</p>
-      <span class="cta">Познакомиться →</span>
+      <h1>{{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }}</h1>
+      <p>{{ T "main_title_meet" }}</p>
+      <span class="cta">{{ T "main_btn_about_me" }} →</span>
     </a>
   </div>
 
   <!-- Остальные слайды (картинки задаются через data-background) -->
   <div class="slide" data-background="{{ "images/slides/gallery.jpg" | relURL }}">
     <a href="{{ "gallery/" | relURL }}">
-      <span class="kicker">Галерея</span>
-      <h2>Мир моими глазами</h2>
-      <p>Мои фотографии из поездок — без фильтров и постановки.</p>
-      <span class="cta">Смотреть фото →</span>
+      <span class="kicker">{{ T "main_title_gallery" }}</span>
+      <h2>{{ T "main_title_gallery_h2" }}</h2>
+      <p>{{ T "main_title_gallery_1" }}</p>
+      <span class="cta">{{ T "main_btn_gallery_1" }} →</span>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/tours.jpg" | relURL }}">
     <a href="#tours">
-      <span class="kicker">Туры</span>
-      <h2>Куда едем дальше</h2>
-      <p>Хотите присоединиться? Смотрите даты и маршруты ближайших поездок.</p>
-      <span class="cta">Смотреть туры →</span>
+      <span class="kicker">{{ T "main_title_tours" }}</span>
+      <h2>{{ T "main_title_tours_h2" }}</h2>
+      <p>{{ T "main_title_tours_1" }}</p>
+      <span class="cta">{{ T "main_btn_tours_1" }} →</span>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/countries.jpg" | relURL }}">
     <a href="{{ "countries/" | relURL }}">
-      <span class="kicker">Направления</span>
-      <h2>27 стран — выбирайте</h2>
-      <p>Гайды и подборки достопримечательностей по каждой стране.</p>
-      <span class="cta">Открыть страны →</span>
+      <span class="kicker">{{ T "main_title_countries" }}</span>
+      <h2>{{ T "main_title_countries_h2" }}</h2>
+      <p>{{ T "main_title_countries_1" }}</p>
+      <span class="cta">{{ T "main_btn_tours_1" }} →</span>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/articles.jpg" | relURL }}">
     <a href="#fresh">
-      <span class="kicker">Блог</span>
-      <h2>Что почитать перед поездкой</h2>
-      <p>Маршруты, бюджеты, логистика — проверено лично.</p>
-      <span class="cta">Читать статьи →</span>
+      <span class="kicker">{{ T "main_title_blog" }}</span>
+      <h2>{{ T "main_title_blog_h2" }}</h2>
+      <p>{{ T "main_title_blog_1" }}</p>
+      <span class="cta">{{ T "main_btn_blog_1" }} →</span>
     </a>
   </div>
 
@@ -58,9 +58,9 @@
 <section id="fresh">
   <div class="container">
     <div class="section-header">
-      <h2 class="section-title">Свежее в блоге</h2>
-      <p class="section-subtitle">Что было в последних поездках</p>
-      <a href="{{ "posts/" | relURL }}" class="btn-all-countries">Все записи →</a>
+      <h2 class="section-title">{{ T "main_title_block_blog_1" }}</h2>
+      <p class="section-subtitle">{{ T "main_title_block_blog_2" }}</p>
+      <a href="{{ "posts/" | relURL }}" class="btn-all-countries">{{ T "main_btn_block_blog_1" }} →</a>
     </div>
 
     {{ $allowed := where .Site.RegularPages "Params.select_article" true }}

@@ -2891,3 +2891,82 @@ margin-top: 40px !important;
     max-width: none !important;
   }
 }
+
+/* ===== Начало Стили Подвал ===== */
+footer {
+  background: #111827;
+  color: #9ca3af;
+  padding: 16px 0 10px;
+  font-size: 0.8rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+/* Левая колонка: логотип слева + текстовый блок справа */
+.footer-col--brand {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;   /* верх логотипа по верху заголовка */
+  gap: 10px;
+}
+
+.footer-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col h4 {
+  color: #f3f4f6;
+  margin: 0 0 4px 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-col p {
+  margin: 0;
+  max-width: 340px;
+  line-height: 1.4;
+}
+
+.footer-col a {
+  display: inline-block;
+  margin-right: 12px;
+  margin-bottom: 2px;
+  color: #9ca3af;
+  text-decoration: none;
+  line-height: 1.5;
+  transition: color 0.2s;
+  font-size: 0.8rem;
+}
+
+.footer-col a:hover {
+  color: #f3f4f6;
+}
+
+/* Логотип */
+.footer-logo {
+  height: 34px;              /* размер — меняется здесь */
+  width: auto;
+  opacity: 0.60;             /* прозрачность — меняется здесь */
+  display: block;
+  flex-shrink: 0;
+  margin-top: 2px;           /* чуть выровнять по строке заголовка */
+  align-self: center;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1f2937;
+  padding-top: 8px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+/* ===== конец стилей подвал ===== */

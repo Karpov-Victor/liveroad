@@ -32,7 +32,18 @@
 </head>
 <body>
 
-<header id="siteHeader"></header>
+<header id="siteHeader"
+  data-nav-countries="Страны"
+  data-nav-posts="Статьи"
+  data-nav-tours="Туры"
+  data-nav-gallery="Галерея"
+  data-nav-about="Обо мне"
+  data-nav-menu="Меню"
+  data-logo-tagline="авторские путешествия без границ!"
+  data-logo-tagline-short="авторские путешествия!"
+  data-logo-subtitle="Блог Виктора Карпова: еду сам, вожу других, пишу статьи"
+  data-logo-alt="LiveRoad — авторские путешествия по миру">
+</header>
 
 <main id="content">
   
@@ -133,10 +144,14 @@ document.addEventListener('DOMContentLoaded', function() {
 <footer>
   <div class="container">
     <div class="footer-inner">
-      <div class="footer-col">
-        <h4>LiveRoad (автор Карпов Виктор)</h4>
-        <p>Личный блог о странах, маршрутах и честных отчётах.</p>
+      <div class="footer-col footer-col--brand">
+        <img src="/images/Logo_OBW_150.webp" alt="LiveRoad" class="footer-logo" width="84" height="28">
+        <div class="footer-brand-text">
+          <h4>LiveRoad (автор Карпов Виктор)</h4>
+          <p>Личный блог о странах с честными отчётами.</p>
+        </div>
       </div>
+
       <div class="footer-col">
         <h4>Контакты</h4>
         <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -144,9 +159,9 @@ document.addEventListener('DOMContentLoaded', function() {
         <a href="https://dzen.ru/liveroad" target="_blank" rel="noopener noreferrer">Яндекс Дзен</a>
       </div>
     </div>
-    <div class="footer-bottom">Карпов Виктор. © 2026 LiveRoad. Все фото, если не оговорено, авторские. (ru-RU)</div>
+    <div class="footer-bottom">Карпов Виктор. © 2026 LiveRoad Авторские путешествия без границ! Все фото и статьи авторские. (ru-RU)</div>
   </div>
-</footer></footer>
+</footer>
 
 <script> window.SITE_BASEURL = "\/"; </script>
 <script src="/js/menu.js" defer></script>

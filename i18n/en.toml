@@ -1,4 +1,4 @@
-# {{ T "general_text_contact" }}
+# {{ T "main_title_gallery" }}
 
 # ===================================================================
 # General (общие для всех страниц, глобальные тексты)
@@ -6,6 +6,23 @@
 date_format = "January 2, 2006"
 general_text_all = "All"
 general_text_contact = "Contact"
+general_main_slogan = "Author-led journeys beyond borders!"
+general_title_photo = "All photos are copyrighted unless otherwise noted."
+
+# ===================================================================
+# Меню - menu (общие для всех страниц, глобальные тексты)
+# ===================================================================
+nav_countries = "Countries"
+nav_posts = "Posts"
+nav_tours = "Tours"
+nav_gallery = "Gallery"
+nav_about = "About me"
+nav_aria_menu = "Menu"
+logo_tagline = "Author-led journeys beyond borders!"     				# большая строка после LiveRoad
+logo_tagline_short = "Author-led journeys!"						# большая строка после LiveRoad для мобильных
+logo_subtitle = "Viktor Karpov's blog: I travel solo, lead groups, and write"     	# маленькая подпись
+logo_alt = "LiveRoad — author's travels around the world"				# требуется для картинки
+
 
 # ===================================================================
 # Footer (Подвал - Footer)
@@ -13,8 +30,37 @@ general_text_contact = "Contact"
 footer_about_title = "LiveRoad (author Victor Karpov)"
 footer_about_desc = "A personal blog about countries, routes, and honest trip reports."
 footer_contacts_title = "Contacts"
-footer_copyright = "Victor Karpov. © 2026 LiveRoad. All photos are copyrighted unless otherwise noted."
+footer_copyright = "Victor Karpov. © 2026 LiveRoad"
 footer_yandex_dzen = "Yandex Dzen"
+
+# ===================================================================
+# home.html (index.html Главная - Main)
+# ===================================================================
+main_title_1_h1 = "countries in"
+main_title_2_h1 = "years"
+main_title_meet = "Articles, tips, and impressions — no gloss, no stock postcards"
+main_btn_about_me = "Get to know me"
+main_title_gallery = "Gallery"
+main_title_gallery_h2 = "The world through my eyes"
+main_title_gallery_1 = "My travel photos — no filters, no staging"
+main_btn_gallery_1 = "View photos"
+main_title_tours = "Tours"
+main_title_tours_h2 = "Where to next"
+main_title_tours_1 = "Want to join? Check the dates and routes of upcoming trips"
+main_btn_tours_1 = "View tours"
+main_title_countries = "Countries"
+main_title_countries_h2 = "Every country has its own character"
+main_title_countries_1 = "How to get there, when to go, what to try, and what to do"
+main_btn_countries_1 = "Explore countries"
+main_title_blog = "Blog"
+main_title_blog_h2 = "Places I've visited"
+main_title_blog_1 = "Guides, routes, and sights of each country in my articles"
+main_btn_blog_1 = "Read blog"
+main_title_block_blog_1 = "Fresh notes"
+main_title_block_blog_2 = "Popular and recent articles"
+main_btn_block_blog_1 = "All posts"
+
+
 
 
 # ===================================================================
