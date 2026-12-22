@@ -1,0 +1,29 @@
+﻿[
+  {
+    "flag": "🇰🇿",
+    "destination": "Kazakhstan",
+    "date": "August 2027",
+    "description": "Almaty, Charyn Canyon, Lake Issyk. 8 days.",
+    "places_left": "Planned",
+    "image": "images/future_tours/kazakhstan.jpg",
+    "ready": false
+  },
+  {
+    "flag": "🇲🇦",
+    "destination": "Morocco",
+    "date": "September 2027",
+    "description": "Marrakech, Sahara, Fes. Group up to 6 people.",
+    "places_left": "Planned",
+    "image": "images/future_tours/morocco.jpg",
+    "ready": false
+  },
+  {
+    "flag": "🇷🇺",
+    "destination": "Dombai, Russia",
+    "date": "August 2027",
+    "description": "Elbrus region, Caucasian Mineral Waters (Pyatigorsk, Yessentuki, Zheleznovodsk, Kislovodsk)",
+    "places_left": "Planned",
+    "image": "images/future_tours/dombai.jpg",
+    "ready": false
+  }
+]

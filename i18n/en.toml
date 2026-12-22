@@ -59,9 +59,14 @@ main_btn_blog_1 = "Read blog"
 main_title_block_blog_1 = "Fresh notes"
 main_title_block_blog_2 = "Popular and recent articles"
 main_btn_block_blog_1 = "All posts"
-
-
-
+main_title_block_countries_1 = "Countries"
+main_title_block_countries_2 = "Many destinations — pick your region"
+main_title_block_future_tours_1 = "Future trips"
+main_title_block_future_tours_2 = "Join me on the next trips"
+main_btn_block_future_tours_1 = "All tours"
+main_title_block_gallery_1 = "Gallery"
+main_title_block_gallery_2 = "My original travel photos"
+main_btn_block_gallery_1 = "All photos"
 
 # ===================================================================
 # gallery.html (Галерея - Gallery)

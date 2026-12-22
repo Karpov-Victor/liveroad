@@ -1,0 +1,22 @@
+# Constants for the about page and home page (about me block)
+about_me:
+  quote_me_title: Traveler, photographer and author of this website
+  quote_me_name: Victor Karpov
+  quote_me_about_role: I travel myself and take others along
+  quote_me_countries_count: countries
+  quote_me_years_traveling: years on the road
+  quote_me_reports: articles
+  quote_me_future_tours: Upcoming trips
+  quote_me_short: |
+    Hi! I'm Viktor. I've been travelling the world for 15 years — solo, with companions, and sometimes with small groups. I plan every route myself: logistics, transport, accommodation, and stops on the map. All my adventures, along with the emotions, impressions, and everything I see and taste, go into my reports — nearly a hundred of them so far. And if you love photography, [take a look at the gallery](gallery/): there are shots from my trips to various countries.
+  quote_me_long: |
+    My name is Viktor Karpov, and I live in Belarus. I've visited more than 27 countries, some of them several times.
+    Asia, Europe, the Caribbean — I've travelled everywhere on my own. I'm convinced that this is the only way to see a country from the inside and feel its spirit. Some people believe there are "interesting" and "uninteresting" countries. I disagree. Anywhere in the world there is something worth visiting for. I write about what I've seen and checked personally in the [VKontakte group](https://vk.com/LiveRoad) and on my [Yandex Zen](https://dzen.ru/liveroad) channel, where I've published almost a hundred articles and reports. Sometimes I gather small groups to share the road with interesting people, see more, and have a good rest. I usually fly out of Minsk or Moscow, but we can also meet on the spot. If this approach resonates with you, I'd be glad to meet you. Join in.
+    I've been into photography for a long time — for me it's a way to preserve memories and show the colours of the world to other people. You can see examples of my work in the [gallery](gallery/) or in the [VKontakte group](https://vk.com/GomelWed).
+
+# Constants for the future_tours page (tour modal window)
+future_tours:
+  tour_isnt_ready_title: |
+    This tour is still in the works
+  tour_isnt_ready_long: |
+    I'm currently putting together the route and clarifying the details. If you'd like to go to this exact place, write to me — I'll take your wishes into account and let you know as soon as things become clear!
