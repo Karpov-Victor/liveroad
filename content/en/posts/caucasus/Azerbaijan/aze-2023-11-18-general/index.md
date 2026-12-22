@@ -1,5 +1,4 @@
----
-translationKey: "aze-2023-11-18-general"
+﻿---
 title: "Azerbaijan is a country of fire and tea."
 description: "In the article, I'll tell you about my trip to Azerbaijan — what I liked and what to visit."
 date: 2023-11-18

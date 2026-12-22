@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "mlt-2021-04-25-exit-the-matrix-key"
 title: 'Malta. Exiting the "Matrix".'
 description: "Articles about Malta"
 date: 2021-04-24

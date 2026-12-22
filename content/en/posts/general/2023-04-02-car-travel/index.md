@@ -1,5 +1,4 @@
----
-translationKey: "2023-04-02-car-travel"
+﻿---
 title: "Road trips that got out of hand."
 description: "Water in the tank instead of gasoline, power steering failure, a broken dashboard — that's the reality I had to deal with."
 date: 2023-04-02

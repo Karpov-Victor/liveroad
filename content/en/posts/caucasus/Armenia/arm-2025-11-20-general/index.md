@@ -1,5 +1,4 @@
----
-translationKey: "arm-2025-11-20-general"
+﻿---
 title: "Armenia is a country of monasteries and beautiful nature."
 description: "Armenia is a country of monasteries and beautiful nature."
 date: 2025-11-20

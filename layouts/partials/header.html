@@ -8,5 +8,7 @@
   data-logo-tagline="{{ T "logo_tagline" }}"
   data-logo-tagline-short="{{ T "logo_tagline_short" }}"
   data-logo-subtitle="{{ T "logo_subtitle" }}"
-  data-logo-alt="{{ T "logo_alt" }}">
+  data-logo-alt="{{ T "logo_alt" }}"
+  data-lang="{{ .Site.Language.Lang }}"
+  data-lang-switcher="{{ range .AllTranslations }}{{ .Language.Lang }}::{{ .RelPermalink }}::{{ .Language.Label }}|{{ end }}">
 </header>

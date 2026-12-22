@@ -1,5 +1,4 @@
----
-translationKey: "2021-07-03-dainty"
+﻿---
 title: "Watch your step — there's a delicacy underfoot!"
 description: "Snails? Can you eat them? That's what the kids asked me..."
 date: 2021-07-03

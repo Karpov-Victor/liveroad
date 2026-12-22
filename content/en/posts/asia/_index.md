@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "asia-key"
 region: true
 region_weight: 5
 title: "Asia"

@@ -1,5 +1,4 @@
----
-translationKey: "2021-11-10-two-hours-airport"
+﻿---
 title: "Why do you need to arrive at the airport 2 hours before your flight?"
 description: "Arrive at the airport at least two hours before your flight! But why? Let's try to figure it out together."
 date: 2021-11-10

@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "europe-key"
 region: true
 region_weight: 1
 title: "Europe"

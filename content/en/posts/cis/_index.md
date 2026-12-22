@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "cis-key"
 region: true
 region_weight: 2
 title: "CIS"

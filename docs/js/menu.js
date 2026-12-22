@@ -1,25 +1,58 @@
 (function () {
-  const base = window.SITE_BASEURL || '/';
   const header = document.getElementById('siteHeader');
   if (!header) return;
 
   const d = header.dataset;
 
-const i18n = {
-  countries: d.navCountries || 'Countries',
-  posts: d.navPosts || 'Posts',
-  tours: d.navTours || 'Tours',
-  gallery: d.navGallery || 'Gallery',
-  about: d.navAbout || 'About me',
-  menu: d.navMenu || 'Menu',
-  logoTagline: d.logoTagline || 'авторские путешествия без границ!',
-  logoTaglineShort: d.logoTaglineShort || 'авторские путешествия',
-  logoSubtitle: d.logoSubtitle || 'с вылетами из Минска, Москвы',
-  logoAlt: d.logoAlt || 'LiveRoad — авторские путешествия по миру'
-};
+  // Языковой префикс для ссылок
+  const currentLang = d.lang || document.documentElement.lang || 'ru';
+  const langPrefix = currentLang === 'ru' ? '' : `${currentLang}/`;
+  const base = window.SITE_BASEURL || '/';
+  const urlBase = `${base}${langPrefix}`;
 
-const headerHTML = `
-<a class="logo" href="${base}">
+  // Парсим переключатель языков
+  const langItems = (d.langSwitcher || '')
+    .split('|')
+    .filter(Boolean)
+    .map(item => {
+      const [lang, href, label] = item.split('::');
+      return { lang, href, label };
+    });
+
+  const currentLangItem = langItems.find(item => item.lang === currentLang);
+  const currentLangLabel = currentLangItem ? currentLangItem.label : currentLang.toUpperCase();
+
+  const langSwitcherHTML = langItems.length > 1
+    ? `<div class="lang-switcher" id="langSwitcher">
+        <button class="lang-toggle" id="langToggle" aria-haspopup="true" aria-expanded="false">
+          <span class="lang-label">${currentLangLabel}</span>
+          <span class="lang-arrow">▾</span>
+        </button>
+        <ul class="lang-list" id="langList">
+          ${langItems.map(item =>
+            item.lang === currentLang
+              ? `<li><span class="lang-current">${item.label}</span></li>`
+              : `<li><a href="${item.href}" hreflang="${item.lang}">${item.label}</a></li>`
+          ).join('')}
+        </ul>
+      </div>`
+    : '';
+
+  const i18n = {
+    countries: d.navCountries || 'Countries',
+    posts: d.navPosts || 'Posts',
+    tours: d.navTours || 'Tours',
+    gallery: d.navGallery || 'Gallery',
+    about: d.navAbout || 'About me',
+    menu: d.navMenu || 'Menu',
+    logoTagline: d.logoTagline || 'авторские путешествия без границ!',
+    logoTaglineShort: d.logoTaglineShort || 'авторские путешествия',
+    logoSubtitle: d.logoSubtitle || 'с вылетами из Минска, Москвы',
+    logoAlt: d.logoAlt || 'LiveRoad — авторские путешествия по миру'
+  };
+
+  const headerHTML = `
+<a class="logo" href="${urlBase}">
   <img src="${base}images/Logo_OBW_150.webp" alt="${i18n.logoAlt}" class="logo-img">
   <span class="logo-text">
     <span class="logo-line">
@@ -38,15 +71,15 @@ const headerHTML = `
       
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
       <div class="nav-head mobile-only">
-<a class="nav-title" href="${base}"><span>LiveRoad</span></a>
+        <a class="nav-title" href="${urlBase}"><span>LiveRoad</span></a>
       </div>
       
       <ul>
-        <li><a href="${base}countries/">${i18n.countries}</a></li>
-        <li><a href="${base}posts/">${i18n.posts}</a></li>
-        <li><a href="${base}future_tours/">${i18n.tours}</a></li>
-        <li><a href="${base}gallery/">${i18n.gallery}</a></li>
-        <li><a href="${base}about/">${i18n.about}</a></li>
+        <li><a href="${urlBase}countries/">${i18n.countries}</a></li>
+        <li><a href="${urlBase}posts/">${i18n.posts}</a></li>
+        <li><a href="${urlBase}future_tours/">${i18n.tours}</a></li>
+        <li><a href="${urlBase}gallery/">${i18n.gallery}</a></li>
+        <li><a href="${urlBase}about/">${i18n.about}</a></li>
       </ul>
       
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
@@ -71,12 +104,39 @@ const headerHTML = `
         </a>
       </div>
     </nav>
+${langSwitcherHTML}
   `;
 
   header.innerHTML = headerHTML;
 
   const burger = header.querySelector('#burger');
   const nav = header.querySelector('#mainNav');
+
+  // Логика dropdown языков
+  const langToggle = header.querySelector('#langToggle');
+  const langSwitcher = header.querySelector('#langSwitcher');
+
+  if (langToggle && langSwitcher) {
+    langToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = langSwitcher.classList.toggle('open');
+      langToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!langSwitcher.contains(e.target)) {
+        langSwitcher.classList.remove('open');
+        langToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        langSwitcher.classList.remove('open');
+        langToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
 
   burger.addEventListener('click', () => {
     const isOpen = nav.classList.toggle('open');
@@ -99,7 +159,7 @@ const headerHTML = `
     if (!href) return;
 
     const pathOnly = href.split('#')[0];
-    if (!pathOnly || pathOnly === base) return;
+    if (!pathOnly || pathOnly === urlBase) return;
 
     let cleanHref = pathOnly.replace(/^\//, '');
 

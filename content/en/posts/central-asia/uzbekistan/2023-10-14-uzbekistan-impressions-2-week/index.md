@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-10-14-uzbekistan-impressions-2-week-key"
 title: "Uzbekistan: Impressions from Two Weeks"
 description: "How to travel across half the country on your own and not regret it: the main discoveries and emotions from the trip."
 date: 2023-10-14

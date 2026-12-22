@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-11-14-uzbekistan-top-10-attractions-key"
 title: "Uzbekistan: Top 10 Most Emotional Places"
 description: "Uzbekistan: The TOP 10 most emotional attractions in the country"
 date: 2023-11-14

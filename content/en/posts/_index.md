@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "all-posts"
 title: "All articles"
 description: "All articles on the site"
 ---

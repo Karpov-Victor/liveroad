@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-10-17-uzbekistan-where-is-sea-key"
 title: "Uzbekistan: Where Did the Aral Sea Go, and What Does Cotton Have to Do with It?"
 description: "How the pursuit of 'white gold' turned the fourth-largest lake on the planet into a desert with abandoned lighthouses."
 date: 2023-10-17

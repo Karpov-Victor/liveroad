@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-10-21-uzbekistan-muynak-aral-sea-key"
 title: "Uzbekistan: Muynak — How to See the Remains of the Aral Sea"
 description: "Route, transport, and tips for those who want to see what's left of the Aral Sea."
 date: 2023-10-21

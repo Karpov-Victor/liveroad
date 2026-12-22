@@ -2,968 +2,713 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/en/posts/general/</loc>
+    <loc>https://liveroad.me/en/posts/general/</loc>
     <lastmod>2023-04-02T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/"
+                href="https://liveroad.me/posts/general/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/"
+                href="https://liveroad.me/en/posts/general/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/</loc>
+    <loc>https://liveroad.me/en/posts/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/"
+                href="https://liveroad.me/posts/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/"
+                href="https://liveroad.me/en/posts/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/armenia/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/armenia/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/armenia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/armenia/"
+                href="https://liveroad.me/posts/caucasus/armenia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/armenia/"
+                href="https://liveroad.me/en/posts/caucasus/armenia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/armenia/arm-2025-11-20-general/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/armenia/arm-2025-11-20-general/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/armenia/arm-2025-11-20-general/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/armenia/arm-2025-11-20-general/"
+                href="https://liveroad.me/posts/caucasus/armenia/arm-2025-11-20-general/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/armenia/arm-2025-11-20-general/"
+                href="https://liveroad.me/en/posts/caucasus/armenia/arm-2025-11-20-general/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/"
+                href="https://liveroad.me/posts/caucasus/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/"
+                href="https://liveroad.me/en/posts/caucasus/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/</loc>
+    <loc>https://liveroad.me/en/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/"
+                href="https://liveroad.me/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/"
+                href="https://liveroad.me/en/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/</loc>
     <lastmod>2023-12-05T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/"
+                href="https://liveroad.me/posts/central-asia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/"
+                href="https://liveroad.me/en/posts/central-asia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/</loc>
     <lastmod>2023-12-05T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/</loc>
     <lastmod>2023-12-05T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-12-05-hiva-city-of-1001-night/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/azerbaijan/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/azerbaijan/</loc>
     <lastmod>2023-11-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/azerbaijan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/azerbaijan/"
+                href="https://liveroad.me/posts/caucasus/azerbaijan/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/azerbaijan/"
+                href="https://liveroad.me/en/posts/caucasus/azerbaijan/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</loc>
     <lastmod>2023-11-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/azerbaijan/aze-2023-11-18-general/"
+                href="https://liveroad.me/posts/caucasus/azerbaijan/aze-2023-11-18-general/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/"
+                href="https://liveroad.me/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/</loc>
     <lastmod>2023-11-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-solar-institute/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/</loc>
     <lastmod>2023-11-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-14-uzbekistan-top-10-attractions/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/</loc>
     <lastmod>2023-11-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-11-06-uzbekistan-transport-and-move/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/</loc>
     <lastmod>2023-10-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-21-uzbekistan-muynak-aral-sea/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/</loc>
     <lastmod>2023-10-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-17-uzbekistan-where-is-sea/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/</loc>
     <lastmod>2023-10-14T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/"
+                href="https://liveroad.me/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/"
+                href="https://liveroad.me/en/posts/central-asia/uzbekistan/2023-10-14-uzbekistan-impressions-2-week/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/general/2023-04-02-car-travel/</loc>
+    <loc>https://liveroad.me/en/posts/general/2023-04-02-car-travel/</loc>
     <lastmod>2023-04-02T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/2023-04-02-car-travel/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/2023-04-02-car-travel/"
+                href="https://liveroad.me/posts/general/2023-04-02-car-travel/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/2023-04-02-car-travel/"
+                href="https://liveroad.me/en/posts/general/2023-04-02-car-travel/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/general/2021-11-10-two-hours-airport/</loc>
+    <loc>https://liveroad.me/en/posts/general/2021-11-10-two-hours-airport/</loc>
     <lastmod>2021-11-10T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/2021-11-10-two-hours-airport/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/2021-11-10-two-hours-airport/"
+                href="https://liveroad.me/posts/general/2021-11-10-two-hours-airport/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/2021-11-10-two-hours-airport/"
+                href="https://liveroad.me/en/posts/general/2021-11-10-two-hours-airport/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/general/2021-07-03-dainty/</loc>
+    <loc>https://liveroad.me/en/posts/general/2021-07-03-dainty/</loc>
     <lastmod>2021-07-03T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/2021-07-03-dainty/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/2021-07-03-dainty/"
+                href="https://liveroad.me/posts/general/2021-07-03-dainty/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/2021-07-03-dainty/"
+                href="https://liveroad.me/en/posts/general/2021-07-03-dainty/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/</loc>
+    <loc>https://liveroad.me/en/posts/europe/</loc>
     <lastmod>2021-04-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/"
+                href="https://liveroad.me/posts/europe/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/"
+                href="https://liveroad.me/en/posts/europe/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/malta/</loc>
+    <loc>https://liveroad.me/en/posts/europe/malta/</loc>
     <lastmod>2021-04-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/malta/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/malta/"
+                href="https://liveroad.me/posts/europe/malta/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/malta/"
+                href="https://liveroad.me/en/posts/europe/malta/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</loc>
+    <loc>https://liveroad.me/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</loc>
     <lastmod>2021-04-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/"
+                href="https://liveroad.me/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/"
+                href="https://liveroad.me/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/general/2021-04-06-travel-secrets-pricing/</loc>
+    <loc>https://liveroad.me/en/posts/general/2021-04-06-travel-secrets-pricing/</loc>
     <lastmod>2021-04-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/2021-04-06-travel-secrets-pricing/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/2021-04-06-travel-secrets-pricing/"
+                href="https://liveroad.me/posts/general/2021-04-06-travel-secrets-pricing/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/2021-04-06-travel-secrets-pricing/"
+                href="https://liveroad.me/en/posts/general/2021-04-06-travel-secrets-pricing/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/general/2021-03-21-health-insurance/</loc>
+    <loc>https://liveroad.me/en/posts/general/2021-03-21-health-insurance/</loc>
     <lastmod>2021-03-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/general/2021-03-21-health-insurance/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/general/2021-03-21-health-insurance/"
+                href="https://liveroad.me/posts/general/2021-03-21-health-insurance/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/general/2021-03-21-health-insurance/"
+                href="https://liveroad.me/en/posts/general/2021-03-21-health-insurance/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/about/</loc>
+    <loc>https://liveroad.me/en/about/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/about/"
+                href="https://liveroad.me/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/about/"
+                href="https://liveroad.me/en/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/albania/</loc>
+    <loc>https://liveroad.me/en/posts/europe/albania/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/albania/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/albania/"
+                href="https://liveroad.me/posts/europe/albania/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/albania/"
+                href="https://liveroad.me/en/posts/europe/albania/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/</loc>
+    <loc>https://liveroad.me/en/posts/asia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/"
+                href="https://liveroad.me/posts/asia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/"
+                href="https://liveroad.me/en/posts/asia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/belarus/</loc>
+    <loc>https://liveroad.me/en/posts/cis/belarus/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/belarus/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/belarus/"
+                href="https://liveroad.me/posts/cis/belarus/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/belarus/"
+                href="https://liveroad.me/en/posts/cis/belarus/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/china/</loc>
+    <loc>https://liveroad.me/en/posts/asia/china/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/china/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/china/"
+                href="https://liveroad.me/posts/asia/china/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/china/"
+                href="https://liveroad.me/en/posts/asia/china/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/</loc>
+    <loc>https://liveroad.me/en/posts/cis/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/"
+                href="https://liveroad.me/posts/cis/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/"
+                href="https://liveroad.me/en/posts/cis/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/countries/</loc>
+    <loc>https://liveroad.me/en/countries/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/countries/"
+                href="https://liveroad.me/countries/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/countries/"
+                href="https://liveroad.me/en/countries/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/other-country/cuba/</loc>
+    <loc>https://liveroad.me/en/posts/other-country/cuba/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/other-country/cuba/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/other-country/cuba/"
+                href="https://liveroad.me/posts/other-country/cuba/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/other-country/cuba/"
+                href="https://liveroad.me/en/posts/other-country/cuba/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/czech-republic/</loc>
+    <loc>https://liveroad.me/en/posts/europe/czech-republic/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/czech-republic/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/czech-republic/"
+                href="https://liveroad.me/posts/europe/czech-republic/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/czech-republic/"
+                href="https://liveroad.me/en/posts/europe/czech-republic/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/dagestan/</loc>
+    <loc>https://liveroad.me/en/posts/cis/dagestan/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/dagestan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/dagestan/"
+                href="https://liveroad.me/posts/cis/dagestan/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/dagestan/"
+                href="https://liveroad.me/en/posts/cis/dagestan/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/other-country/egypt/</loc>
+    <loc>https://liveroad.me/en/posts/other-country/egypt/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/other-country/egypt/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/other-country/egypt/"
+                href="https://liveroad.me/posts/other-country/egypt/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/other-country/egypt/"
+                href="https://liveroad.me/en/posts/other-country/egypt/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/gallery/</loc>
+    <loc>https://liveroad.me/en/gallery/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/gallery/"
+                href="https://liveroad.me/gallery/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/gallery/"
+                href="https://liveroad.me/en/gallery/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/gallery/manifest.json</loc>
+    <loc>https://liveroad.me/en/gallery/manifest.json</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/gallery/manifest.json"
+                href="https://liveroad.me/gallery/manifest.json"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/gallery/manifest.json"
+                href="https://liveroad.me/en/gallery/manifest.json"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/caucasus/georgia/</loc>
+    <loc>https://liveroad.me/en/posts/caucasus/georgia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/posts/caucasus/georgia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/caucasus/georgia/"
+                href="https://liveroad.me/posts/caucasus/georgia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/caucasus/georgia/"
+                href="https://liveroad.me/en/posts/caucasus/georgia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/germany/</loc>
+    <loc>https://liveroad.me/en/posts/europe/germany/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/germany/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/germany/"
+                href="https://liveroad.me/posts/europe/germany/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/germany/"
+                href="https://liveroad.me/en/posts/europe/germany/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/india/</loc>
+    <loc>https://liveroad.me/en/posts/asia/india/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/india/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/india/"
+                href="https://liveroad.me/posts/asia/india/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/india/"
+                href="https://liveroad.me/en/posts/asia/india/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/italia/</loc>
+    <loc>https://liveroad.me/en/posts/europe/italia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/italia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/italia/"
+                href="https://liveroad.me/posts/europe/italia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/italia/"
+                href="https://liveroad.me/en/posts/europe/italia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/karelia/</loc>
+    <loc>https://liveroad.me/en/posts/cis/karelia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/karelia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/karelia/"
+                href="https://liveroad.me/posts/cis/karelia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/karelia/"
+                href="https://liveroad.me/en/posts/cis/karelia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/borneo/</loc>
+    <loc>https://liveroad.me/en/posts/asia/borneo/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/borneo/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/borneo/"
+                href="https://liveroad.me/posts/asia/borneo/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/borneo/"
+                href="https://liveroad.me/en/posts/asia/borneo/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/malaysia/</loc>
+    <loc>https://liveroad.me/en/posts/asia/malaysia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/malaysia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/malaysia/"
+                href="https://liveroad.me/posts/asia/malaysia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/malaysia/"
+                href="https://liveroad.me/en/posts/asia/malaysia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/montenegro/</loc>
+    <loc>https://liveroad.me/en/posts/europe/montenegro/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/montenegro/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/montenegro/"
+                href="https://liveroad.me/posts/europe/montenegro/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/montenegro/"
+                href="https://liveroad.me/en/posts/europe/montenegro/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/other-country/</loc>
+    <loc>https://liveroad.me/en/posts/other-country/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/other-country/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/other-country/"
+                href="https://liveroad.me/posts/other-country/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/other-country/"
+                href="https://liveroad.me/en/posts/other-country/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/poland/</loc>
+    <loc>https://liveroad.me/en/posts/europe/poland/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/poland/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/poland/"
+                href="https://liveroad.me/posts/europe/poland/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/poland/"
+                href="https://liveroad.me/en/posts/europe/poland/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/russia/</loc>
+    <loc>https://liveroad.me/en/posts/cis/russia/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/russia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/russia/"
+                href="https://liveroad.me/posts/cis/russia/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/russia/"
+                href="https://liveroad.me/en/posts/cis/russia/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/south-korea/</loc>
+    <loc>https://liveroad.me/en/posts/asia/south-korea/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/south-korea/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/south-korea/"
+                href="https://liveroad.me/posts/asia/south-korea/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/south-korea/"
+                href="https://liveroad.me/en/posts/asia/south-korea/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/europe/cyprus-southern/</loc>
+    <loc>https://liveroad.me/en/posts/europe/cyprus-southern/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/europe/cyprus-southern/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/europe/cyprus-southern/"
+                href="https://liveroad.me/posts/europe/cyprus-southern/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/europe/cyprus-southern/"
+                href="https://liveroad.me/en/posts/europe/cyprus-southern/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/central-asia/tajikistan/</loc>
+    <loc>https://liveroad.me/en/posts/central-asia/tajikistan/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/central-asia/tajikistan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/central-asia/tajikistan/"
+                href="https://liveroad.me/posts/central-asia/tajikistan/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/central-asia/tajikistan/"
+                href="https://liveroad.me/en/posts/central-asia/tajikistan/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/thailand/</loc>
+    <loc>https://liveroad.me/en/posts/asia/thailand/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/thailand/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/thailand/"
+                href="https://liveroad.me/posts/asia/thailand/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/thailand/"
+                href="https://liveroad.me/en/posts/asia/thailand/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/turkey/</loc>
+    <loc>https://liveroad.me/en/posts/asia/turkey/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/turkey/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/turkey/"
+                href="https://liveroad.me/posts/asia/turkey/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/turkey/"
+                href="https://liveroad.me/en/posts/asia/turkey/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/cis/ukraine/</loc>
+    <loc>https://liveroad.me/en/posts/cis/ukraine/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/cis/ukraine/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/cis/ukraine/"
+                href="https://liveroad.me/posts/cis/ukraine/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/cis/ukraine/"
+                href="https://liveroad.me/en/posts/cis/ukraine/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/future_tours/</loc>
+    <loc>https://liveroad.me/en/future_tours/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/future_tours/"
+                href="https://liveroad.me/future_tours/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/future_tours/"
+                href="https://liveroad.me/en/future_tours/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/posts/asia/vietnam/</loc>
+    <loc>https://liveroad.me/en/posts/asia/vietnam/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-RU"
-                href="http://localhost:1313/en/posts/asia/vietnam/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="http://localhost:1313/posts/asia/vietnam/"
+                href="https://liveroad.me/posts/asia/vietnam/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/en/posts/asia/vietnam/"
+                href="https://liveroad.me/en/posts/asia/vietnam/"
                 />
   </url>
 </urlset>

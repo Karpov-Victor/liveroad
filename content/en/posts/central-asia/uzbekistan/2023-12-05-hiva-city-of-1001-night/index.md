@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-12-05-hiva-city-of-1001-night-key"
 title: "Uzbekistan: Khiva — The City of 1001 Nights"
 description: "Khiva — a living Eastern fairy tale behind ancient clay walls"
 date: 2023-12-05

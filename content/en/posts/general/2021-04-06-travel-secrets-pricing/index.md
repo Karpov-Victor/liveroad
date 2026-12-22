@@ -1,5 +1,4 @@
----
-translationKey: "2021-04-06-travel-secrets-pricing"
+﻿---
 title: "Travel secrets. Pricing."
 description: "We break down what travel expenses consist of and why, even within a single country, the numbers are always different."
 date: 2021-04-06

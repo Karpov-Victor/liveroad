@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Thailand on LiveRoad project</title>
-		<link>http://localhost:1313/en/posts/asia/thailand/</link>
+		<link>https://liveroad.me/en/posts/asia/thailand/</link>
 		<description>Recent content in Thailand on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-US</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/en/posts/asia/thailand/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://liveroad.me/en/posts/asia/thailand/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-11-14-uzbekistan-solar-institute-key"
 title: "Uzbekistan: The Solar Institute — For Those Who Haven't Quite Roasted Yet"
 description: "The Solar Institute in Parkent is one of the largest solar concentrators in the world"
 date: 2023-11-14

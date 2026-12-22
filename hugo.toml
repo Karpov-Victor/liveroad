@@ -37,7 +37,7 @@ home = ['html', 'rss', 'json']
 # Мультиязычность
 [languages]
   [languages.ru]
-    contentDir = 'content'
+    contentDir = 'content/ru'
     label = 'Русский'
     locale = 'ru-RU'
     weight = 1

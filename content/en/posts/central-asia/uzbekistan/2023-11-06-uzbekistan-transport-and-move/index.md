@@ -1,5 +1,4 @@
 ﻿---
-translationKey: "2023-11-06-uzbekistan-transport-and-move-key"
 title: "Uzbekistan: Transport, or How to Get Around the Country"
 description: "Personal experience of getting around Uzbekistan's cities and surroundings — from walking to local curiosities on wheels."
 date: 2023-11-06
