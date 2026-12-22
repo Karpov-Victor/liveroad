@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Malta on LiveRoad project</title>
-		<link>https://liveroad.me/en/posts/europe/malta/</link>
+		<link>http://localhost:1313/en/posts/europe/malta/</link>
 		<description>Recent content in Malta on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-US</language>
@@ -12,13 +12,13 @@
 		
 			<lastBuildDate>Sat, 24 Apr 2021 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://liveroad.me/en/posts/europe/malta/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/en/posts/europe/malta/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Malta. Exiting the &#34;Matrix&#34;.</title>
-				<link>https://liveroad.me/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</link>
+				<link>http://localhost:1313/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</link>
 				<pubDate>Sat, 24 Apr 2021 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</guid>
-				<description>&lt;p&gt;I don&amp;rsquo;t know about you, but I really love the movie &amp;ldquo;The Matrix&amp;rdquo; by the Wachowskis (brothers or sisters?). To those who still haven&amp;rsquo;t watched this film, I strongly recommend watching the first part.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/mlt-2021-04-25-exit-the-matrix-1-trinity.jpg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Still from the movie &amp;#39;The Matrix&amp;#39;&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Still from the movie «The Matrix»&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;The plot is based on the idealistic idea that the world around us may be nothing more than an illusion. So, the main characters in the film exited the Matrix into real life using payphones.&lt;/p&gt;</description>
+				<guid>http://localhost:1313/en/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/</guid>
+				<description>&lt;p&gt;I don&amp;rsquo;t know about you, but I really love the movie &amp;ldquo;The Matrix&amp;rdquo; by the Wachowskis (brothers or sisters?). To those who still haven&amp;rsquo;t watched this film, I strongly recommend watching the first part.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/mlt-2021-04-25-exit-the-matrix-1-trinity.jpg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Still from the movie &amp;#39;The Matrix&amp;#39;&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Still from the movie «The Matrix»&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;The plot is based on the idealistic idea that the world around us may be nothing more than an illusion. So, the main characters in the film exited the Matrix into real life using payphones.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
