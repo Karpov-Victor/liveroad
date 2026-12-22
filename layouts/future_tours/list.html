@@ -1,4 +1,6 @@
 ﻿{{ define "main" }}
+{{ $tours := index hugo.Data .Site.Language.Lang "future_tours" }}
+{{ $texts := index hugo.Data .Site.Language.Lang "site_texts" }}
 
 <!-- ===== ЗАГОЛОВОК ===== -->
 <div class="page-title-simple">
@@ -8,12 +10,12 @@
   </div>
 </div>
 
-{{ if and .Site.Params.show_future_tours hugo.Data.future_tours }}
+{{ if and .Site.Params.show_future_tours $tours }}
   <!-- ===== КАРУСЕЛЬ (если туры включены) ===== -->
   <section class="tours-hero">
     <div class="container">
 <div class="carousel carousel-compact" id="tours-carousel">
-  {{ range $i, $t := hugo.Data.future_tours }}
+  {{ range $i, $t := $tours }}
     <div class="slide {{ if eq $i 0 }}active{{ end }}"
          style="background-image:url('{{ $t.image | relURL }}')">
       
@@ -55,9 +57,9 @@
   <section class="tours-empty">
     <div class="container">
       <div class="tours-empty-inner">
-        <h2>Туров пока нет</h2>
-        <p>Но это не значит, что мы не поедем! Напишите мне, и мы вместе придумаем маршрут вашей мечты.</p>
-        <a href="/about/#contacts" class="btn-primary">Связаться со мной</a>
+        <h2>{{ $texts.future_tours.tour_no_yet_title }}</h2>
+        <p>{{ $texts.future_tours.tour_no_yet_desc }}</p>
+        <a href="/about/#contacts" class="btn-primary">{{ T "general_text_contact" }}</a>
       </div>
     </div>
   </section>
@@ -66,17 +68,17 @@
 <!-- Модальное окно для туров -->
 <dialog id="tour-modal" class="tour-modal-box">
   <button class="lb-close" onclick="document.getElementById('tour-modal').close()" aria-label="Закрыть">×</button>
-  <h2>{{  hugo.Data.site_texts.future_tours.tour_isnt_ready_title  }}</h2>
-  <p>{{  hugo.Data.site_texts.future_tours.tour_isnt_ready_long  }}</p>
+<h2>{{ $texts.future_tours.tour_isnt_ready_title }}</h2>
+<p>{{ $texts.future_tours.tour_isnt_ready_long }}</p>
   <!-- Блок с кнопками -->
 <div class="modal-actions">
   <!-- Обе кнопки теперь используют одинаковый класс btn-primary -->
   <button class="btn-primary" onclick="document.getElementById('tour-modal').close()">
-    ОК
+    OK
   </button>
   
   <a href="{{ "about/" | relURL }}#contacts" class="btn-primary">
-    Связаться
+    {{ T "general_text_contact" }}
   </a>
 </div>
 </dialog>

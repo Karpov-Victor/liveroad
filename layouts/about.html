@@ -1,4 +1,8 @@
 ﻿{{ define "main" }} 
+
+<!-- включаем возможность обращения к текстам в \data\ru\site_texts.yaml -->
+{{ $texts := index hugo.Data .Site.Language.Lang "site_texts" }}
+
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="container">
@@ -11,25 +15,25 @@
 
       <!-- ТЕКСТ СПРАВА (включая верхнюю строку) -->
       <div class="hero-content">
-        <span class="hero-kicker">Путешественник, фотограф и автор</span>
-        <h1>Виктор Карпов</h1>
-        <p class="hero-role">Путешествую сам и вожу других</p>
+        <span class="hero-kicker">{{ $texts.about_me.quote_me_title }}</span>
+        <h1>{{ $texts.about_me.quote_me_name }}</h1>
+        <p class="hero-role">{{ $texts.about_me.quote_me_about_role }}</p>
         
-        <p class="hero-intro">{{ hugo.Data.site_texts.about_me.quote_me_long  | markdownify }}</p>
+        <p class="hero-intro">{{  $texts.about_me.quote_me_long | markdownify }}</p>
       </div>
 
       <!-- НИЖНЯЯ ЧАСТЬ: ЦИФРЫ ПОД ФОТО -->
       <div class="hero-stats">
-        <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">стран</div></div>
-        <div><div class="stat-number">{{ .Site.Params.years_traveling }}</div><div class="stat-label">лет в пути</div></div>
-        <div><div class="stat-number">{{ .Site.Params.reports }}+</div><div class="stat-label">статей</div></div>
+        <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">{{ $texts.about_me.quote_me_countries_count }}</div></div>
+        <div><div class="stat-number">{{ .Site.Params.years_traveling }}</div><div class="stat-label">{{ $texts.about_me.quote_me_years_traveling }}</div></div>
+        <div><div class="stat-number">{{ .Site.Params.reports }}+</div><div class="stat-label">{{ $texts.about_me.quote_me_reports }}</div></div>
       </div>
 
       <!-- НИЖНЯЯ ЧАСТЬ: КНОПКИ ПОД ТЕКСТОМ (НА ОДНОМ УРОВНЕ С ЦИФРАМИ) -->
       <div class="hero-actions">
-        <a href="{{ "future_tours/" | relURL }}" class="btn-primary">Будущие поездки</a>
-        <a href="{{ "/" | relURL }}#fresh" class="btn-outline">Читать блог</a>
-        <a href="#contacts" class="btn-outline">Связаться</a>
+        <a href="{{ "future_tours/" | relURL }}" class="btn-primary">{{ T "main_title_block_future_tours_1" }}</a>
+        <a href="{{ "/" | relURL }}#fresh" class="btn-outline">{{ T "main_btn_blog_1" }}</a>
+        <a href="#contacts" class="btn-outline">{{ T "general_text_contact" }}</a>
       </div>
 
     </div>
@@ -39,32 +43,32 @@
 <!-- ===== ПРИНЦИПЫ ===== -->
 <section class="principles">
   <div class="container">
-    <h2 class="section-title">Как я путешествую</h2>
-    <p class="section-subtitle">Четыре принципа, которые не меняются уже 14 лет</p>
+    <h2 class="section-title">{{ $texts.about_page.title_how_travel }}</h2>
+    <p class="section-subtitle">{{ $texts.about_page.title_travel_principles }}</p>
     <div class="principles-grid">
 
       <div class="principle-card">
         <div class="principle-icon">📷</div>
-        <h3>Без стоковых открыток</h3>
-        <p>Только личный опыт и свои фотографии. То, что я видел сам, а не то, что нашёл в интернете.</p>
+        <h3>{{ $texts.about_page.title_travel_principles_1_1 }}</h3>
+        <p>{{ $texts.about_page.title_travel_principles_1_2 }}</p>
       </div>
 
       <div class="principle-card">
         <div class="principle-icon">🗺️</div>
-        <h3>Разрабатываю маршрут сам</h3>
-        <p>Логистика, транспорт, жильё, достопримечательности — всё тщательно продумываю, чтобы путешествие получилось интересным и насыщенным</p>
+        <h3>{{ $texts.about_page.title_travel_principles_2_1 }}</h3>
+        <p>{{ $texts.about_page.title_travel_principles_2_1 }}</p>
       </div>
 
       <div class="principle-card">
         <div class="principle-icon">👥</div>
-        <h3>Всегда рядом</h3>
-        <p>Еду с группой всю поездку, а не «передаю» местному гиду. Отвечаю за каждый день.</p>
+        <h3>{{ $texts.about_page.title_travel_principles_3_1 }}</h3>
+        <p>{{ $texts.about_page.title_travel_principles_3_2 }}</p>
       </div>
 
       <div class="principle-card">
         <div class="principle-icon">✍️</div>
-        <h3>Пишу честно</h3>
-        <p>Все стати написаны мною лично. Пишу о плюсах и минусах, без прикрас. Мои эмоции, впечатления, советы, которыми я делюсь с вами</p>
+        <h3>{{ $texts.about_page.title_travel_principles_4_1 }}</h3>
+        <p>{{ $texts.about_page.title_travel_principles_4_2 }}</p>
       </div>
 
     </div>
@@ -74,29 +78,29 @@
 <!-- ===== КАК ПРОХОДЯТ ТУРЫ ===== -->
 <section class="tours-process">
   <div class="container">
-    <h2 class="section-title">Как проходят туры</h2>
-    <p class="section-subtitle">От заявки до поездки — четыре шага</p>
+    <h2 class="section-title">{{ $texts.about_page.how_tours_work }}</h2>
+    <p class="section-subtitle">{{ $texts.about_page.how_tours_work_principles }}</p>
 
     <div class="steps-grid">
       <div class="step">
-        <div class="step-num">Шаг 1</div>
-        <h3>Планирование</h3>
-        <p>Выбираем направление и даты (обычно я, но можем и вместе). Я продумываю и разрабатываю маршрут: логистика, жильё, точки, бюджет. Обсуждаем детали, я стараюсь учесть нтересы каждого</p>
+        <div class="step-num">{{ $texts.about_page.how_tours_work_principles_step }} 1</div>
+        <h3>{{ $texts.about_page.how_tours_work_principles_1_1 }}</h3>
+        <p>{{ $texts.about_page.how_tours_work_principles_1_2 }}</p>
       </div>
       <div class="step">
-        <div class="step-num">Шаг 2</div>
-        <h3>Знакомство</h3>
-        <p>Созваниваемся с группой, знакомимся, отвечаю на вопросы. К этому моменту у вас уже есть полная картина: куда едем, что смотрим, сколько стоит.</p>
+        <div class="step-num">{{ $texts.about_page.how_tours_work_principles_step }} 2</div>
+        <h3>{{ $texts.about_page.how_tours_work_principles_2_1 }}</h3>
+        <p>{{ $texts.about_page.how_tours_work_principles_2_2 }}</p>
       </div>
       <div class="step">
-        <div class="step-num">Шаг 3</div>
-        <h3>Покупка авиабилетов</h3>
-        <p>Если надо, то помогаю с билетами и страховкой. Дальше — сборы и подготовка: что взять, чего не брать, что знать о стране.</p>
+        <div class="step-num">{{ $texts.about_page.how_tours_work_principles_step }} 3</div>
+        <h3>{{ $texts.about_page.how_tours_work_principles_3_1 }}</h3>
+        <p>{{ $texts.about_page.how_tours_work_principles_3_2 }}</p>
       </div>
       <div class="step">
-        <div class="step-num">Шаг 4</div>
-        <h3>Поездка</h3>
-        <p>Едем вместе от начала до конца. Я рядом каждый день — от встречи в отеле или аэропорту и до последнего вечера.</p>
+        <div class="step-num">{{ $texts.about_page.how_tours_work_principles_step }} 4</div>
+        <h3>{{ $texts.about_page.how_tours_work_principles_4_1 }}</h3>
+        <p>{{ $texts.about_page.how_tours_work_principles_4_2 }}</p>
       </div>
     </div>
 </section>
@@ -105,8 +109,8 @@
 <section id="contacts" class="contacts-cta">
   <div class="container">
     <div class="contacts-cta-inner">
-      <h2>Связаться со мной</h2>
-      <p>Есть вопрос по туру, маршруту или сотрудничеству?<br>Напишите — отвечу лично.</p>
+      <h2>{{ $texts.about_page.contact_with_me_1_1 }}</h2>
+      <p>{{ $texts.about_page.contact_with_me_1_2_1 }}<br>{{ $texts.about_page.contact_with_me_1_2_2 }}</p>
       <div class="contacts-grid">
 <div class="contacts-grid">
   <a href="https://t.me/PeVicto" class="contact-btn" target="_blank" rel="noopener noreferrer">
@@ -149,8 +153,8 @@
 <!-- Для включения раскомментировать секцию 
 <section class="reviews">
   <div class="container">
-    <h2 class="section-title">Отзывы</h2>
-    <p class="section-subtitle">Что говорят те, кто уже ездил</p>
+    <h2 class="section-title">{{ $texts.about_page.reviews_1 }}</h2>
+    <p class="section-subtitle">{{ $texts.r.about_page.reviews_people_say }}</p>
     <div class="reviews-grid" id="reviewsGrid"></div>
   </div>
 </section>

@@ -1,4 +1,4 @@
-# {{ T "main_title_gallery" }}
+# {{ T "main_title_block_future_tours_1" }}
 
 # ===================================================================
 # General (общие для всех страниц, глобальные тексты)
@@ -61,7 +61,7 @@ main_title_block_blog_2 = "Популярные и новые статьи"
 main_btn_block_blog_1 = "Все записи"
 main_title_block_countries_1 = "Страны"
 main_title_block_countries_2 = "Множество направлений — выбирайте регион"
-main_title_block_future_tours_1 = "Будущие путешествия"
+main_title_block_future_tours_1 = "Будущие поездки"
 main_title_block_future_tours_2 = "Присоединяйтесь к следующим поездкам"
 main_btn_block_future_tours_1 = "Все туры"
 main_title_block_gallery_1 = "Галерея"

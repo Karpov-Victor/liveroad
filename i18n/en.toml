@@ -20,7 +20,7 @@ nav_about = "About me"
 nav_aria_menu = "Menu"
 logo_tagline = "Author-led journeys beyond borders!"     				# большая строка после LiveRoad
 logo_tagline_short = "Author-led journeys!"						# большая строка после LiveRoad для мобильных
-logo_subtitle = "Viktor Karpov's blog: I travel solo, lead groups, and write"     	# маленькая подпись
+logo_subtitle = "Victor Karpov's blog: I travel solo, lead groups, and write"     	# маленькая подпись
 logo_alt = "LiveRoad — author's travels around the world"				# требуется для картинки
 
 

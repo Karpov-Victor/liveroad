@@ -1,22 +1,56 @@
 # Constants for the about page and home page (about me block)
 about_me:
-  quote_me_title: Traveler, photographer and author of this website
+  quote_me_title: Traveler, photographer, and author of this site
   quote_me_name: Victor Karpov
-  quote_me_about_role: I travel myself and take others along
+  quote_me_about_role: I travel on my own and take others with me
   quote_me_countries_count: countries
   quote_me_years_traveling: years on the road
   quote_me_reports: articles
   quote_me_future_tours: Upcoming trips
   quote_me_short: |
-    Hi! I'm Viktor. I've been travelling the world for 15 years — solo, with companions, and sometimes with small groups. I plan every route myself: logistics, transport, accommodation, and stops on the map. All my adventures, along with the emotions, impressions, and everything I see and taste, go into my reports — nearly a hundred of them so far. And if you love photography, [take a look at the gallery](gallery/): there are shots from my trips to various countries.
+    Hi! I'm Viktor. I've been traveling the world for 15 years — alone, with friends, and sometimes with small groups. I plan every route myself: transport, places to stay, stops on the map. I write about all my adventures — how it feels, what I see, what I try — in my trip reports. There are almost a hundred of them now. And if you like photos, [take a look at the gallery](gallery/): there are pictures from my trips to different countries.
   quote_me_long: |
-    My name is Viktor Karpov, and I live in Belarus. I've visited more than 27 countries, some of them several times.
-    Asia, Europe, the Caribbean — I've travelled everywhere on my own. I'm convinced that this is the only way to see a country from the inside and feel its spirit. Some people believe there are "interesting" and "uninteresting" countries. I disagree. Anywhere in the world there is something worth visiting for. I write about what I've seen and checked personally in the [VKontakte group](https://vk.com/LiveRoad) and on my [Yandex Zen](https://dzen.ru/liveroad) channel, where I've published almost a hundred articles and reports. Sometimes I gather small groups to share the road with interesting people, see more, and have a good rest. I usually fly out of Minsk or Moscow, but we can also meet on the spot. If this approach resonates with you, I'd be glad to meet you. Join in.
-    I've been into photography for a long time — for me it's a way to preserve memories and show the colours of the world to other people. You can see examples of my work in the [gallery](gallery/) or in the [VKontakte group](https://vk.com/GomelWed).
+    My name is Viktor Karpov, and I live in Belarus. I've been to more than 27 countries, some of them several times.
+    Asia, Europe, the Caribbean — I've traveled everywhere on my own. I think this is the only way to really see a country from the inside and feel its spirit. Some people say some countries are "interesting" and some are "boring". I don't agree. There is always something worth the trip, anywhere in the world. I write about what I've seen and checked myself in the [VKontakte group](https://vk.com/LiveRoad) and on my [Yandex Zen](https://dzen.ru/liveroad) channel, where I've published almost a hundred articles and reports. Sometimes I gather small groups, so we can share the road with interesting people, see more, and have a good rest. I usually fly out of Minsk or Moscow, but we can also meet on the spot. If this sounds like your kind of travel, I'll be glad to meet you. Come along.
+    I've loved photography for a long time. For me it's a way to keep memories and show the colors of the world to other people. You can see examples of my work in the [gallery](gallery/) or in the [VKontakte group](https://vk.com/GomelWed).
 
 # Constants for the future_tours page (tour modal window)
 future_tours:
   tour_isnt_ready_title: |
     This tour is still in the works
   tour_isnt_ready_long: |
-    I'm currently putting together the route and clarifying the details. If you'd like to go to this exact place, write to me — I'll take your wishes into account and let you know as soon as things become clear!
+    I'm putting the route together and checking the details right now. If you'd like to go to this exact place, write to me — I'll take your wishes into account and let you know as soon as things become clear!
+  tour_no_yet_title: "There are no tours yet"
+  tour_no_yet_desc: "But hey — that doesn't mean we can't go! Send me a message and we'll build your dream route together"
+
+# Constants for the about page
+about_page:
+   title_how_travel: "How I travel"
+   title_travel_principles: "Four rules I've followed for many years"
+   title_travel_principles_1_1: "No stock photos"
+   title_travel_principles_1_2: "Only my own experience and my own photos. Every photo was taken by me, not found online"
+   title_travel_principles_2_1: "I plan the route myself"
+   title_travel_principles_2_2: "Transport, places to stay, sights — I plan everything carefully so the trip is fun and full of good moments"
+   title_travel_principles_3_1: "Always there with you"
+   title_travel_principles_3_2: "When I travel with a group, we go together. I stay with the group the whole time — I don't just hand you over to a local guide. I'm responsible for every day and make it easy and interesting"
+   title_travel_principles_4_1: "I write honestly"
+   title_travel_principles_4_2: "All articles are written by me. I write about the good and the bad, with no sugar-coating. My feelings, impressions, and tips — shared with you"
+   how_tours_work: "How tours work"
+   how_tours_work_principles: "From 'I want to join' to the trip — four steps"
+   how_tours_work_principles_step: "Step"
+   how_tours_work_principles_1_1: "Planning"
+   how_tours_work_principles_1_2: "We choose the destination and dates (usually me, but we can do it together). I plan the route: transport, places to stay, sights, budget. We talk about the details and try to fit everyone's interests"
+   how_tours_work_principles_2_1: "Getting to know each other"
+   how_tours_work_principles_2_2: "We get on a call with the group, say hello, and I answer your questions. By then you have the full picture: where we go, what we see, how much it costs"
+   how_tours_work_principles_3_1: "Buying plane tickets"
+   how_tours_work_principles_3_2: "If you need help with tickets or insurance, I'm there. Then it's packing and prep: what to bring, what to leave at home, what to know about the country"
+   how_tours_work_principles_4_1: "The trip"
+   how_tours_work_principles_4_2: "We travel together from start to finish. I'm there every day — from meeting at the hotel or airport to the last evening."
+   contact_with_me_1_1: "Get in touch"
+   contact_with_me_1_2_1: "Got a question about a tour, a route, or working together?"
+   contact_with_me_1_2_2: "Write to me — I'll answer you myself."
+   reviews_1: "Reviews"
+   reviews_people_say: "What people who've traveled with me say"
+
+# How to use the data: {{ hugo.Data.site_texts.about_me.quote_me_short }}
+# If the data has a link: {{ hugo.Data.site_texts.about_me.quote_me_long | markdownify }}

@@ -2343,7 +2343,7 @@ box-shadow:
 /* ===== Компактная карусель на /future_tours/ ===== */
 .carousel-compact {
   position: relative;
-  height: 840px;
+  height: 580px;
   min-height: 0;
   border-radius: 20px;
   overflow: hidden;

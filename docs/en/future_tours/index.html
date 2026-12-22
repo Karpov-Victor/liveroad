@@ -27,12 +27,14 @@
   data-nav-menu="Menu"
   data-logo-tagline="Author-led journeys beyond borders!"
   data-logo-tagline-short="Author-led journeys!"
-  data-logo-subtitle="Viktor Karpov&#39;s blog: I travel solo, lead groups, and write"
+  data-logo-subtitle="Victor Karpov&#39;s blog: I travel solo, lead groups, and write"
   data-logo-alt="LiveRoad — author&#39;s travels around the world">
 </header>
 
 <main id="content">
   
+
+
 
 
 <div class="page-title-simple">
@@ -44,31 +46,103 @@
 
 
   
-  <section class="tours-empty">
+  <section class="tours-hero">
     <div class="container">
-      <div class="tours-empty-inner">
-        <h2>Туров пока нет</h2>
-        <p>Но это не значит, что мы не поедем! Напишите мне, и мы вместе придумаем маршрут вашей мечты.</p>
-        <a href="/about/#contacts" class="btn-primary">Связаться со мной</a>
+<div class="carousel carousel-compact" id="tours-carousel">
+  
+    <div class="slide active"
+         style="background-image:url('/images/future_tours/kazakhstan.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇰🇿 Kazakhstan</span>
+        <h2>August 2027</h2>
+        <p>Almaty, Charyn Canyon, Lake Issyk. 8 days.</p>
+      </a>
+
+      
+      <div class="slide-actions">
+        
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
+        
       </div>
+    </div>
+  
+    <div class="slide "
+         style="background-image:url('/images/future_tours/morocco.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇲🇦 Morocco</span>
+        <h2>September 2027</h2>
+        <p>Marrakech, Sahara, Fes. Group up to 6 people.</p>
+      </a>
+
+      
+      <div class="slide-actions">
+        
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
+        
+      </div>
+    </div>
+  
+    <div class="slide "
+         style="background-image:url('/images/future_tours/dombai.jpg')">
+      
+      
+      <a href="#">
+        <span class="kicker">🇷🇺 Dombai, Russia</span>
+        <h2>August 2027</h2>
+        <p>Elbrus region, Caucasian Mineral Waters (Pyatigorsk, Yessentuki, Zheleznovodsk, Kislovodsk)</p>
+      </a>
+
+      
+      <div class="slide-actions">
+        
+          
+          <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
+            Подробнее →
+          </button>
+        
+      </div>
+    </div>
+  
+  
+  <button class="arrow prev" aria-label="Назад">‹</button>
+  <button class="arrow next" aria-label="Вперёд">›</button>
+  <div class="dots"></div>
+</div>
+    </div>
+    
+    <div class="tours-contact">
+      <a href="/about/#contacts" class="cta">Contact →</a>
     </div>
   </section>
 
 
 
+
 <dialog id="tour-modal" class="tour-modal-box">
   <button class="lb-close" onclick="document.getElementById('tour-modal').close()" aria-label="Закрыть">×</button>
-  <h2></h2>
-  <p></p>
+<h2>This tour is still in the works
+</h2>
+<p>I&#39;m putting the route together and checking the details right now. If you&#39;d like to go to this exact place, write to me — I&#39;ll take your wishes into account and let you know as soon as things become clear!
+</p>
   
 <div class="modal-actions">
   
   <button class="btn-primary" onclick="document.getElementById('tour-modal').close()">
-    ОК
+    OK
   </button>
   
   <a href="/about/#contacts" class="btn-primary">
-    Связаться
+    Contact
   </a>
 </div>
 </dialog>
