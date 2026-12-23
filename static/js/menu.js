@@ -22,21 +22,24 @@
   const currentLangItem = langItems.find(item => item.lang === currentLang);
   const currentLangLabel = currentLangItem ? currentLangItem.label : currentLang.toUpperCase();
 
-  const langSwitcherHTML = langItems.length > 1
-    ? `<div class="lang-switcher" id="langSwitcher">
-        <button class="lang-toggle" id="langToggle" aria-haspopup="true" aria-expanded="false">
-          <span class="lang-label">${currentLangLabel}</span>
-          <span class="lang-arrow">▾</span>
-        </button>
-        <ul class="lang-list" id="langList">
-          ${langItems.map(item =>
-            item.lang === currentLang
-              ? `<li><span class="lang-current">${item.label}</span></li>`
-              : `<li><a href="${item.href}" hreflang="${item.lang}">${item.label}</a></li>`
-          ).join('')}
-        </ul>
-      </div>`
-    : '';
+const buildLangSwitcher = () => {
+  if (langItems.length <= 1) return '';
+  return `<div class="lang-switcher">
+    <button class="lang-toggle" aria-haspopup="true" aria-expanded="false">
+      <span class="lang-label">${currentLangLabel}</span>
+      <span class="lang-arrow">▾</span>
+    </button>
+    <ul class="lang-list">
+      ${langItems.map(item =>
+        item.lang === currentLang
+          ? `<li><span class="lang-current">${item.label}</span></li>`
+          : `<li><a href="${item.href}" hreflang="${item.lang}">${item.label}</a></li>`
+      ).join('')}
+    </ul>
+  </div>`;
+};
+
+const langSwitcherHTML = buildLangSwitcher();
 
   const i18n = {
     countries: d.navCountries || 'Countries',
@@ -72,8 +75,9 @@
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
       <div class="nav-head mobile-only">
         <a class="nav-title" href="${urlBase}"><span>LiveRoad</span></a>
+    ${langSwitcherHTML}
       </div>
-      
+  
       <ul>
         <li><a href="${urlBase}countries/">${i18n.countries}</a></li>
         <li><a href="${urlBase}posts/">${i18n.posts}</a></li>
@@ -84,6 +88,7 @@
       
       <!-- Оборачиваем в mobile-only, чтобы показывать только на мобильном -->
       <div class="nav-foot mobile-only">
+	
         <a href="https://t.me/PeVicto" target="_blank" rel="noopener noreferrer">
           <svg class="nav-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
             <path d="M21.9 4.6l-3.3 15.6c-.2 1-.9 1.3-1.8.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.9 13.1l-4.9-1.5c-1-.3-1-1 .2-1.5l19.1-7.4c.9-.3 1.6.2 1.3 1.9z"/>
@@ -112,31 +117,39 @@ ${langSwitcherHTML}
   const burger = header.querySelector('#burger');
   const nav = header.querySelector('#mainNav');
 
-  // Логика dropdown языков
-  const langToggle = header.querySelector('#langToggle');
-  const langSwitcher = header.querySelector('#langSwitcher');
+// Логика dropdown языков — для всех экземпляров (шапка + мобильное меню)
+const langSwitchers = header.querySelectorAll('.lang-switcher');
 
-  if (langToggle && langSwitcher) {
-    langToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const isOpen = langSwitcher.classList.toggle('open');
-      langToggle.setAttribute('aria-expanded', isOpen);
-    });
+langSwitchers.forEach(switcher => {
+  const toggle = switcher.querySelector('.lang-toggle');
+  if (!toggle) return;
 
-    document.addEventListener('click', (e) => {
-      if (!langSwitcher.contains(e.target)) {
-        langSwitcher.classList.remove('open');
-        langToggle.setAttribute('aria-expanded', 'false');
-      }
-    });
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = switcher.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen);
+  });
+});
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        langSwitcher.classList.remove('open');
-        langToggle.setAttribute('aria-expanded', 'false');
-      }
+document.addEventListener('click', (e) => {
+  header.querySelectorAll('.lang-switcher.open').forEach(switcher => {
+    if (!switcher.contains(e.target)) {
+      switcher.classList.remove('open');
+      const toggle = switcher.querySelector('.lang-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    header.querySelectorAll('.lang-switcher.open').forEach(switcher => {
+      switcher.classList.remove('open');
+      const toggle = switcher.querySelector('.lang-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
     });
   }
+});
 
   burger.addEventListener('click', () => {
     const isOpen = nav.classList.toggle('open');
