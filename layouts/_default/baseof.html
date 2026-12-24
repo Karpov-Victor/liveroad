@@ -8,6 +8,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
 
 {{ if not hugo.IsServer }}
+
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -15,18 +16,37 @@
         m[i].l=1*new Date();
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114931368', 'ym');
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115535607', 'ym');
 
-    ym(114931368, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(115535607, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114931368" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://mc.yandex.ru/watch/115535607" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+
+
 {{ end }}
 
 
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="base" content="{{ "/" | relURL }}">
-  <title>{{ if .IsHome }}LiveRoad — 27 стран за 14 лет{{ else }}{{ .Title }} — LiveRoad{{ end }}</title>
+  
+<title>
+{{- if .IsHome -}}
+  {{ T "main_title" }} | {{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }} - {{ T "LiveRoad_title" }}
+{{- else if .Params.seo_title -}}
+  {{ .Params.seo_title }}
+{{- else -}}
+  {{ .Title }} — LiveRoad
+{{- end -}}
+</title>
+
+{{ with .Description }}
+  <meta name="description" content="{{ . }}">
+{{ else }}
+  <meta name="description" content="Путешествия из Беларуси: маршруты, бюджеты — только личный опыт">
+{{ end }}
+
+
   <link rel="stylesheet" href="{{ "css/menu.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>

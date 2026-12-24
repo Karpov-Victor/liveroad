@@ -3,6 +3,7 @@
 # ===================================================================
 # General (общие для всех страниц, глобальные тексты)
 # ===================================================================
+main_title = "Traveling around the world — LiveRoad"
 date_format = "January 2, 2006"
 general_text_all = "All"
 general_text_contact = "Contact"

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tips, life hacks, recommendations on LiveRoad project</title>
-		<link>https://liveroad.me/en/posts/general/</link>
+		<link>http://localhost:1313/en/posts/general/</link>
 		<description>Recent content in Tips, life hacks, recommendations on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-US</language>
@@ -12,41 +12,41 @@
 		
 			<lastBuildDate>Sun, 02 Apr 2023 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://liveroad.me/en/posts/general/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/en/posts/general/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Car trips that got out of control.</title>
-				<link>https://liveroad.me/en/posts/general/2023-04-02-car-travel/</link>
+				<link>http://localhost:1313/en/posts/general/2023-04-02-car-travel/</link>
 				<pubDate>Sun, 02 Apr 2023 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/general/2023-04-02-car-travel/</guid>
+				<guid>http://localhost:1313/en/posts/general/2023-04-02-car-travel/</guid>
 				<description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;This article was updated on 28.05.2026.&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;A car on a trip is a very, very good thing. By car you can always see many different places and get to places where not only tourist buses do not go, but even locals do not go.&lt;/p&gt;&#xA;&lt;p&gt;The photo below shows a car we rented for a trip around Albania. There were absolutely no problems with it: easy to pick up, easy to return. Only €105 for two people, three days — and we saw almost all the sights of the country.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Why should you arrive at the airport 2 hours before your flight?</title>
-				<link>https://liveroad.me/en/posts/general/2021-11-10-two-hours-airport/</link>
+				<link>http://localhost:1313/en/posts/general/2021-11-10-two-hours-airport/</link>
 				<pubDate>Wed, 10 Nov 2021 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/general/2021-11-10-two-hours-airport/</guid>
+				<guid>http://localhost:1313/en/posts/general/2021-11-10-two-hours-airport/</guid>
 				<description>&lt;p&gt;&lt;em&gt;&lt;strong&gt;This article was updated on 11.05.2025.&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;We look at this question from a practical point of view. I will also tell you about my personal record and anti-record for going through all the procedures.&lt;/p&gt;&#xA;&lt;p&gt;Everyone who flies knows that you should arrive at the airport 2 hours before departure. But it is not really clear why. Maybe you can come later? Or should you come earlier? Where did this number come from: 2 hours?&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Watch out! There is a delicacy under your feet!</title>
-				<link>https://liveroad.me/en/posts/general/2021-07-03-dainty/</link>
+				<link>http://localhost:1313/en/posts/general/2021-07-03-dainty/</link>
 				<pubDate>Sat, 03 Jul 2021 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/general/2021-07-03-dainty/</guid>
+				<guid>http://localhost:1313/en/posts/general/2021-07-03-dainty/</guid>
 				<description>&lt;p&gt;All the articles I have written so far were about travel. All except this one! This one is about cooking! Yes, I like to eat something interesting, sometimes I cook myself, and in general I am all for variety in food. And on trips I usually try all the local food one by one. But since this article is still connected with travel in some way, I decided to publish it. After all, food is an essential part of any culture.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Travel secrets. How much does a trip cost?</title>
-				<link>https://liveroad.me/en/posts/general/2021-04-06-travel-secrets-pricing/</link>
+				<link>http://localhost:1313/en/posts/general/2021-04-06-travel-secrets-pricing/</link>
 				<pubDate>Tue, 06 Apr 2021 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/general/2021-04-06-travel-secrets-pricing/</guid>
-				<description>&lt;p&gt;I had an idea to describe the main things that every independent traveller — and every not-so-independent one — faces. And the first question that comes to mind is: how much do trips actually cost?&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/general/2021-04-06-travel-secrets-pricing/2021-04-06-travel-secrets-pricing-1-machine.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;A cash register in Cuba.&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;A cash register in Cuba.&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;The answer to this seemingly simple question is not simple at all. How much I spent on a trip does not mean another person will spend the same. Everything is very individual: some people go to dinner at a cafe for locals, some cook themselves, and some look for a Michelin restaurant. One person flies from Warsaw to Berlin for $20, another flies from Minsk to Bangkok for $500. Still, there are some average prices, and we will talk about them now.&lt;/p&gt;</description>
+				<guid>http://localhost:1313/en/posts/general/2021-04-06-travel-secrets-pricing/</guid>
+				<description>&lt;p&gt;I had an idea to describe the main things that every independent traveller — and every not-so-independent one — faces. And the first question that comes to mind is: how much do trips actually cost?&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/general/2021-04-06-travel-secrets-pricing/2021-04-06-travel-secrets-pricing-1-machine.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;A cash register in Cuba.&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;A cash register in Cuba.&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;The answer to this seemingly simple question is not simple at all. How much I spent on a trip does not mean another person will spend the same. Everything is very individual: some people go to dinner at a cafe for locals, some cook themselves, and some look for a Michelin restaurant. One person flies from Warsaw to Berlin for $20, another flies from Minsk to Bangkok for $500. Still, there are some average prices, and we will talk about them now.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Travel insurance. Do you need it?</title>
-				<link>https://liveroad.me/en/posts/general/2021-03-21-health-insurance/</link>
+				<link>http://localhost:1313/en/posts/general/2021-03-21-health-insurance/</link>
 				<pubDate>Sun, 21 Mar 2021 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/general/2021-03-21-health-insurance/</guid>
-				<description>&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/general/2021-03-21-health-insurance/cover.jpg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Insurance: to be or not to be?&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Insurance: to be or not to be?&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;This article was inspired by a small argument with a stranger on the internet. He is a general example of someone who is against insurance, and I am someone who is for it. Here, &amp;ldquo;insurance&amp;rdquo; means voluntary medical insurance for people travelling abroad.&lt;/p&gt;&#xA;&lt;p&gt;To get straight to the point: I personally think you should get insurance. Get it no matter how many days you are going to a country.&lt;/p&gt;</description>
+				<guid>http://localhost:1313/en/posts/general/2021-03-21-health-insurance/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/general/2021-03-21-health-insurance/cover.jpg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Insurance: to be or not to be?&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Insurance: to be or not to be?&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;This article was inspired by a small argument with a stranger on the internet. He is a general example of someone who is against insurance, and I am someone who is for it. Here, &amp;ldquo;insurance&amp;rdquo; means voluntary medical insurance for people travelling abroad.&lt;/p&gt;&#xA;&lt;p&gt;To get straight to the point: I personally think you should get insurance. Get it no matter how many days you are going to a country.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
