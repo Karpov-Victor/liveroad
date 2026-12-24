@@ -18,7 +18,6 @@
         <span class="hero-kicker">{{ $texts.about_me.quote_me_title }}</span>
         <h1>{{ $texts.about_me.quote_me_name }}</h1>
         <p class="hero-role">{{ $texts.about_me.quote_me_about_role }}</p>
-        
         <p class="hero-intro">{{  $texts.about_me.quote_me_long | markdownify }}</p>
       </div>
 
@@ -31,8 +30,8 @@
 
       <!-- НИЖНЯЯ ЧАСТЬ: КНОПКИ ПОД ТЕКСТОМ (НА ОДНОМ УРОВНЕ С ЦИФРАМИ) -->
       <div class="hero-actions">
-        <a href="{{ "future_tours/" | relURL }}" class="btn-primary">{{ T "main_title_block_future_tours_1" }}</a>
-        <a href="{{ "/" | relURL }}#fresh" class="btn-outline">{{ T "main_btn_blog_1" }}</a>
+        <a href="{{ "future_tours/" | relLangURL }}" class="btn-primary">{{ T "main_title_block_future_tours_1" }}</a>
+        <a href="{{ "posts/" | relLangURL }}#fresh" class="btn-outline">{{ T "main_btn_blog_1" }}</a>
         <a href="#contacts" class="btn-outline">{{ T "general_text_contact" }}</a>
       </div>
 

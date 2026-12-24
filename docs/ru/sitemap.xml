@@ -15,61 +15,6 @@
                 href="https://liveroad.me/en/posts/general/"
                 />
   </url><url>
-    <loc>https://liveroad.me/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="https://liveroad.me/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://liveroad.me/en/"
-                />
-  </url><url>
-    <loc>https://liveroad.me/posts/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="https://liveroad.me/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://liveroad.me/en/posts/"
-                />
-  </url><url>
-    <loc>https://liveroad.me/posts/caucasus/georgia/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="https://liveroad.me/posts/caucasus/georgia/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://liveroad.me/en/posts/caucasus/georgia/"
-                />
-  </url><url>
-    <loc>https://liveroad.me/posts/caucasus/georgia/geo-general/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://liveroad.me/posts/caucasus/</loc>
-    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-RU"
-                href="https://liveroad.me/posts/caucasus/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://liveroad.me/en/posts/caucasus/"
-                />
-  </url><url>
     <loc>https://liveroad.me/posts/caucasus/armenia/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -94,6 +39,45 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://liveroad.me/en/posts/caucasus/armenia/arm-2025-11-20-general/"
+                />
+  </url><url>
+    <loc>https://liveroad.me/</loc>
+    <lastmod>2025-11-20T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-RU"
+                href="https://liveroad.me/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://liveroad.me/en/"
+                />
+  </url><url>
+    <loc>https://liveroad.me/posts/</loc>
+    <lastmod>2025-11-20T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-RU"
+                href="https://liveroad.me/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://liveroad.me/en/posts/"
+                />
+  </url><url>
+    <loc>https://liveroad.me/posts/caucasus/</loc>
+    <lastmod>2025-11-20T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-RU"
+                href="https://liveroad.me/posts/caucasus/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://liveroad.me/en/posts/caucasus/"
                 />
   </url><url>
     <loc>https://liveroad.me/posts/central-asia/</loc>
@@ -437,6 +421,18 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://liveroad.me/en/posts/europe/germany/"
+                />
+  </url><url>
+    <loc>https://liveroad.me/posts/caucasus/georgia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-RU"
+                href="https://liveroad.me/posts/caucasus/georgia/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://liveroad.me/en/posts/caucasus/georgia/"
                 />
   </url><url>
     <loc>https://liveroad.me/posts/cis/dagestan/</loc>

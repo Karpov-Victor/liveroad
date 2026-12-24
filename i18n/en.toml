@@ -8,6 +8,7 @@ general_text_all = "All"
 general_text_contact = "Contact"
 general_main_slogan = "Author-led journeys beyond borders!"
 general_title_photo = "All photos are copyrighted unless otherwise noted."
+general_read_more = "Read more"
 
 # ===================================================================
 # Меню - menu (общие для всех страниц, глобальные тексты)

@@ -1,48 +1,43 @@
 ﻿---
-title: "Страховка в путешествии. Надо?"
-description: "В статье разбирамся так ли нужна страховка в путешествии или можно сэкономить"
+title: "Travel insurance. Do you need it?"
+description: "In this article we look at whether you really need travel insurance or if you can save money"
 date: 2021-03-21
 select_article: true
 ---
 
-{{< figure src="cover.jpg" alt="Страховка: быть или не быть?" caption="Страховка: быть или не быть?" >}}
+{{< figure src="cover.jpg" alt="Insurance: to be or not to be?" caption="Insurance: to be or not to be?" >}}
 
-На написание этой статьи меня подтолкнул небольшой спор с незнакомым мне интернет пользователем. Далее он будет представлять некий собирательный образ противника страховок , а я буду представлять сторонника страховок . Под самим же словом страховка имеется в виду Программа добровольного медицинского страхования выезжающих за границу.
+This article was inspired by a small argument with a stranger on the internet. He is a general example of someone who is against insurance, and I am someone who is for it. Here, "insurance" means voluntary medical insurance for people travelling abroad.
 
-* * *
+To get straight to the point: I personally think you should get insurance. Get it no matter how many days you are going to a country.
 
-Забегая наперед скажу, лично я считаю, что страховку делать надо. Делать независимо от того на сколько дней вы едете в ту или иную страну.
+**The main arguments against insurance:**
 
-Итак, основные доводы противников страховок :
+1. Medical emergencies that need immediate help are very rare.
+2. In your whole life at home, you may never have needed an emergency doctor. While travelling, the chance is even smaller.
+3. Insurance is expensive, and the payouts are small.
+4. Insurance companies make money from us. Let's not let them trick us!
 
-> 1) Страховые случаи, которые требуют безотлагательного вмешательства медицинских работников, случаются крайне редко.
-> 2) За всю вашу жизнь на родине у вас может вовсе не быть случаев, когда вы экстренно обращались к врачу. В путешествии эта вероятность еще меньше.
-> 3) Цена страховки высока, а страховые выплаты невелики.
-> 4) Страховые компании на нас наживаются. Не дадим буржуям нас обмануть!
+**The main arguments for insurance:**
 
-А теперь основные доводы сторонников страховок :
+1. Yes, emergencies are rare — but they still happen.
+2. While travelling, the need for emergency help is higher, because you are in another country, with different food, climate, and so on.
+3. Insurance is not expensive, and the payouts depend on the price of the policy.
+4. Without insurance, you may not be allowed through the border.
 
-> *1) Да, страховые случаи редки, но тем не менее они происходят.*
->
-> *2) В путешествии необходимость экстренной медицинской помощи выше поскольку вы находитесь в другой стране, с другой пищей, климатом и т.д.*
->
-> *3) Цена страховки невелика, а страховые выплаты зависят от цены страховки.*
->
-> Без страховки могут не пропустить через границу.
+Let's go through the points. According to some insurance companies, emergency cases are about 2–3% of all policies (1). That is not such a small number. Most likely, you personally will be fine and will not need medical help — but here the rule "better safe than sorry" works well. Also, any trip — especially to Asia or Africa — is stress for your body, more or less.
 
-Разберем по пунктам все плюсы и минусы. По некоторым данным страховых компаний страховые случаи составляют около 2-3% от общего кол-ва страховок (1). Это не такой уж маленький процент. Скорее всего лично у вас все будет хорошо и вам не придется прибегать к медицинской помощи, но тут как раз работает правило «береженого Бог бережет». Тем более, любая поездка, особенно, если это поездка в Азию или Африку — это в большей или меньшей степени стресс для организма.
+If we talk about the price, in most countries it is not very high: about $0.5 per day for $30,000 of coverage (2). And if you have a discount from the insurance company, it is even less. Is it worth saving an amount equal to the price of a pizza and going to the other side of the world without insurance? I don't think so.
 
-Если же говорить о стоимости страховки, то в большинство стран она не очень велика и составляет около 0,5 долларов за сутки при страховой сумме в 30000 долларов (2). А если у вас есть скидки в страховой компании, то еще меньше. Стоит ли экономить сумму соизмеримую со стоимостью пиццы и ехать на край света без страховки? Не думаю.
+Another point for insurance: some countries may not let you in without a policy. For example, to get a Schengen visa, you must have insurance for the whole time you stay in the Schengen area. If you arrive without insurance, border services may see it as breaking the visa rules — with all the consequences (5).
 
-Также в пользу страховки говорит тот факт, что в некоторые страны вас могут вовсе не пустить без страхового полиса. Дело в том, что например, для получения шенгенской визы страховой полис является обязательным на все время пребывания в шенгенской зоне. Отсутствие страховки при въезде в страну может расцениваться миграционными службами как нарушение визового режима со всеми вытекающими из этого последствиями. (5)
+It is worth noting that insurance does not work if the illness is caused by alcohol, or in cases of war, natural disasters, and other large-scale events (3). The type of insurance also matters: for active holidays, a coefficient is applied that can make the price several times higher.
 
-Стоит отметить, что страховка не работает в случае болезни, вызванной алкогольным опьянением, в случае военных действий или стихийных бедствий и прочих катаклизмов, которые носят массовый характер (3). Также имеет значение тип страховки. Для активных видов отдыха к страховке применяется соответствующий поправочный коэффициент, увеличивающий её стоимость в несколько раз.
+To sum up: insurance will not protect you from everything. Maybe it will not give you back your health, or maybe it will not pay off at all. But the possible risks cost much more than the money you spend on insurance. There are many examples online where insurance seriously helped people abroad, while the lack of it led to sad results (4).
 
-*Подытоживая всё вышесказанное, отмечу, что страховка не защитит вас от всего и вся. И, возможно, она не вернет вам утерянное здоровье или вовсе не отработает. Но стоимость вероятных рисков намного выше денег, потраченных на страховку. В интернете есть масса примеров, где наличие страховки серьезно помогало людям за границей, в то время как её отсутствие напротив приводило к печальным последствиям. (4)*
+I am for getting insurance — and I wish that no one ever needs it. Stay healthy!
 
-*Выступая за оформление страховки, я желаю, чтобы она никому никогда не пригодилась. Будьте здоровы!*
-
-> **Список ссылок**:
+**Links:**
 >
 > 1) [https://www.vfsglobal.com/Poland/Belarus/Tourist.html](https://dzen.ru/away?to=https%3A%2F%2Fvk.com%2Faway.php%3Fto%3Dhttps%253A%252F%252Fwww.vfsglobal.com%252FPoland%252FBelarus%252FTourist.html%26cc_key%3D)
 >
@@ -54,10 +49,11 @@ select_article: true
 >
 > 5) [https://www.vfsglobal.com/Poland/Belarus/Tourist.html](https://dzen.ru/away?to=https%3A%2F%2Fvk.com%2Faway.php%3Fto%3Dhttps%253A%252F%252Fwww.vfsglobal.com%252FPoland%252FBelarus%252FTourist.html%26cc_key%3D)
 
-Фото и текст: Виктор Карпов
+Photo and text: Victor Karpov
 
-Смотрите также мои группы в контакте:
+See also my VK groups:
 
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
+- Photos: https://vk.com/gomelwed
+- Travel: https://vk.com/liveroad
 
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+See also my Yandex Dzen channel: [https://dzen.ru/liveroad](https://dzen.ru/liveroad)

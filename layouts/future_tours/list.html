@@ -30,11 +30,11 @@
       <div class="slide-actions">
         {{ if $t.ready }}
           <!-- Если тур готов, ведем на его страницу -->
-          <a href="{{ $t.link | default "/#contacts" }}" class="cta">Подробнее →</a>
+          <a href="{{ $t.link | default "/#contacts" }}" class="cta">{{ T "general_read_more" }}</a>
         {{ else }}
           <!-- Если тур не готов, открываем модалку -->
           <button class="cta" onclick="document.getElementById('tour-modal').showModal()" style="border: none; cursor: pointer; font-family: inherit;">
-            Подробнее →
+            {{ T "general_read_more" }}
           </button>
         {{ end }}
       </div>

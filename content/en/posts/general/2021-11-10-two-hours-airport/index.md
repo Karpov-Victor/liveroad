@@ -1,93 +1,91 @@
 ﻿---
-title: "Why do you need to arrive at the airport 2 hours before your flight?"
-description: "Arrive at the airport at least two hours before your flight! But why? Let's try to figure it out together."
+title: "Why should you arrive at the airport 2 hours before your flight?"
+description: "Arrive at the airport at least two hours before your flight! But why? Let's find out together"
 date: 2021-11-10
 favorite: true
 select_article: true
 ---
 
-***Статья дополнена и обновлена 11.05.2025.***
+***This article was updated on 11.05.2025.***
 
-Рассматриваем этот вопрос с практической точки зрения. А также я расскажу о том, какой у меня личный рекорд и антирекорд прохождения всех процедур.
+We look at this question from a practical point of view. I will also tell you about my personal record and anti-record for going through all the procedures.
 
-Все, кто летает на самолетах знают, что приезжать в аэропорт следует за 2 часа до вылета. Но не совсем понятно почему. А может быть можно и позже? Или стоит раньше? Откуда вообще взялась эта цифра: 2 часа?
+Everyone who flies knows that you should arrive at the airport 2 hours before departure. But it is not really clear why. Maybe you can come later? Or should you come earlier? Where did this number come from: 2 hours?
 
-Дело в том, что в большинстве случаев регистрация на рейс начинается примерно за 2 часа до вылета самолёта. Достаточно часто особенно на дальних перелетах регистрация начинается и раньше. Такое встречается у крупных авиакомпаний при формировании широкофюзеляжных бортов или у чартеров или еще у кого-то. Но вообще как повезёт.
+The thing is that in most cases, check-in for a flight starts about 2 hours before the plane departs. Quite often, especially on long flights, check-in starts earlier. This happens with big airlines when they use wide-body planes, or with charter flights, or with some others. But in general, it depends on your luck.
 
-{{< figure src="2021-11-10-two-hours-airport-2-airplane.jfif" alt="Широкофюзеляжный самолёт в аэропорту Стамбула" caption="Широкофюзеляжный самолёт в аэропорту Стамбула">}}
+{{< figure src="2021-11-10-two-hours-airport-2-airplane.jfif" alt="A wide-body plane at Istanbul airport" caption="A wide-body plane at Istanbul airport">}}
 
-Итак, где вы можете потерять время, прибыв в аэропорт? Первая задержка, которая вас подстерегает - вход в здание. В большинстве аэропортов мира, да и вокзалов тоже, идет упрощенный досмотр багажа и пассажиров при входе. Это не то что бы очень долго, но все эти сканеры и рамки забирают ваше драгоценное время.
+So, where can you lose time after arriving at the airport? The first delay that waits for you is the entrance to the building. In most airports in the world — and train stations too — there is a simple baggage and passenger check at the entrance. It is not very long, but all these scanners and frames take your precious time.
 
-{{< figure src="2021-11-10-two-hours-airport-3-wroclaw.jfif" alt="Аэропорт Вроцлава" caption="Аэропорт Вроцлава">}}
+{{< figure src="2021-11-10-two-hours-airport-3-wroclaw.jfif" alt="Wroclaw airport" caption="Wroclaw airport">}}
 
-Далее идёт регистрация на рейс. Как я уже писал, обычно она начинается за 2 часа до вылета. После регистрации, если предположить, что вы были самым первым в очереди и зарегистрировали вас быстро, у вас остается чуть меньше 2-ух часов до взлёта самолёта.
+Next comes check-in for the flight. As I wrote, it usually starts 2 hours before departure. After check-in, if we assume you were the first in line and they checked you in quickly, you have a little less than two hours left before the plane takes off.
 
-{{< figure src="2021-11-10-two-hours-airport-4-misk-airport.jfif" alt="Стойки регистрации на рейс в Минском аэропорту" caption="Стойки регистрации на рейс в Минском аэропорту">}}
+{{< figure src="2021-11-10-two-hours-airport-4-misk-airport.jfif" alt="Check-in desks at Minsk airport" caption="Check-in desks at Minsk airport">}}
 
-Вы быстренько топаете на досмотр ручной клади. Обычно, там вы потеряете от 10 минут и более. "И более" - это вообще сколько? А как повезет! Если не повезёт, вы вполне можете опоздать на рейс и самолёт улетит без вас.
+You quickly walk to the hand luggage check. Usually you will lose 10 minutes or more there. "Or more" — how much is that? It depends on your luck! If you are unlucky, you may miss your flight and the plane will fly without you.
 
-{{< figure src="2021-11-10-two-hours-airport-5-airplane.jfif" alt="Это может быть улетающий без вас самолёт" caption="Это может быть улетающий без вас самолёт">}}
+{{< figure src="2021-11-10-two-hours-airport-5-airplane.jfif" alt="This could be a plane flying away without you" caption="This could be a plane flying away without you">}}
 
-И если вы думаете, что такие случаи редкость, то разочарую: отнюдь. Служба безопасности воздушных перевозок аэропорта вправе досматривать вас столько сколько ей нужно. И она не сильно взаимодействует с авиакомпанией, точнее совсем не взаимодействует. Поэтому надеяться на то, что пока вас досматривают, самолёт вас подождет, не стоит.
+And if you think such cases are rare, I will disappoint you: not at all. The airport's air security service has the right to check you for as long as it needs. And it does not really work with the airline — in fact, it does not work with it at all. So you should not hope that the plane will wait for you while you are being checked.
 
-{{< figure src="2021-11-10-two-hours-airport-6-stambul.jfif" alt="Аэропорт Стабула" caption="Аэропорт Стабула">}}
+{{< figure src="2021-11-10-two-hours-airport-6-stambul.jfif" alt="Istanbul airport" caption="Istanbul airport">}}
 
-Далее, если мы говорим про международные рейсы, будет паспортный контроль. Тут тоже может всё несколько затянуться, зависит от очереди и щепетильности пограничных служб.
+Next, if we are talking about international flights, there is passport control. Here things can also take some time — it depends on the queue and how careful the border services are.
 
-{{< figure src="2021-11-10-two-hours-airport-7-thailand-airport.jfif" alt="Аэропорт Стабула" caption="Аэропорт Бангкока">}}
+{{< figure src="2021-11-10-two-hours-airport-7-thailand-airport.jfif" alt="Bangkok airport" caption="Bangkok airport">}}
 
-Исходя из личного опыта скажу, что если регистрация началась за 2 часа до вылета и вы в среднем ритме прошли все процедуры, то до времени вылета остается, как правило около часа. И вот тут кроется еще одна проблема: самолёт не поезд. Если он вылетает в 14:00, то посадка на него скорее всего закончится за 10-30 минут до вылета. Посмотрите на скрины ниже, авиакомпании разные, а суть одна: время вылета - это не время окончания посадки.
+From personal experience I can say that if check-in started 2 hours before departure and you went through all the procedures at an average pace, then about an hour is usually left before departure. And here is another problem: a plane is not a train. If it departs at 14:00, boarding will probably end 10–30 minutes before departure. Look at the screenshots below: the airlines are different, but the idea is the same — departure time is not the time when boarding ends.
 
-{{< figure src="2021-11-10-two-hours-airport-8-ryanair-shedule.jfif" alt="Примерный график, рекомендуемый RyanAir" caption="Примерный график, рекомендуемый RyanAir">}}
+{{< figure src="2021-11-10-two-hours-airport-8-ryanair-shedule.jfif" alt="An example schedule recommended by Ryanair" caption="An example schedule recommended by Ryanair">}}
 
-В реальной жизни не все так сурово, но всё же лучше не рисковать и подойти к гейту заранее.
+In real life it is not always so strict, but it is still better not to risk and to come to the gate early.
 
-Таким образом, если прибыть в аэропорт за 2 часа до вылета, нигде особо не зависать, и в среднем темпе проходить все процедуры, то после прохождения всех процедур у вас еще останется время походить по дьюти-фри, ну а там уже и посадка в самолёт.
+So, if you arrive at the airport 2 hours before departure, do not hang around anywhere, and go through all the procedures at an average pace, then after all the procedures you will still have time to walk around duty-free — and then it is time to board.
 
-{{< figure src="2021-11-10-two-hours-airport-9-wizzair.jfif" alt="Посадка в самолёт в аэропорту г. Бари" caption="Посадка в самолёт в аэропорту г. Бари">}}
+{{< figure src="2021-11-10-two-hours-airport-9-wizzair.jfif" alt="Boarding a plane at Bari airport" caption="Boarding a plane at Bari airport">}}
 
-Ну а теперь о моем рекорде. Как-то я летел из Варшавы во Вроцлав и прибыл в аэропорт Модлин за 15 минут до вылета (почему так получилось - отдельная история). Мне пришлось проситься без очереди на досмотры, я не проходил паспортный контроль (перелёт внутри страны), и я был заранее зарегистрирован на рейс, а сам аэропорт очень маленький. В результате я успел на рейс и благополучно долетел. Но лучше такого не допускать.
+Now about my record. Once I was flying from Warsaw to Wroclaw and arrived at Modlin airport 15 minutes before departure (why it happened — a separate story). I had to ask to skip the queue at the checks, I did not go through passport control (it was a domestic flight), and I had checked in online in advance, and the airport itself is very small. As a result, I made the flight and got there safely. But it is better not to let this happen.
 
-{{< figure src="2021-11-10-two-hours-airport-10-modlin.jfif" alt="Аэропорт Модлин вблизи Варшавы" caption="Аэропорт Модлин вблизи Варшавы">}}
+{{< figure src="2021-11-10-two-hours-airport-10-modlin.jfif" alt="Modlin airport near Warsaw" caption="Modlin airport near Warsaw">}}
 
-И антирекорд: как-то я возвращался из Египта, тогда только вернули чартерные рейсы в Россию и поэтому служба безопасности чрезмерно усердствовала. В аэропорт я прибыл в 05:50, вылет был в 08:40, т.е. я прибыл за 3 часа до вылета. И на входе в аэропорт увидел ЭТО:
+And the anti-record: once I was returning from Egypt, charter flights to Russia had just been allowed again, and so the security service was working too hard. I arrived at the airport at 05:50, the flight was at 08:40, that is, I arrived 3 hours before departure. And at the entrance to the airport I saw THIS:
 
-{{< figure src="2021-11-10-two-hours-airport-11-sharm.jfif" alt="Очередь на вход в аэропорт Шарм-Эль-Шейха" caption="Очередь на вход в аэропорт Шарм-Эль-Шейха">}}
+{{< figure src="2021-11-10-two-hours-airport-11-sharm.jfif" alt="A queue at the entrance to Sharm El Sheikh airport" caption="A queue at the entrance to Sharm El Sheikh airport">}}
 
-Это очередь на проход к стойкам регистрации в аэропорту Шарм-Эль-Шейха. На то что бы её пройти у меня ушло около полутора часов. На регистрацию было потрачено максимум 5 минут и еще около полутора часов я потратил на досмотр ручной клади и паспортный контроль. Я нигде не задерживался, везде проходил максимально быстро, и к автобусу, который должен был доставить меня к самолёту, я пришел в 08:50 (напомню, в 8:40 он уже должен был взлетать). После этого прошло еще минут 40-50 пока автобус заполнился и доставил людей к самолёту.
+This is the queue to get to the check-in desks at Sharm El Sheikh airport. It took me about an hour and a half to get through it. Check-in took at most 5 minutes, and another hour and a half I spent on the hand luggage check and passport control. I did not stop anywhere, I went as fast as I could everywhere, and I came to the bus that was supposed to take me to the plane at 08:50 (I remind you, it should have taken off at 8:40). After that, another 40–50 minutes passed while the bus filled up and took people to the plane.
 
-{{< figure src="2021-11-10-two-hours-airport-12-sharm.jfif" alt="Аэропорт Шарм-Эль-Шейха" caption="Аэропорт Шарм-Эль-Шейха">}}
+{{< figure src="2021-11-10-two-hours-airport-12-sharm.jfif" alt="Sharm El Sheikh airport" caption="Sharm El Sheikh airport">}}
 
-Как вы понимаете, рейс был задержан. Фактически это было по вине работников аэропорта. Надеюсь авиакомпании выдвинут аэропорту претензии по этому поводу. А связано это безобразие с какими-то уж очень жесткими мерами принятыми службами безопасности Египта в связи с разрешением чартерных перелётов из России.
+As you understand, the flight was delayed. In fact, it was the airport workers' fault. I hope the airlines will make claims to the airport about this. And this mess is connected with some very strict measures taken by Egyptian security services after charter flights from Russia were allowed again.
 
-{{< figure src="2021-11-10-two-hours-airport-13-hanoi-airport.jfif" alt="Аэропорт Ханоя" caption="Аэропорт Ханоя">}}
+{{< figure src="2021-11-10-two-hours-airport-13-hanoi-airport.jfif" alt="Hanoi airport" caption="Hanoi airport">}}
 
-Этот рекорд и антирекорд показывают насколько разным по времени может быть прохождение всех процедур. Тут как повезёт. Если не хотите рисковать, приезжайте за 2-3 часа до вылета. Лучше лишние полчаса погуляете по аэропорту.
+This record and anti-record show how different the time for all the procedures can be. It depends on your luck. If you do not want to risk it, arrive 2–3 hours before departure. It is better to walk around the airport for an extra half hour.
 
-{{< figure src="2021-11-10-two-hours-airport-14-kiev-airport.jfif" alt="Аэропорт Борисполь вблизи Киева" caption="Аэропорт Борисполь вблизи Киева">}}
+{{< figure src="2021-11-10-two-hours-airport-14-kiev-airport.jfif" alt="Boryspil airport near Kyiv" caption="Boryspil airport near Kyiv">}}
 
-Кстати, о погулять. Учитывайте также размер аэропорта. Есть очень-очень большие. Например аэропорты в Стабуле, Абу-Даби, Гуанджоу - это огромные транспортные хабы, в них можно запросто заблудиться и без карты не обойтись.
+By the way, about walking around. Also think about the size of the airport. Some are very, very big. For example, the airports in Istanbul, Abu Dhabi, and Guangzhou are huge transport hubs — you can easily get lost in them, and you cannot do without a map.
 
-{{< figure src="2021-11-10-two-hours-airport-15-abudabi-airport.jfif" alt="На плане - только один из кусочков аэропорта Абу-Даби" caption="На плане - только один из кусочков аэропорта Абу-Даби">}}
+{{< figure src="2021-11-10-two-hours-airport-15-abudabi-airport.jfif" alt="The map shows only one small part of Abu Dhabi airport" caption="The map shows only one small part of Abu Dhabi airport">}}
 
-Надеюсь теперь понятно почему в аэропорт стоит приезжать заблаговременно. Экономия часа времени - не тот случай что бы рисковать отпуском. Искренне желаю что бы ни у кого из вас не было задержки рейса и приятного вам полёта!
+I hope it is now clear why you should arrive at the airport early. Saving an hour of time is not a good reason to risk your holiday. I sincerely wish that none of you ever has a flight delay, and have a pleasant flight!
 
-> Заинтересовались путешествиями? Присоединяйтесь к моим авторским турам. Организация на мне, получение впечатлений на вас! Будущие туры вы всегда можете увидеть [здесь](/future_tours/) 
+> Interested in travel? Join my author-led tours. I do the organizing, you get the impressions! You can always see future tours [here](/future_tours/)
 
-{{< figure src="2021-11-10-two-hours-airport-16-airplane.jfif" alt="В крупных аэропортах самолеты садятся и взлетают каждые несколько минут" caption="В крупных аэропортах самолеты садятся и взлетают каждые несколько минут">}}
+{{< figure src="2021-11-10-two-hours-airport-16-airplane.jfif" alt="At big airports, planes land and take off every few minutes" caption="At big airports, planes land and take off every few minutes">}}
 
-Из личного опыта могу сказать, что лоукост авиакомпании открывают и закрывают гейт максимально быстро и близко к времени вылета.
+From personal experience I can say that low-cost airlines open and close the gate as fast as possible and close to the departure time.
 
-Спасибо, что дочитали до конца. Надеюсь вам понравилась и статья и мои фотографии.
+Thank you for reading to the end. I hope you liked both the article and my photos.
 
-Меня зовут Виктор Карпов, я путешествую и описываю свои путешествия здесь, на канале яндекс-дзен.
+My name is Victor Karpov. I travel and write about my travels here, on my Yandex Dzen channel.
 
+Photo and text: Victor Karpov
 
+See also my VK groups and Dzen:
 
-Фото и текст: Виктор Карпов
-
-Смотрите также мои группы в контакте:
-
-Группа с моими фотографиями: [https://vk.com/gomelwed](https://vk.com/gomelwed)
-
-Группа о путешествиях: [https://vk.com/liveroad](https://vk.com/liveroad)
+- Photos: https://vk.com/gomelwed
+- Travel: https://vk.com/liveroad
+- Yandex Dzen channel: https://dzen.ru/liveroad

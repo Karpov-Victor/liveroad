@@ -7,7 +7,7 @@
 <div class="carousel" id="top">
   <!-- Первый слайд с высоким приоритетом -->
   <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.jpg" | relURL }}')">
-    <a href="{{ "about/" | relURL }}">
+    <a href="{{ "about/" | relLangURL }}">
       <span class="kicker">LiveRoad</span>
       <h1>{{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }}</h1>
       <p>{{ T "main_title_meet" }}</p>
@@ -17,7 +17,7 @@
 
   <!-- Остальные слайды (картинки задаются через data-background) -->
   <div class="slide" data-background="{{ "images/slides/gallery.jpg" | relURL }}">
-    <a href="{{ "gallery/" | relURL }}">
+    <a href="{{ "gallery/" | relLangURL }}">
       <span class="kicker">{{ T "main_title_gallery" }}</span>
       <h2>{{ T "main_title_gallery_h2" }}</h2>
       <p>{{ T "main_title_gallery_1" }}</p>
@@ -35,7 +35,7 @@
   </div>
 
   <div class="slide" data-background="{{ "images/slides/countries.jpg" | relURL }}">
-    <a href="{{ "countries/" | relURL }}">
+    <a href="{{ "countries/" | relLangURL }}">
       <span class="kicker">{{ T "main_title_countries" }}</span>
       <h2>{{ T "main_title_countries_h2" }}</h2>
       <p>{{ T "main_title_countries_1" }}</p>
@@ -63,7 +63,7 @@
     <div class="section-header">
       <h2 class="section-title">{{ T "main_title_block_blog_1" }}</h2>
       <p class="section-subtitle">{{ T "main_title_block_blog_2" }}</p>
-      <a href="{{ "posts/" | relURL }}" class="btn-all-countries">{{ T "main_btn_block_blog_1" }} →</a>
+      <a href="{{ "posts/" | relLangURL }}" class="btn-all-countries">{{ T "main_btn_block_blog_1" }} →</a>
     </div>
 
     {{ $allowed := where .Site.RegularPages "Params.select_article" true }}
@@ -190,7 +190,7 @@
 		<div class="about-actions">
 		  <a href="#tours" class="about-btn">{{ $texts.about_me.quote_me_future_tours }} →</a>
 		  <!-- Исправлен путь -->
-		  <a href="{{ "about/" | relURL }}" class="about-btn">{{ T "main_btn_about_me" }} →</a>
+		  <a href="{{ "about/" | relLangURL }}" class="about-btn">{{ T "main_btn_about_me" }} →</a>
 		</div>
       </div>
     </div>
@@ -206,7 +206,7 @@
         <h2 class="section-title">{{ T "main_title_block_countries_1" }}</h2>
         <p class="section-subtitle">{{ T "main_title_block_countries_2" }}</p>
         <!-- Исправлен путь -->
-        <a href="{{ "countries/" | relURL }}" class="btn-all-countries">{{ T "main_btn_countries_1" }} →</a>
+        <a href="{{ "countries/" | relLangURL }}" class="btn-all-countries">{{ T "main_btn_countries_1" }} →</a>
       </div>
 
       {{ $postsSection := site.GetPage "/posts" }}
@@ -303,12 +303,12 @@
       <div class="section-header">
         <h2 class="section-title">Будущие путешествия</h2>
         <p class="section-subtitle">Присоединяйтесь к следующим поездкам</p>
-        <a href="{{ "future_tours/" | relURL }}" class="btn-future-tours">Все туры →</a>
+        <a href="{{ "future_tours/" | relLangURL }}" class="btn-future-tours">Все туры →</a>
       </div>
 
       <div class="card-grid">
         {{ range hugo.Data.future_tours }}
-          <div class="tour-card" {{ with .image }}style="background-image:url('{{ . | relURL }}')"{{ end }}>
+          <div class="tour-card" {{ with .image }}style="background-image:url('{{ . | relLangURL }}')"{{ end }}>
             <div class="tour-card-overlay"></div>
             <div class="tour-card-content">
               <h3>{{ .flag }} {{ .destination }} · {{ .date }}</h3>
@@ -337,7 +337,7 @@
       <div class="section-header">
         <h2 class="section-title">{{ T "main_title_block_future_tours_1" }}</h2>
         <p class="section-subtitle">{{ T "main_title_block_future_tours_2" }}</p>
-        <a href="{{ "future_tours/" | relURL }}" class="btn-future-tours">{{ T "main_btn_block_future_tours_1" }} →</a>
+        <a href="{{ "future_tours/" | relLangURL }}" class="btn-future-tours">{{ T "main_btn_block_future_tours_1" }} →</a>
       </div>
 
       <div class="panel-container">
@@ -351,7 +351,7 @@
               {{ with $t.places_left }}
                 <p class="panel-places">{{ . }}</p>
               {{ end }}
-              <a href="{{ "future_tours/" | relURL }}" class="panel-btn">Подробнее →</a>
+              <a href="{{ "future_tours/" | relLangURL }}" class="panel-btn">{{ T "general_read_more" }} →</a>
             </div>
           </div>
         {{ end }}
@@ -368,7 +368,7 @@
     <div class="section-header">
       <h2 class="section-title">{{ T "main_title_block_gallery_1" }}</h2>
       <p class="section-subtitle">{{ T "main_title_block_gallery_2" }}</p>
-      <a href="{{ "gallery/" | relURL }}" class="btn-all-countries">{{ T "main_btn_block_gallery_1" }} →</a>
+      <a href="{{ "gallery/" | relLangURL }}" class="btn-all-countries">{{ T "main_btn_block_gallery_1" }} →</a>
     </div>
     <div class="gallery-mosaic" id="gallery-mosaic"></div>
   </div>
