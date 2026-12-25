@@ -51,9 +51,11 @@
         {{ end }}
       </div>
 
-      <div class="filter-row" data-filter="country">
-        <span class="filter-label">{{ T "gallery_title_country" }}:</span>
-        <button class="chip active" data-value="">{{ T "gallery_btn_all" }}</button>
+<div class="filter-row" data-filter="country">
+  <span class="filter-label">{{ T "gallery_title_country" }}:</span>
+  <button class="chip active" data-value=""
+    data-all-text="{{ T "gallery_btn_all" }}"
+    data-choose-text="{{ T "gallery_btn_choose_region" }}">{{ T "gallery_btn_choose_region" }}</button>
         {{ range $uniqueCountries }}
           <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}">{{ . }}</button>
         {{ end }}
@@ -93,6 +95,7 @@
             <a class="photo" href="{{ $full.RelPermalink }}"
                data-region="{{ .region }}"
                data-country="{{ .country }}"
+               data-country-owner="{{ .country_owner }}"
                data-tags="{{ delimit .tags "|" }}"
                data-place="{{ .place }}"
                data-desc="{{ .desc }}">
@@ -117,14 +120,17 @@
 <!-- ===== ЛАЙТБОКС ===== -->
 <dialog class="lightbox" id="lightbox" aria-label="Просмотр фото">
   <button class="lb-close" aria-label="Закрыть">×</button>
-  <button class="lb-prev" aria-label="Предыдущее фото">‹</button>
-  <button class="lb-next" aria-label="Следующее фото">›</button>
+<button class="lb-prev" aria-label="Предыдущее фото">❮</button>
+<button class="lb-next" aria-label="Следующее фото">❯</button>
   <div class="lb-stage">
     <img class="lb-img" src="" alt="">
     <div class="lb-caption">
-      <span class="lb-country"></span>
+    <div class="lb-title">    
+      <span class="lb-country"></span> 
       <span class="lb-place"></span>
-      <p class="lb-desc"></p>
+      <span class="lb-country-name"></span>  <!-- country -->    
+     </div>
+    <p class="lb-desc"></p>
     </div>
   </div>
 </dialog>

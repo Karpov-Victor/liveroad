@@ -250,7 +250,9 @@
 }
 
 .about-btn {
-  display: block;
+  display: inline-flex;
+  align-items: center;      /* по центру по высоте */
+  justify-content: center;  /* по центру по ширине */
   padding: 12px 20px;
   text-align: center;
   background: #e76f51;
@@ -259,6 +261,7 @@
   border-radius: 30px;
   font-weight: 600;
   font-size: .95rem;
+  line-height: 1.2;         /* чтобы не было лишней высоты */
   transition: background .2s, border-color .2s, transform .2s;
 }
 
@@ -763,14 +766,19 @@ font-size: clamp(35px, 6.7vw, 71px);
     border-radius: 8px;
     box-shadow: 0 20px 60px rgba(0,0,0,.6);
   }
-  .lb-caption {
-    margin-top: 16px;
-    text-align: center;
-    color: #fff;
-    max-width: 720px;
-    padding: 0 16px;
-  }
+.lb-caption {
+  margin-top: 16px;
+  text-align: center;
+  color: #fff;
+  max-width: 720px;
+  padding: 0 16px;
+  min-height: 10em;          /* блок подписи фото в галерее будет не меньше, это не позволит фото прыгать */
+  display: flex;
+  flex-direction: column; 
+  justify-content: flex-start;
+}
 .lb-country {
+  display: none; /* не показываем регион нигде */
   font-size: .95rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -778,12 +786,39 @@ font-size: clamp(35px, 6.7vw, 71px);
   color: #ffb703;
   margin-right: 6px;
 }
+.lb-title {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+@media (max-width: 820px) {
+.lb-country {
+  display: none; /* не показываем регион на мобильном в режиме горизонтального экрана */
+}     
+.lb-caption {
+  margin-top: 4px;    /* было 16px — стало ближе */
+}
+  }
+
+.lb-country-name,
 .lb-place {
   display: inline;
   font-size: clamp(18px, 2vw, 24px);
   font-weight: 700;
   margin: 0;
+  color: #fff;
 }
+.lb-country-name { color: #ffb703; }
+
+.lb-country-name::before {
+  content: none;
+}
+
+.lb-country-name.has-place::before {
+  content: ", ";
+  color: #fff;          /* запятая белая — цвет place */
+}
+
   .lb-desc {
     font-size: .95rem;
     color: #d1d5db;
@@ -812,6 +847,9 @@ font-size: clamp(35px, 6.7vw, 71px);
   .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
   .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
 
+
+
+
   /* ===== Адаптив ===== */
   @media (max-width: 820px) {
     .page-hero { padding: 90px 0 24px; }
@@ -831,6 +869,8 @@ font-size: clamp(35px, 6.7vw, 71px);
     font-size: 16px;
     margin: 0;
   }
+
+
   }
 
   @media (max-width: 600px) {
@@ -2970,3 +3010,285 @@ footer {
   color: #6b7280;
 }
 /* ===== конец стилей подвал ===== */
+
+
+/* ===== начало Главная страница Лента (feed) ===== */
+.feed {
+  padding: 48px 0;
+}
+
+.feed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 колонки */
+  gap: 16px;
+}
+
+.feed-card {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 8px;
+  padding-right: 8px;
+  align-items: center;   /* ← картинка и текст по центру по высоте */
+}
+
+.feed-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-color: #e76f51;
+}
+
+.feed-img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: #e5e7eb;
+}
+
+.feed-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 4px;
+}
+
+.feed-date {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feed-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.feed-desc {
+  font-size: 0.8rem;
+  color: #6b7280;
+  line-height: 1.4;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ===== конец Главная страница Лента (feed) ===== */
+
+/* ===== начало Главная страница Лента (feed) ===== */
+#feed {
+  padding-bottom: 8px;   /* было 48px (или 72px от section) */
+}
+#fresh {
+  padding-top: 8px;   /* было 60px / 72px */
+}
+
+#feed .card-body h3 {
+  margin-bottom: 1px;    /* было 8px */
+}
+
+#feed .card-body h3 {
+  font-size: 1rem;      /* было 1.1rem */
+  margin-bottom: 1px;   /* было 8px */
+}
+
+#feed .card-body p {
+  -webkit-line-clamp: 5;   /* было 2 — больше строк описания */
+  font-size: .85rem;
+}
+
+/* ===== модальное окно ленты (feed) ============ */
+/* ===== Модалка FEED ===== */
+.feed-modal {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.feed-modal::backdrop {
+  background: rgba(0, 0, 0, .75);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.feed-modal[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feed-modal-inner {
+  display: flex;
+  gap: 16px;
+  width: min(800px, 92vw);
+  align-items: stretch;    /* растянуть детей по высоте */ 
+  min-height: 30vh; 
+  max-height: 45vh; 
+/*  height: 30vh */
+  overflow-y: auto;
+background: #FAF7F2;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .4);
+  position: relative;
+}
+
+.feed-modal-img {
+  width: 160px;
+/*  height: 160px; */
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: #e5e7eb;
+}
+
+.feed-modal-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+  flex: 1;
+}
+
+.feed-modal-date {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feed-modal-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.feed-modal-desc {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.feed-modal-text {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #6b7280;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.feed-modal-text:empty {
+  display: none;
+}
+
+.feed-modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.feed-modal-actions .btn-primary,
+.feed-modal-actions .btn-outline {
+  min-width: 140px;          /* одинаковая минимальная ширина */
+  padding: 10px 22px;
+  font-size: 0.9rem;
+  text-align: center;
+  justify-content: center;   /* если btn-outline — inline-flex (у него align-items:center) */
+}
+
+/* Кнопка закрытия (крестик) */
+.feed-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.08);
+  color: #111827;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s;
+  z-index: 2;
+}
+
+.feed-modal-close:hover {
+  background: #e76f51;
+  color: #fff;
+}
+
+.feed-modal-close:focus {
+  outline: none;
+}
+
+/* Мобильные: картинка сверху, текст под ней */
+@media (max-width: 600px) {
+  .feed-modal-inner {
+    flex-direction: column;
+    width: 92vw;
+    padding: 16px;
+  min-height: 74vh;
+  max-height: 80vh;
+  }
+
+  .feed-modal-img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .feed-modal-title {
+    font-size: 1.05rem;
+  }
+}
+
+/* ===== конец Главная страница Лента (feed) ===== */
+
+/* Мобильные — одна колонка (карточки в столбик) */
+@media (max-width: 820px) {
+  .feed-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feed-img {
+    width: 72px;
+    height: 72px;
+  }
+}
+/* ===== Главная страница Лента (feed) конец ===== */

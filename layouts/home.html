@@ -57,6 +57,117 @@
   <div class="dots"></div>
 </div>
 
+<!-- ===== НАЧАЛО КАРТОЧКИ НОВОСТИ (FEED) 
+
+{{ $feed := index hugo.Data .Site.Language.Lang "feed" }}
+{{ with $feed }}
+<section id="feed" class="feed">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">{{ T "main_title_block_feed_1" }}</h2>
+      <p class="section-subtitle">{{ T "main_title_block_feed_2" }}</p>
+    </div>
+
+    <div class="feed-grid">
+      {{ range first 3 (sort . "order" "desc") }}
+        {{ $isExt := hasPrefix .url "http" }}
+        {{ $imgIsExt := hasPrefix .image "http" }}
+        <a class="feed-card"
+           href="{{ if $isExt }}{{ .url }}{{ else }}{{ .url | relLangURL }}{{ end }}"
+           {{ if .newTab }}target="_blank" rel="noopener noreferrer"{{ end }}>
+
+          <img class="feed-img"
+               src="{{ if $imgIsExt }}{{ .image }}{{ else }}{{ .image | relURL }}{{ end }}"
+               alt=""
+               loading="lazy"
+               onerror="this.onerror=null; this.src='{{ "images/feed/0_placeholder.jpg" | relURL }}';">
+
+          <div class="feed-body">
+            <time class="feed-date">{{ .date | time.Format "2 января 2006" }}</time>
+            <h3 class="feed-title">{{ .title }}</h3>
+            <p class="feed-desc">{{ .desc }}</p>
+          </div>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+ НАЧАЛО КАРТОЧКИ НОВОСТИ (FEED) ===== -->
+
+<!-- ===== НАЧАЛО КАРТОЧКИ НОВОСТИ (FEED) как СВЕЖЕЕ большие карточки ===== -->
+{{ $feed := index hugo.Data .Site.Language.Lang "feed" }}
+{{ with $feed }}
+<section id="feed">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">{{ T "main_title_block_feed_1" }}</h2>
+      <p class="section-subtitle">{{ T "main_title_block_feed_2" }}</p>
+    </div>
+
+    <div class="card-grid">
+        {{ range first 4 (sort . "order" "desc") }}
+        {{ $isExt := hasPrefix .url "http" }}
+        {{ $imgIsExt := hasPrefix .image "http" }}
+        {{ $hasUrl := .url }}
+        {{ $hasModal := .modal }}
+
+        <div class="card"
+             data-modal="{{ $hasModal }}"
+             data-title="{{ .title }}"
+             data-desc="{{ .desc }}"
+             data-text="{{ .text }}"
+             data-date="{{ .date | time.Format "2 января 2006" }}"
+             data-image="{{ if $imgIsExt }}{{ .image }}{{ else }}{{ .image | relURL }}{{ end }}"
+             data-url="{{ if $hasUrl }}{{ if $isExt }}{{ .url }}{{ else }}{{ .url | relLangURL }}{{ end }}{{ end }}"
+             data-new-tab="{{ .newTab }}"
+             {{ if not $hasModal }}
+               {{ if $hasUrl }}
+                 onclick="window.location='{{ if $isExt }}{{ .url }}{{ else }}{{ .url | relLangURL }}{{ end }}'"
+               {{ end }}
+             {{ end }}>
+
+          <div class="card-img">
+            <img src="{{ if $imgIsExt }}{{ .image }}{{ else }}{{ .image | relURL }}{{ end }}"
+                 alt=""
+                 loading="lazy"
+                 onerror="this.onerror=null; this.src='{{ "images/feed/0_placeholder.jpg" | relURL }}';">
+          </div>
+
+          <div class="card-body">
+            <span class="card-tag">{{ .date | time.Format "2 января 2006" }}</span>
+            <h3>{{ .title }}</h3>
+            <p>{{ .desc }}</p>
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<!-- ===== МОДАЛКА FEED ===== -->
+<dialog id="feed-modal" class="feed-modal" aria-label="Подробности новости">
+  <button class="feed-modal-close" aria-label="{{ T "main_feed_title_modal_close" }}">×</button>
+
+  <div class="feed-modal-inner">
+    <img class="feed-modal-img" src="" alt="">
+    <div class="feed-modal-body">
+      <time class="feed-modal-date"></time>
+      <h3 class="feed-modal-title"></h3>
+      <p class="feed-modal-desc"></p>
+      <p class="feed-modal-text"></p>
+      <div class="feed-modal-actions">
+        <a class="btn-primary feed-modal-go" href="#" hidden>{{ T "main_feed_title_modal" }}</a>
+        <button class="btn-outline feed-modal-ok" type="button">{{ T "general_ok" }}</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+{{ end }}
+<!-- =====  конец КАРТОЧКИ НОВОСТИ (FEED) ===== -->
+
+
 <!-- ===== НАЧАЛО КАРТОЧКИ СВЕЖЕЕ ===== -->
 <section id="fresh">
   <div class="container">
@@ -188,9 +299,9 @@
 </div>
         </div>
 		<div class="about-actions">
-		  <a href="#tours" class="about-btn">{{ $texts.about_me.quote_me_future_tours }} →</a>
+		  <a href="#tours" class="about-btn">{{ $texts.about_me.quote_me_future_tours }}</a>
 		  <!-- Исправлен путь -->
-		  <a href="{{ "about/" | relLangURL }}" class="about-btn">{{ T "main_btn_about_me" }} →</a>
+		  <a href="{{ "about/" | relLangURL }}" class="about-btn">{{ T "main_btn_about_me" }}</a>
 		</div>
       </div>
     </div>
@@ -378,4 +489,5 @@
 
 {{ define "scripts" }}
 <script src="{{ "js/script.js" | relURL }}" defer></script>
+<script src="{{ "js/feed.js" | relURL }}" defer></script>
 {{ end }}

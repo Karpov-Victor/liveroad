@@ -10,6 +10,7 @@ general_text_contact = "Contact"
 general_main_slogan = "Author-led journeys beyond borders!"
 general_title_photo = "All photos are copyrighted unless otherwise noted."
 general_read_more = "Read more"
+general_ok = "OK"
 
 # ===================================================================
 # Меню - menu (общие для всех страниц, глобальные тексты)
@@ -70,6 +71,11 @@ main_title_block_gallery_1 = "Gallery"
 main_title_block_gallery_2 = "My original travel photos"
 main_btn_block_gallery_1 = "All photos"
 
+main_title_block_feed_1 = "What's new"
+main_title_block_feed_2 = "Latest updates"
+main_feed_title_modal = "Read more"
+main_feed_title_modal_close = "Close"
+
 # ===================================================================
 # gallery.html (Галерея - Gallery)
 # ===================================================================
@@ -78,6 +84,7 @@ gallery_title_country = "Country"
 gallery_title_tag = "Tag"
 gallery_btn_reset = "Reset"
 gallery_btn_all = "All"
+gallery_btn_choose_region = "Choose a region"
 gallery_title_what_show_h2 = "Choose what to display"
 gallery_title_what_show_p = "A region, country, or tag — and the photos will appear here."
 gallery_title_nothing_found = "Nothing found"
