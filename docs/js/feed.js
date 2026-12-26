@@ -28,10 +28,15 @@
     mDesc.textContent = d.desc || '';
     mText.textContent = d.text || '';
 
-    //  нопка Ђѕерейтиї Ч только если есть url
-    if (d.url) {
-      mGo.href = d.url;
+//  нопка Ђѕерейтиї Ч только если есть и url, и текст кнопки
+    const btnTitle = (d.btnTitle || '').trim();
+    const btnUrl   = (d.url || '').trim();
+
+    if (btnTitle && btnUrl) {
+      mGo.textContent = btnTitle;
+      mGo.href = btnUrl;
       mGo.hidden = false;
+
       if (d.newTab === 'true') {
         mGo.target = '_blank';
         mGo.rel = 'noopener noreferrer';
@@ -41,6 +46,7 @@
       }
     } else {
       mGo.hidden = true;
+      mGo.textContent = '';
       mGo.removeAttribute('href');
       mGo.removeAttribute('target');
       mGo.removeAttribute('rel');

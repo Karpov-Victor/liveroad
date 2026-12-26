@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README — gallery_json_delivery</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d0d7de;
+    --code-bg: #f6f8fa;
+    --accent: #0969da;
+    --ok: #1a7f37;
+    --warn: #9a6700;
+    --err: #cf222e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8d96a0;
+      --border: #30363d;
+      --code-bg: #161b22;
+      --accent: #4493f8;
+      --ok: #3fb950;
+      --warn: #d29922;
+      --err: #f85149;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; border-bottom: 1px solid var(--border); padding-bottom: .5rem; }
+  h2 { font-size: 1.35rem; margin: 2rem 0 .75rem; border-bottom: 1px solid var(--border); padding-bottom: .35rem; }
+  h3 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: .9em;
+    background: var(--code-bg);
+    padding: .1em .35em;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+    font-size: .88rem;
+    line-height: 1.5;
+  }
+  pre code { background: none; padding: 0; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; }
+  th, td { border: 1px solid var(--border); padding: .5rem .75rem; text-align: left; vertical-align: top; }
+  th { background: var(--code-bg); }
+  ul, ol { padding-left: 1.4rem; }
+  .note {
+    border-left: 4px solid var(--accent);
+    background: var(--code-bg);
+    padding: .75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1rem 0;
+  }
+  .warn { border-left-color: var(--warn); }
+  .err  { border-left-color: var(--err); }
+  .ok   { border-left-color: var(--ok); }
+  .badge {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    padding: .15em .5em;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    vertical-align: middle;
+  }
+  .toc { background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; }
+  .toc ul { margin: .25rem 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+  .tree { line-height: 1.5; }
+  .tree .new { color: var(--ok); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>gallery_json_delivery</h1>
+<p class="muted">Скрипты для разбиения большого JSON-файла галереи на части</p>
+
+<nav class="toc">
+  <strong>Содержание</strong>
+  <ul>
+    <li><a href="#purpose">Назначение</a></li>
+    <li><a href="#location">Расположение и обрабатываемый файл</a></li>
+    <li><a href="#files">Состав</a></li>
+    <li><a href="#output">Выход</a></li>
+    <li><a href="#run">Запуск</a></li>
+    <li><a href="#principles">Ключевые принципы работы</a></li>
+    <li><a href="#errors">Поведение и защита от ошибок</a></li>
+    <li><a href="#config">Настройка</a></li>
+    <li><a href="#requirements">Требования</a></li>
+    <li><a href="#examples">Примеры</a></li>
+    <li><a href="#notes">Замечания</a></li>
+  </ul>
+</nav>
+
+<h2 id="purpose">Назначение</h2>
+<p>Набор скриптов для <strong>разбиения большого JSON-файла галереи на несколько частей</strong> (кусков) одинакового или почти одинакового размера. Используется, чтобы отдавать файл на перевод или обработку частями, не рискуя обрезкой или потерей качества из-за слишком большого объёма за один раз.</p>
+<div class="note ok">Оригинальный файл <strong>никогда не изменяется</strong> — только читается.</div>
+
+<h2 id="location">Расположение и обрабатываемый файл</h2>
+<p><strong>Папка скриптов:</strong></p>
+<pre><code>D:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\scripts\gallery_json_delivery\</code></pre>
+<p><strong>Обрабатываемый файл:</strong></p>
+<pre><code>d:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\data\ru\gallery.json</code></pre>
+<p>Путь задан <strong>относительно папки скрипта</strong>: <code>..\..\data\ru\gallery.json</code>.</p>
+
+<h2 id="files">Состав</h2>
+<table>
+  <thead><tr><th>Файл</th><th>Назначение</th></tr></thead>
+  <tbody>
+    <tr><td><code>split-gallery-json.ps1</code></td><td>PowerShell-скрипт: читает JSON, режет на N частей, пишет куски</td></tr>
+    <tr><td><code>split-gallery-json.bat</code></td><td>Батник-обёртка: задаёт число частей и запускает <code>.ps1</code></td></tr>
+  </tbody>
+</table>
+
+<h2 id="output">Выход</h2>
+<p>Подпапка <code>parts\</code> рядом со скриптом:</p>
+<pre class="tree"><code>scripts\gallery_json_delivery\
+├── split-gallery-json.ps1
+├── split-gallery-json.bat
+└── <span class="new">parts\</span>
+    ├── <span class="new">gallery-1.json</span>
+    ├── <span class="new">gallery-2.json</span>
+    └── <span class="new">gallery-3.json</span></code></pre>
+<ul>
+  <li>Имена: <code>gallery-&lt;номер&gt;.json</code> (нумерация с 1).</li>
+  <li>Каждый кусок — <strong>валидный JSON-массив из целых записей</strong>.</li>
+  <li><code>parts\</code> <strong>пересоздаётся</strong> при каждом запуске (старые куски удаляются).</li>
+</ul>
+
+<h2 id="run">Запуск</h2>
+<pre><code>cd D:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\scripts\gallery_json_delivery\
+split-gallery-json.bat</code></pre>
+<p>Число частей задаётся в батнике переменной <code>PARTS</code>:</p>
+<pre><code>set PARTS=3</code></pre>
+
+<h2 id="principles">Ключевые принципы работы</h2>
+<ol>
+  <li><strong>Режем строго по записям</strong> (элементам JSON-массива), а не по байтам или строкам. Граница никогда не проходит внутри объекта — каждая часть остаётся валидным JSON.</li>
+  <li><strong>Порядок записей сохраняется</strong> как в оригинале. Скрипт не сортирует и не переупорядочивает.</li>
+  <li><strong>Распределение почти равное</strong>: первые <code>total % Parts</code> частей получают на 1 запись больше. Пример для 220 записей и 3 частей: 74 / 73 / 73.</li>
+  <li><strong>Оригинал только читается</strong> (<code>Get-Content</code>), никаких изменений не вносится.</li>
+  <li><strong>Кодировка вывода — UTF-8 без BOM</strong>.</li>
+  <li><strong><code>ConvertTo-Json -Depth 100</code></strong> — вложенные структуры (<code>tags</code> и т.п.) не теряются (дефолтная глубина 2 их ломает).</li>
+</ol>
+
+<h2 id="errors">Поведение и защита от ошибок</h2>
+<ul>
+  <li>Если источник не найден — скрипт падает с понятной ошибкой (<code>Resolve-Path</code>).</li>
+  <li>Если JSON пуст или не массив — падает с ошибкой.</li>
+  <li>Если <code>Parts</code> больше числа записей — число частей автоматически уменьшается до числа записей (с предупреждением).</li>
+  <li>Если <code>Parts &lt; 1</code> — ошибка.</li>
+  <li><code>@($items)</code> — страховка на случай массива из одного элемента.</li>
+</ul>
+
+<h2 id="config">Настройка</h2>
+<ul>
+  <li><strong>Число частей</strong> — переменная <code>PARTS</code> в <code>split-gallery-json.bat</code>.</li>
+  <li><strong>Путь к источнику</strong> — строка <code>Join-Path $ScriptDir '..\..\data\ru\gallery.json'</code> в <code>.ps1</code>.</li>
+  <li><strong>Папка вывода</strong> — переменная <code>$OutDir</code> в <code>.ps1</code> (по умолчанию <code>parts</code>).</li>
+  <li><strong>Префикс имён</strong> — шаблон <code>"gallery-{0}.json"</code> в <code>.ps1</code>.</li>
+</ul>
+
+<h2 id="requirements">Требования</h2>
+<ul>
+  <li>Windows PowerShell (5.1+) или PowerShell 7+.</li>
+  <li>Права на чтение исходного файла и на запись в папку скрипта.</li>
+</ul>
+
+<hr>
+
+<h2 id="examples">Примеры</h2>
+
+<h3>1. Лог успешного запуска</h3>
+<pre><code>PS&gt; split-gallery-json.bat
+
+  D:\...\scripts\gallery_json_delivery\parts\gallery-1.json  (74 items)
+  D:\...\scripts\gallery_json_delivery\parts\gallery-2.json  (73 items)
+  D:\...\scripts\gallery_json_delivery\parts\gallery-3.json  (73 items)
+
+Done. 220 items -&gt; 3 parts in D:\...\scripts\gallery_json_delivery\parts</code></pre>
+
+<h3>2. Фрагмент исходного JSON (одна запись)</h3>
+<pre><code>{
+  "src": "gallery/albania/DSC2611_Albania_airplane.jpg",
+  "region": "Европа",
+  "country": "Албания",
+  "place": "Вид с высоты",
+  "desc": "Вид на албанские горы с высоты",
+  "visible": true,
+  "order": 1001,
+  "tags": ["панорама", "природа"]
+}</code></pre>
+
+<h3>3. Фрагмент куска <code>gallery-1.json</code> (начало)</h3>
+<pre><code>[
+  {
+    "src": "gallery/albania/DSC2611_Albania_airplane.jpg",
+    "region": "Европа",
+    "country": "Албания",
+    "place": "Вид с высоты",
+    "desc": "Вид на албанские горы с высоты",
+    "visible": true,
+    "order": 1001,
+    "tags": ["панорама", "природа"]
+  },
+  {
+    "src": "gallery/albania/DSC2645_Albania_Durres.jpg",
+    ...
+  }
+]</code></pre>
+<p class="muted">Каждый кусок — самостоятельный валидный JSON-массив; граница проходит между записями, объект никогда не разрезается.</p>
+
+<h3>4. Проверка результата в PowerShell</h3>
+<pre><code># посчитать записи в каждом куске
+Get-ChildItem parts\gallery-*.json | ForEach-Object {
+  $n = (Get-Content $_ -Raw | ConvertFrom-Json).Count
+  "{0}: {1} items" -f $_.Name, $n
+}
+
+# вывести gallery-1.json: 74 items
+# вывести gallery-2.json: 73 items
+# вывести gallery-3.json: 73 items</code></pre>
+
+<h3>5. Пример предупреждения: частей больше, чем записей</h3>
+<div class="note warn">
+<pre style="margin:0"><code>WARNING: Parts (5) &gt; items (3). Clamping Parts to 3.</code></pre>
+</div>
+
+<h3>6. Пример ошибки: источник не найден</h3>
+<div class="note err">
+<pre style="margin:0"><code>Resolve-Path : Cannot find path
+'D:\...\scripts\gallery_json_delivery\..\..\data\ru\gallery.json'
+because it does not exist.</code></pre>
+</div>
+
+<h3>7. Пример ошибки: пустой JSON</h3>
+<div class="note err">
+<pre style="margin:0"><code>Exception: Source JSON is empty or not an array</code></pre>
+</div>
+
+<h3>8. Пример: <code>PARTS=1</code> (один кусок = копия всего массива)</h3>
+<pre><code>PS&gt; set PARTS=1 &amp;&amp; split-gallery-json.bat
+
+  D:\...\parts\gallery-1.json  (220 items)
+
+Done. 220 items -&gt; 1 parts in D:\...\parts</code></pre>
+
+<hr>
+
+<h2 id="notes">Замечания</h2>
+<ul>
+  <li>Батник вызывает PowerShell с <code>-NoProfile -ExecutionPolicy Bypass</code> — обходит профиль и политику выполнения, чтобы скрипт запускался без ручной настройки.</li>
+  <li><code>pause</code> в конце батника оставляет окно открытым, чтобы увидеть результат.</li>
+  <li>Скрипт не «исправляет» порядок записей: если в оригинале они лежат не по <code>order</code>, куски будут в том же порядке, что и оригинал.</li>
+</ul>
+
+<p class="muted" style="margin-top:2rem;font-size:.85rem;">README для <code>gallery_json_delivery</code></p>
+
+</main>
+</body>
+</html>

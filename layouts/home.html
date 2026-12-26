@@ -107,7 +107,11 @@
     </div>
 
     <div class="card-grid">
-        {{ range first 4 (sort . "order" "desc") }}
+{{ $now := now.Format "2006-01-02" }}
+{{ $future := where . "date" "<=" $now }}
+{{ range first 4 (sort $future "order" "desc") }}
+
+
         {{ $isExt := hasPrefix .url "http" }}
         {{ $imgIsExt := hasPrefix .image "http" }}
         {{ $hasUrl := .url }}
@@ -118,6 +122,7 @@
              data-title="{{ .title }}"
              data-desc="{{ .desc }}"
              data-text="{{ .text }}"
+	     data-btn-title="{{ .btntitle }}" 	
              data-date="{{ .date | time.Format "2 января 2006" }}"
              data-image="{{ if $imgIsExt }}{{ .image }}{{ else }}{{ .image | relURL }}{{ end }}"
              data-url="{{ if $hasUrl }}{{ if $isExt }}{{ .url }}{{ else }}{{ .url | relLangURL }}{{ end }}{{ end }}"

@@ -71,8 +71,8 @@ main_title_block_gallery_1 = "Gallery"
 main_title_block_gallery_2 = "My original travel photos"
 main_btn_block_gallery_1 = "All photos"
 
-main_title_block_feed_1 = "What's new"
-main_title_block_feed_2 = "Latest updates"
+main_title_block_feed_1 = "News"
+main_title_block_feed_2 = "What's new in the world of travel and on our site"
 main_feed_title_modal = "Read more"
 main_feed_title_modal_close = "Close"
 

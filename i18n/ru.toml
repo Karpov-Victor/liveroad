@@ -72,8 +72,8 @@ main_title_block_gallery_1 = "Галерея"
 main_title_block_gallery_2 = "Мои авторские фотографии из поездок"
 main_btn_block_gallery_1 = "Все фото"
 
-main_title_block_feed_1 = "Что нового"
-main_title_block_feed_2 = "Последние обновления сайта"
+main_title_block_feed_1 = "Новости"
+main_title_block_feed_2 = "Что нового в мире путешествий и на сайте"
 main_feed_title_modal = "Подробнее"
 main_feed_title_modal_close = "Закрыть"
 

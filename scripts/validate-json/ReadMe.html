@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README — validate-gallery-json</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --border: #d0d7de;
+    --code-bg: #f6f8fa;
+    --accent: #0969da;
+    --ok: #1a7f37;
+    --warn: #9a6700;
+    --err: #cf222e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8d96a0;
+      --border: #30363d;
+      --code-bg: #161b22;
+      --accent: #4493f8;
+      --ok: #3fb950;
+      --warn: #d29922;
+      --err: #f85149;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 920px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; border-bottom: 1px solid var(--border); padding-bottom: .5rem; }
+  h2 { font-size: 1.35rem; margin: 2rem 0 .75rem; border-bottom: 1px solid var(--border); padding-bottom: .35rem; }
+  h3 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    font-size: .9em;
+    background: var(--code-bg);
+    padding: .1em .35em;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+    font-size: .88rem;
+    line-height: 1.5;
+  }
+  pre code { background: none; padding: 0; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; }
+  th, td { border: 1px solid var(--border); padding: .5rem .75rem; text-align: left; vertical-align: top; }
+  th { background: var(--code-bg); }
+  ul, ol { padding-left: 1.4rem; }
+  .note {
+    border-left: 4px solid var(--accent);
+    background: var(--code-bg);
+    padding: .75rem 1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1rem 0;
+  }
+  .warn { border-left-color: var(--warn); }
+  .err  { border-left-color: var(--err); }
+  .ok   { border-left-color: var(--ok); }
+  .toc { background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; }
+  .toc ul { margin: .25rem 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>validate-gallery-json</h1>
+<p class="muted">Валидация переводных JSON-файлов галереи относительно русского оригинала</p>
+
+<nav class="toc">
+  <strong>Содержание</strong>
+  <ul>
+    <li><a href="#purpose">Что делает</a></li>
+    <li><a href="#location">Расположение и обрабатываемые файлы</a></li>
+    <li><a href="#files">Состав</a></li>
+    <li><a href="#run">Как запускать</a></li>
+    <li><a href="#how">Как работает</a></li>
+    <li><a href="#checks">Что проверяется</a></li>
+    <li><a href="#stats">Статистика</a></li>
+    <li><a href="#output">Пример вывода</a></li>
+    <li><a href="#exit">Коды возврата</a></li>
+    <li><a href="#config">Настройка</a></li>
+    <li><a href="#requirements">Требования</a></li>
+  </ul>
+</nav>
+
+<h2 id="purpose">Что делает</h2>
+<p>Скрипт проверяет <strong>переводные файлы галереи</strong> (например, <code>en\gallery.json</code>, <code>de\gallery.json</code>) на соответствие <strong>русскому оригиналу</strong> <code>ru\gallery.json</code>. Проверяются:</p>
+<ul>
+  <li>валидность JSON и то, что корневой элемент — массив;</li>
+  <li>количество записей;</li>
+  <li>набор ключей и типы значений <strong>по каждой записи</strong> относительно её оригинала (сопоставление по <code>order</code>);</li>
+  <li>наличие/лишние записи по <code>order</code>;</li>
+  <li>совпадение <code>src</code> у записи с тем же <code>order</code>;</li>
+  <li>что <code>tags</code> — массив строк;</li>
+  <li>дубли <code>order</code> внутри файла;</li>
+  <li>множества <code>src</code> и <code>order</code> в целом.</li>
+</ul>
+<div class="note ok">Оригинал <code>ru\gallery.json</code> <strong>никогда не изменяется</strong> — только читается. Скрипт ничего не пишет на диск.</div>
+
+<h2 id="location">Расположение и обрабатываемые файлы</h2>
+<p><strong>Папка скриптов:</strong></p>
+<pre><code>D:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\scripts\gallery_json_delivery\</code></pre>
+<p><strong>Оригинал:</strong></p>
+<pre><code>d:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\data\ru\gallery.json</code></pre>
+<p><strong>Переводы:</strong> <code>data\&lt;lang&gt;\&lt;файл&gt;</code>, где <code>&lt;lang&gt;</code> — код языка (<code>en</code>, <code>de</code>, …), <code>&lt;файл&gt;</code> — имя, указанное при запуске.</p>
+<p>Пути заданы <strong>относительно папки скрипта</strong>: <code>..\..\data</code>.</p>
+
+<h2 id="files">Состав</h2>
+<table>
+  <thead><tr><th>Файл</th><th>Назначение</th></tr></thead>
+  <tbody>
+    <tr><td><code>validate-gallery-json.ps1</code></td><td>PowerShell-скрипт проверки</td></tr>
+    <tr><td><code>validate-gallery-json.bat</code></td><td>Батник-обёртка: принимает файл и список языков</td></tr>
+  </tbody>
+</table>
+
+<h2 id="run">Как запускать</h2>
+<p>Из папки скрипта:</p>
+<pre><code>cd D:\My_Doc\Programming\WEB\hugo\liveroad\liveroad-hugo\scripts\gallery_json_delivery\
+validate-gallery-json.bat gallery.json ru,en,de</code></pre>
+
+<h3>Аргументы</h3>
+<table>
+  <thead><tr><th>Аргумент</th><th>Описание</th></tr></thead>
+  <tbody>
+    <tr><td><code>файл</code></td><td>Имя файла, одинаковое для всех языков (например, <code>gallery.json</code>)</td></tr>
+    <tr><td><code>языки</code></td><td>Список кодов языков <strong>через запятую</strong> или <strong>через пробел</strong>: <code>ru,en,de</code> или <code>ru en de</code></td></tr>
+  </tbody>
+</table>
+
+<div class="note">
+  <strong>ru всегда эталон.</strong> Даже если не указать <code>ru</code>, скрипт автоматически добавит его первым — оригинал нужен для сравнения.
+</div>
+
+<h3>Примеры</h3>
+<pre><code># проверить английский и немецкий
+validate-gallery-json.bat gallery.json en,de
+
+# проверить несколько языков через пробел
+validate-gallery-json.bat gallery.json en de fr
+
+# проверить только русский (сверит сам с собой)
+validate-gallery-json.bat gallery.json ru</code></pre>
+
+<h2 id="how">Как работает</h2>
+<ol>
+  <li><strong>Читает оригинал</strong> <code>data\ru\&lt;файл&gt;</code> и строит эталон:
+    <ul>
+      <li>множество всех ключей и допустимых типов по всем записям;</li>
+      <li>словарь <code>order → запись</code>;</li>
+      <li>отсортированные множества <code>src</code> и <code>order</code>.</li>
+    </ul>
+  </li>
+  <li><strong>Для каждого языка</strong> из списка:
+    <ul>
+      <li>читает <code>data\&lt;lang&gt;\&lt;файл&gt;</code>;</li>
+      <li>строит словарь <code>order → запись</code> (ловит дубли <code>order</code>);</li>
+      <li>сравнивает <strong>каждую запись с её оригиналом</strong> по <code>order</code>: набор ключей, типы, <code>src</code>, <code>tags</code>;</li>
+      <li>сравнивает множества <code>src</code> и <code>order</code> целиком (ловит пропажи и лишние);</li>
+      <li>считает статистику и печатает отчёт.</li>
+    </ul>
+  </li>
+  <li><strong>Печатает итог</strong> по всем языкам и возвращает код <code>0</code> или <code>1</code>.</li>
+</ol>
+
+<div class="note warn">
+  <strong>Важно про ключи.</strong> Набор ключей сравнивается <strong>по каждой записи с её оригиналом</strong>, а не «глобально разрешённые ключи». Поэтому <code>country_owner</code>, который в оригинале есть только у части записей (Борнео, Дагестан, Ватикан…), не считается «лишним» там, где он есть в оригинале, и считается ошибкой, если пропал или появился там, где его в оригинале нет.
+</div>
+
+<h2 id="checks">Что проверяется</h2>
+<table>
+  <thead><tr><th>Проверка</th><th>Сообщение (пример)</th></tr></thead>
+  <tbody>
+    <tr><td>Корректность JSON</td><td><code>НЕКОРРЕКТНЫЙ JSON: …</code></td></tr>
+    <tr><td>Количество записей</td><td><code>количество: ожидалось 220, получено 219</code></td></tr>
+    <tr><td>Дубли <code>order</code></td><td><code>запись[12]: дублирующийся order 1005</code></td></tr>
+    <tr><td>Пропавшие <code>order</code></td><td><code>order 1005: отсутствует в en</code></td></tr>
+    <tr><td>Лишние <code>order</code></td><td><code>order 9999: лишний в en</code></td></tr>
+    <tr><td>Отсутствующие ключи</td><td><code>order 1401 (запись[85]): отсутствуют ключи: country_owner</code></td></tr>
+    <tr><td>Лишние ключи</td><td><code>order 1001 (запись[0]): лишние ключи: country_owner</code></td></tr>
+    <tr><td>Несовпадение типа</td><td><code>order 1001 (запись[0]).desc: тип String не совпадает с оригиналом (Object)</code></td></tr>
+    <tr><td><code>tags</code> не массив / не строки</td><td><code>order 1001 (запись[0]): tags не является массивом</code></td></tr>
+    <tr><td><code>src</code> не совпадает с оригиналом</td><td><code>order 1001 (запись[0]).src: '…' не совпадает с оригиналом '…'</code></td></tr>
+    <tr><td><code>src</code> отсутствует / лишний</td><td><code>src отсутствуют: …</code>, <code>src лишние: …</code></td></tr>
+  </tbody>
+</table>
+
+<h2 id="stats">Статистика</h2>
+<p>В отчёте выводятся:</p>
+<ul>
+  <li><strong>по оригиналу</strong>: число записей, уникальных <code>src</code> и <code>order</code>, число ключей в схеме и их список;</li>
+  <li><strong>по каждому языку</strong>:
+    <ul>
+      <li><code>записей: всего / ок / с ошибками</code>;</li>
+      <li><code>src: уникальных / отсутствует / лишних</code>;</li>
+      <li><code>order: уникальных / отсутствует / лишних</code>;</li>
+      <li>разбивка ошибок <strong>по полям</strong>: <code>нет:country_owner</code>, <code>лишний:country_owner</code>, <code>тип:desc</code>, <code>src:несовпадение</code>, <code>order:отсутствует</code>, <code>order:лишний</code>, <code>order:дубль</code>, <code>tags</code>, <code>количество</code>;</li>
+    </ul>
+  </li>
+  <li><strong>итог</strong> по всем языкам: сколько файлов ок/с ошибками, сколько записей всего и сколько ок/с ошибками.</li>
+</ul>
+
+<h2 id="output">Пример вывода</h2>
+
+<h3>Успешная проверка</h3>
+<pre><code>ОРИГИНАЛ: D:\...\data\ru\gallery.json
+  записей=220, уникальных src=220, уникальных order=220, ключей в схеме=7
+  ключи: country, country_owner, desc, order, place, region, src, tags, visible
+
+=== [ru] gallery.json ===
+  ОК  (220 записей, структура совпадает с ru)
+  записей: всего=220, ок=220, с ошибками=0
+  src: уникальных=220, отсутствует=0, лишних=0
+  order: уникальных=220, отсутствует=0, лишних=0
+
+=== [en] gallery.json ===
+  ОК  (220 записей, структура совпадает с ru)
+  записей: всего=220, ок=220, с ошибками=0
+  src: уникальных=220, отсутствует=0, лишних=0
+  order: уникальных=220, отсутствует=0, лишних=0
+
+========== ИТОГ ==========
+записей в оригинале : 220  (уникальных src=220, уникальных order=220)
+языков              : 2
+файлов ок / с ошибками : 2 / 0
+записей всего       : 440
+записей ок / с ошибками : 440 / 0
+ВСЕ ПРОВЕРКИ ПРОЙДЕНЫ</code></pre>
+
+<h3>Проверка с ошибками</h3>
+<pre><code>=== [de] gallery.json ===
+  ОШИБКИ (3 сообщения, проблемных записей 2 из 220):
+    - order 1401 (запись[85]): отсутствуют ключи: country_owner
+    - order 1001 (запись[0]): лишние ключи: country_owner
+    - order 1005 (запись[4]).desc: тип String не совпадает с оригиналом (Object)
+  записей: всего=220, ок=218, с ошибками=2
+  src: уникальных=220, отсутствует=0, лишних=0
+  order: уникальных=220, отсутствует=0, лишних=0
+  по полям:
+    лишний:country_owner   1
+    нет:country_owner      1
+    тип:desc               1
+
+========== ИТОГ ==========
+...
+ПРОВЕРКА НЕ ПРОЙДЕНА</code></pre>
+
+<h2 id="exit">Коды возврата</h2>
+<table>
+  <thead><tr><th>Код</th><th>Значение</th></tr></thead>
+  <tbody>
+    <tr><td><code>0</code></td><td>Все проверки пройдены (<code>ВСЕ ПРОВЕРКИ ПРОЙДЕНЫ</code>)</td></tr>
+    <tr><td><code>1</code></td><td>Есть ошибки (<code>ПРОВЕРКА НЕ ПРОЙДЕНА</code>)</td></tr>
+    <tr><td><code>2</code></td><td>Неверные аргументы (батник)</td></tr>
+  </tbody>
+</table>
+<p>Удобно для CI: можно вешать на <code>%ERRORLEVEL%</code>.</p>
+
+<h2 id="config">Настройка</h2>
+<ul>
+  <li><strong>Путь к данным</strong> — <code>Join-Path $ScriptDir '..\..\data'</code> в <code>.ps1</code>.</li>
+  <li><strong>Оригинал</strong> — всегда <code>data\ru\&lt;файл&gt;</code>.</li>
+  <li><strong>Список языков</strong> — аргумент при запуске (через запятую или пробел).</li>
+  <li><strong>Имя файла</strong> — аргумент при запуске, одинаковое для всех языков.</li>
+</ul>
+
+<h2 id="requirements">Требования</h2>
+<ul>
+  <li>Windows PowerShell 5.1+ или PowerShell 7+.</li>
+  <li>Права на чтение <code>data\ru\&lt;файл&gt;</code> и <code>data\&lt;lang&gt;\&lt;файл&gt;</code>.</li>
+  <li>Батник вызывает PowerShell с <code>-NoProfile -ExecutionPolicy Bypass</code>.</li>
+</ul>
+
+<hr>
+<p class="muted" style="font-size:.85rem;">README для <code>validate-gallery-json</code> · скрипты лежат в <code>scripts\gallery_json_delivery\</code></p>
+
+</main>
+</body>
+</html>

@@ -1,4 +1,38 @@
-[  
+[   
+  {
+    "image": "images/feed/0009_Vietnam.jpg",
+    "title": "Фотографии Вьетнама",
+    "desc": "В 2017 году я побывал в Вьетнаме, который проехал от Хошимина до Ханоя. Нажимайте на картчоку и перенеситесь в азиатский мир прямо сейчас",
+    "text": "",
+    "url": "/gallery/?country=Вьетнам",
+    "date": "2026-12-29",
+    "order": 9,
+    "newTab": false,
+    "modal": false
+  },
+  {
+    "image": "images/feed/0008_english.jpg",
+    "title": "Сайт на английском",
+    "desc": "Выполнен перевод всех страниц сайта на англиский язык, в том числе подписи к фото и статьи",
+    "text": "Все разделы сайта, включая подписи к фотографиям, новости и самое главное мои статьи переведены на английский язык. Надеюсь это поможет его продвижению на англоязычных просторах интернета ). Переключиться на английский можно выбрав нужный язык в меню",
+    "url": "/en",
+    "date": "2026-12-26",
+    "order": 8,
+    "newTab": false,
+    "modal": true,
+    "btntitle": "English"
+  },
+  {
+    "image": "images/feed/0006_Rome_Vatican.jpg",
+    "title": "Фотографии Ватикана",
+    "desc": "В галерею добавлены мои фотографии Ватикана - самого маленького государства в мире. Клик по карточке перенесёт вас в галерею",
+    "text": "",
+    "url": "/gallery/?country=Ватикан",
+    "date": "2026-12-26",
+    "order": 7,
+    "newTab": false,
+    "modal": false	
+  },
   {
     "image": "images/feed/0005_2026.12.22_Tajikistan.jpg",
     "title": "Новые фотографии Таджикистана",
@@ -19,14 +53,15 @@
     "date": "2026-12-09",
     "order": 5,
     "newTab": true,
-    "modal": true
+    "modal": true,
+    "btntitle": "Подробнее"
   },
   {
     "image": "images/feed/0004_2026.12.09_uzbekistan.jpg",
     "title": "Добавлены статьи про Узбекистан",
     "desc": "Что посмотреть в Узбекистане, почему пересохло аральское и много другого в цикле статей про эту страну. Уже доступны для чтения!",
     "text": "",
-    "url": "",
+    "url": "/posts/central-asia/uzbekistan/",
     "date": "2026-12-09",
     "order": 4,
     "newTab": false
@@ -35,7 +70,7 @@
     "image": "posts/europe/malta/mlt-2021-04-25-exit-the-matrix/cover.jfif",
     "title": "Добавлена статья",
     "desc": "Мальта. Выйти из «матрицы»",
-    "text": "posts/europe/malta/mlt-2021-04-25-exit-the-matrix/",
+    "text": "/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/",
     "url": "",
     "date": "2026-12-07",
     "order": 3,
@@ -44,7 +79,7 @@
   {
     "image": "images/feed/0_placeholder.jpg",
     "title": "У сайта свой домен",
-    "desc": "Теперь зайти можно по короткому имени LeveRoad.me",
+    "desc": "Сайт переехал с старого домена https://karpov-victor.github.io/liveroad-site/ на свой личный. Теперь зайти на сайт можно по короткому имени LeveRoad.me",
     "text": "",
     "url": "",
     "date": "2026-12-05",

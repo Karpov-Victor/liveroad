@@ -1,0 +1,1339 @@
+[
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC0709.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Мыс «Tip of Borneo»",
+        "desc":  "Солнце медленно опускается в Южно-Китайское море, окрашивая небо в огненные оттенки над самой северной точкой Борнео",
+        "visible":  true,
+        "order":  1408,
+        "tags":  [
+                     "природа",
+                     "море",
+                     "закат"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC0774.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Мыс «Tip of Borneo»",
+        "desc":  "Здесь, на мысе Танджунг Симпанг Менгаю, встречаются два моря — Южно-Китайское и Сулавеси, — и закат над этой встречей вод выглядит особенно драматично",
+        "visible":  true,
+        "order":  1409,
+        "tags":  [
+                     "природа",
+                     "море",
+                     "закат"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC0852.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Смотровая площадка Bukit Dungau",
+        "desc":  "Деревянная платформа на сваях выступает над зелёным морем джунглей, и с неё открывается бескрайний вид на непроходимые джунгли",
+        "visible":  true,
+        "order":  1410,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC0905.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Гора Кинабалу",
+        "desc":  "Священная гора Сабаха возвышается над зелёным океаном джунглей как древний страж",
+        "visible":  true,
+        "order":  1412,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC0923.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Парк Кинабалу",
+        "desc":  "Утром в парке лесные тропы блестят от влаги, а воздух наполнен запахом земли и папоротников",
+        "visible":  true,
+        "order":  1413,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1093.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Сабах",
+        "desc":  "Стрелиция (клюв райской  птицы) цветёт на высоком цветоносе, и её цветки смотрят в одну сторону, как стая птиц, готовящихся к отлёту",
+        "visible":  true,
+        "order":  1414,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1329.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "д. Сукау",
+        "desc":  "Крокодил в дикой природе, проплывающий в трех метрах от лодки",
+        "visible":  true,
+        "order":  1415,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1460.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Пещеры Гомантонг",
+        "desc":  "Это место, где природа показывает свою первобытную, нефильтрованную силу: камень, тьма, запах, миллионы крыльев в пещере Гомантонг",
+        "visible":  true,
+        "order":  1416,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1502.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Храм Пу Джи Си, Сандакан",
+        "desc":  "Центральный проём арки храма Пу Джи Си в Сандакане обрамлён резными драконами, чьи чешуйчатые тела извиваются вокруг опор",
+        "visible":  true,
+        "order":  1417,
+        "tags":  [
+                     "архитектура",
+                     "культура",
+                     "храм"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1700.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Rainforest Discovery Centre, Малайзия",
+        "desc":  "Лесные тропы вьются между гигантскими деревьями и выходят к небольшому водоему",
+        "visible":  true,
+        "order":  1418,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1760.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Гора Кинабалу",
+        "desc":  "Острые гранитные пики Кинабалу пронзают голубое небо Борнео",
+        "visible":  true,
+        "order":  1419,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1800.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "г.Тампарулли",
+        "desc":  "Паромная переправа через реку в городе Тапарули",
+        "visible":  true,
+        "order":  1420,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/borneo/Borneo_2026_DSC1819.jpg",
+        "region":  "Азия",
+        "country_owner":  "Малайзия",
+        "country":  "Борнео",
+        "place":  "Заповедник Тунку Абдул Рахман",
+        "desc":  "Пляж острова Мамутик",
+        "visible":  true,
+        "order":  1421,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_0176_Shenzhen.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шэньчжэнь",
+        "desc":  "Уличная парковка скутеров и велосипедов в Шэньчжэни",
+        "visible":  true,
+        "order":  1506,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "люди"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_4757_Peking.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Пекин",
+        "desc":  "Ночная цветочная композиция с фигурами крестьян в Пекине",
+        "visible":  true,
+        "order":  1507,
+        "tags":  [
+                     "природа",
+                     "город",
+                     "люди"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_4761_Peking.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Пекин",
+        "desc":  "Ночная городская иллюминация в Пекине",
+        "visible":  true,
+        "order":  1503,
+        "tags":  [
+                     "архитектура",
+                     "город",
+                     "улица"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_4775_Peking.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Пекин",
+        "desc":  "Вечерний вид на многоярусные ворота с традиционной резной крышей",
+        "visible":  true,
+        "order":  1504,
+        "tags":  [
+                     "архитектура",
+                     "храм",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0055.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Входная арка на одной из улиц Шанхая",
+        "visible":  true,
+        "order":  1505,
+        "tags":  [
+                     "архитектура",
+                     "улица",
+                     "люди",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0075.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Классические павильоны и мост через пруд в саду Юйюань",
+        "visible":  true,
+        "order":  1501,
+        "tags":  [
+                     "архитектура",
+                     "храм",
+                     "природа",
+                     "люди"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0098.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Ворота на одной из улиц Шанхая",
+        "visible":  true,
+        "order":  1502,
+        "tags":  [
+                     "архитектура",
+                     "улица",
+                     "люди",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0101.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Традиционное блюдо Шанхая сяолунбао в бамбуковой пароварке",
+        "visible":  true,
+        "order":  1508,
+        "tags":  [
+                     "еда"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0138.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Ночная панорама набережной Вайтань и небоскрёбов Пудуна с отражениями в Хуанпу",
+        "visible":  true,
+        "order":  1509,
+        "tags":  [
+                     "город",
+                     "панорама",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0142.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Историческое здание на Вайтань с куполом и колоннадой в вечерней подсветке",
+        "visible":  true,
+        "order":  1510,
+        "tags":  [
+                     "архитектура",
+                     "город",
+                     "улица"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0161.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Вечерняя улица Вайтань с автомобильным движением, фонарями и исторической застройкой",
+        "visible":  true,
+        "order":  1511,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "люди"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0185.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Здание на улице Нанкин в Шанхае - самой известной улице города",
+        "visible":  true,
+        "order":  1512,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "люди",
+                     "еда"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0198.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Внутри сувенирного магазина: скульптура дашащего паром белого дракона",
+        "visible":  true,
+        "order":  1513,
+        "tags":  [
+                     "архитектура",
+                     "город",
+                     "люди"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0203.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Поезд на магнитной подушке (маглев) у платформы вокзала",
+        "visible":  true,
+        "order":  1514,
+        "tags":  [
+                     "люди",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0216.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Пешеходная улица Нанкин с историческими фасадами и современными вывесками",
+        "visible":  true,
+        "order":  1515,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "люди",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/china/china_DSC0055_Shanghai.jpg",
+        "region":  "Азия",
+        "country":  "Китай",
+        "place":  "Шанхай",
+        "desc":  "Дракон на одном из зданий в Шанхае",
+        "visible":  true,
+        "order":  1516,
+        "tags":  [
+                     "город",
+                     "культура"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_2326_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "где-то на трассе",
+        "desc":  "Продаются бананы...",
+        "visible":  true,
+        "order":  1601,
+        "tags":  [
+                     "природа",
+                     "еда"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_2515_PS.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Карибское море",
+        "desc":  "Кораллы на каменистом берегу",
+        "visible":  true,
+        "order":  1602,
+        "tags":  [
+                     "природа",
+                     "море"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_2792_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Сьенфуэгос",
+        "desc":  "Продавец сладостей на фоне стойки с леденцами",
+        "visible":  true,
+        "order":  1603,
+        "tags":  [
+                     "люди",
+                     "еда",
+                     "улица"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_3040_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Сантьяго де Куба",
+        "desc":  "Рынок экзотических фруктов: гуанабана, маракуйя, цитрусовые",
+        "visible":  true,
+        "order":  1604,
+        "tags":  [
+                     "еда",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_3265_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана",
+        "desc":  "Прилавок с крупой, фасолью и кукурузой на рынке",
+        "visible":  true,
+        "order":  1605,
+        "tags":  [
+                     "еда",
+                     "улица"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_1100D_MG_3517_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Тринидад",
+        "desc":  "Уличные музыканты с гитарами и барабанами",
+        "visible":  true,
+        "order":  1606,
+        "tags":  [
+                     "люди",
+                     "улица"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC0944_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана",
+        "desc":  "Жёлтый ретро-автомобиль Chevrolet на улице Гаваны",
+        "visible":  true,
+        "order":  1607,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1011_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана",
+        "desc":  "Ретро-автомобили совсем не редкость на кубинских улицах",
+        "visible":  true,
+        "order":  1608,
+        "tags":  [
+                     "улица",
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1083_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана",
+        "desc":  "Капитолий Гаваны с пальмами и скульптурой",
+        "visible":  true,
+        "order":  1609,
+        "tags":  [
+                     "архитектура",
+                     "город",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1288_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана",
+        "desc":  "Панорама Гаваны с набережной и заливом в солнечный день",
+        "visible":  true,
+        "order":  1610,
+        "tags":  [
+                     "город",
+                     "панорама",
+                     "море",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1597_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Сьенфуэгос",
+        "desc":  "Административное здание в центре города",
+        "visible":  true,
+        "order":  1611,
+        "tags":  [
+                     "еда",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1618_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "Местный житель не позирует,а  живет своей обычной жизнью",
+        "visible":  true,
+        "order":  1612,
+        "tags":  [
+                     "море",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1694_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "Крепость",
+        "visible":  true,
+        "order":  1613,
+        "tags":  [
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1796_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Гавана, Куба",
+        "desc":  "Водопад в джунглях",
+        "visible":  true,
+        "order":  1614,
+        "tags":  [
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1839_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "Водопад в джунглях",
+        "visible":  true,
+        "order":  1615,
+        "tags":  [
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1989_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "Закат на Кубе",
+        "visible":  true,
+        "order":  1616,
+        "tags":  [
+                     "природа",
+                     "вода",
+                     "закат"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC2104_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "Сьенфуэгос",
+        "desc":  "Местный житель моет свою «ласточку»",
+        "visible":  true,
+        "order":  1617,
+        "tags":  [
+                     "улица",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_P780_317_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "вид из окна на Карибское море",
+        "visible":  true,
+        "order":  1618,
+        "tags":  [
+                     "природа",
+                     "море",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_P780_626_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "",
+        "desc":  "Кубинский натюрморт",
+        "visible":  true,
+        "order":  1619,
+        "tags":  [
+                     "культура",
+                     "еда"
+                 ]
+    },
+    {
+        "src":  "gallery/cuba/Cuba_D5100_DSC1453_.jpg",
+        "region":  "Другие",
+        "country":  "Куба",
+        "place":  "ферма крокодилов",
+        "desc":  "Крокодил на ферме еще не знает какая судьба у него впереди",
+        "visible":  true,
+        "order":  1620,
+        "tags":  [
+                     "культура",
+                     "еда"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5700_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Волны разбиваются о прибрежные скалы у берегов Пафоса.",
+        "visible":  true,
+        "order":  1701,
+        "tags":  [
+                     "море",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5732_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Золотой закат над морем у Пафоса: солнце отражается в воде, а каменистый берег тонет в тёплом свете.",
+        "visible":  true,
+        "order":  1702,
+        "tags":  [
+                     "закат",
+                     "море",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5854_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Античные руины Пафоса: упавшие колонны среди камней",
+        "visible":  true,
+        "order":  1703,
+        "tags":  [
+                     "история",
+                     "архитектура",
+                     "культура"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5905_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Жизнь местных жителей на набережной Пафоса",
+        "visible":  true,
+        "order":  1704,
+        "tags":  [
+                     "город",
+                     "люди",
+                     "море"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5978_Cyprus_Larnaka.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Ларнака",
+        "desc":  "Ночная Ларнака: древние крепостные стены, подсвеченные фонарями",
+        "visible":  true,
+        "order":  1705,
+        "tags":  [
+                     "город",
+                     "ночь",
+                     "море",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5988_Cyprus_Cape_Greco.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Мыс Греко",
+        "desc":  "Бирюзовая бухта мыса Греко: прозрачная вода, скалистый берег и узкая тропинка вдоль обрыва.",
+        "visible":  true,
+        "order":  1706,
+        "tags":  [
+                     "море",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6025_Cyprus_Cape_Greco.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Мыс Греко",
+        "desc":  "Пляж мыса Греко: синие зонтики, бирюзовая вода и множество отдыхающих под жарким солнцем.",
+        "visible":  true,
+        "order":  1707,
+        "tags":  [
+                     "море",
+                     "люди",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6083_Cyprus_Cape_Greco.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Мыс Греко",
+        "desc":  "Лодки в прозрачной лазурной бухте мыса Греко, окружённой скалистыми берегами.",
+        "visible":  true,
+        "order":  1708,
+        "tags":  [
+                     "море",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6147_Cyprus_ship_Protaros-Capo_Greco.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Протарас — Мыс Греко",
+        "desc":  "Дайвер исследует подводный мир у берегов Кипра",
+        "visible":  true,
+        "order":  1709,
+        "tags":  [
+                     "море",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6211_Cyprus_Larnaka.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Ларнака",
+        "desc":  "Закат на деревянном пирсе Ларнаки: старинные фонари в золотых лучах заходящего солнца",
+        "visible":  true,
+        "order":  1710,
+        "tags":  [
+                     "закат",
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6239_Cyprus_Ayia_Napa.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Айя-Напа",
+        "desc":  "Пляж Айя-Напы: цивильный и дикие пляжи сосествуют рядом друг с другом.",
+        "visible":  true,
+        "order":  1711,
+        "tags":  [
+                     "море",
+                     "люди",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6277_Cyprus_Ayia_Napa.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Айя-Напа",
+        "desc":  "Скалистые берега Айя-Напы",
+        "visible":  true,
+        "order":  1712,
+        "tags":  [
+                     "море",
+                     "природа",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6349_Cyprus_Ayia_Napa.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Айя-Напа",
+        "desc":  "Скалистые берега Айя-Напы на закате",
+        "visible":  true,
+        "order":  1713,
+        "tags":  [
+                     "море"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC6377_Cyprus_Ayia_Napa.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Айя-Напа",
+        "desc":  "Скалы Айя-Напы - излюбленное место молодожёнов для фотосессии",
+        "visible":  true,
+        "order":  1714,
+        "tags":  [
+                     "закат",
+                     "люди",
+                     "море"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5754_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Маяк возле города Пафос",
+        "visible":  true,
+        "order":  1715,
+        "tags":  [
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/cyprus-southern/DSC5816_Cyprus_Paphos.jpg",
+        "region":  "Европа",
+        "country":  "Кипр (южный)",
+        "place":  "Пафос",
+        "desc":  "Синеголовник приморский (Eryngium maritimum) — колючие соцветия-шарики на фоне моря",
+        "visible":  true,
+        "order":  1716,
+        "tags":  [
+                     "панорама",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7343_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Панорама Праги с высоты: черепичные крыши исторического центра на переднем плане и современные стеклянные башни на горизонте.",
+        "visible":  true,
+        "order":  1801,
+        "tags":  [
+                     "город",
+                     "панорама",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7355_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Уютный пражский сквер и нарядные особняки с башенками в стиле неоренессанс.",
+        "visible":  true,
+        "order":  1802,
+        "tags":  [
+                     "архитектура",
+                     "город",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7393_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Вацлавская площадь, Прага",
+        "desc":  "Национальный музей и конная статуя святого Вацлава на Вацлавской площади — сердце чешской истории и символ Праги.",
+        "visible":  true,
+        "order":  1803,
+        "tags":  [
+                     "история",
+                     "культура",
+                     "архитектура",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7413_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Оживлённая пражская улица",
+        "visible":  true,
+        "order":  1804,
+        "tags":  [
+                     "город",
+                     "улица",
+                     "люди",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7469_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "р. Влтава, Прага",
+        "desc":  "Вид на Пражский град и собор Святого Вита через Влтаву",
+        "visible":  true,
+        "order":  1805,
+        "tags":  [
+                     "река",
+                     "панорама",
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7485_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Карлов мост, Прага",
+        "desc":  "Карлов мост и Староместская мостовая башня над Влтавой",
+        "visible":  true,
+        "order":  1806,
+        "tags":  [
+                     "река",
+                     "архитектура",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7488_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "р. Влтава, Прага",
+        "desc":  "Пражский град в обрамлении зелёных ветвей",
+        "visible":  true,
+        "order":  1807,
+        "tags":  [
+                     "река",
+                     "панорама",
+                     "природа",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7496_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "р. Влтава, Прага",
+        "desc":  "Золотой вечер над Влтавой: лодка, белые лебеди и силуэт Пражского града с собором на холме.",
+        "visible":  true,
+        "order":  1808,
+        "tags":  [
+                     "река",
+                     "закат",
+                     "город",
+                     "панорама"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7534_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Сумерки на пражской улице: тёплые фонари и старинные фасады засыпающего города",
+        "visible":  true,
+        "order":  1809,
+        "tags":  [
+                     "город",
+                     "ночь",
+                     "улица",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7564_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "р. Влтава, Прага",
+        "desc":  "Набережная Влтавы и здание Национального театра",
+        "visible":  true,
+        "order":  1810,
+        "tags":  [
+                     "река",
+                     "архитектура",
+                     "город"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7626_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Карлов мост и Староместская мостовая башня над Влтавой",
+        "visible":  true,
+        "order":  1811,
+        "tags":  [
+                     "панорама",
+                     "город",
+                     "архитектура",
+                     "река"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7648_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Карлов мост и Староместская мостовая башня над Влтавой",
+        "visible":  true,
+        "order":  1812,
+        "tags":  [
+                     "панорама",
+                     "город",
+                     "архитектура",
+                     "река"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7732_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Телескоп в пражской обсерватории доступен всем посетителям",
+        "visible":  true,
+        "order":  1813,
+        "tags":  [
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7752_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Прага",
+        "desc":  "Вид на Прагу",
+        "visible":  true,
+        "order":  1814,
+        "tags":  [
+                     "город",
+                     "панорама"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7862_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "Национальный театр, Прага",
+        "desc":  "Национальный театр в Праге - монументальное сооружение в стиле неоренессанс, расположенное на берегу Влтавы",
+        "visible":  true,
+        "order":  1815,
+        "tags":  [
+                     "город",
+                     "улица",
+                     "ночь"
+                 ]
+    },
+    {
+        "src":  "gallery/czech-republic/DSC7988_Prague.jpg",
+        "region":  "Европа",
+        "country":  "Чехия",
+        "place":  "р. Влтава, Прага",
+        "desc":  "Трамвайчик на улицах чешской столицы",
+        "visible":  true,
+        "order":  1816,
+        "tags":  [
+                     "город",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10069_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Дагестан",
+        "country_owner":  "Россия",
+        "desc":  "Крупы из которых готовятся национальные блюда Дагестана",
+        "visible":  true,
+        "order":  1901,
+        "tags":  [
+                     "еда",
+                     "культура"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10187_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Бархан Сарыкум",
+        "country_owner":  "Россия",
+        "desc":  "Золотистый бархан Сарыкум с изящной гребневой линией - самый большой бархан Европы",
+        "visible":  true,
+        "order":  1902,
+        "tags":  [
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10392_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Чиркейская ГЭС",
+        "country_owner":  "Россия",
+        "desc":  "Арочная плотина Чиркейской ГЭС в Сулакском каньоне",
+        "visible":  true,
+        "order":  1903,
+        "tags":  [
+                     "горы",
+                     "архитектура",
+                     "вода"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10421_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Чиркейское водохранилище",
+        "country_owner":  "Россия",
+        "desc":  "Бирюзовая гладь Чиркейского водохранилища в Сулакском каньоне",
+        "visible":  true,
+        "order":  1904,
+        "tags":  [
+                     "вода",
+                     "горы",
+                     "природа",
+                     "панорама"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10832_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Чиркейское водохранилище",
+        "country_owner":  "Россия",
+        "desc":  "Чиркейское водохранилище - крупнейший искусственный водоём Северного Кавказа",
+        "visible":  true,
+        "order":  1905,
+        "tags":  [
+                     "вода",
+                     "горы",
+                     "природа",
+                     "панорама"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10843_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Горный Дагестан",
+        "country_owner":  "Россия",
+        "desc":  "Живописные слоистые хребты и зелёные долины горного Дагестана",
+        "visible":  true,
+        "order":  1906,
+        "tags":  [
+                     "горы",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10925_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Чиркейское водохранилище",
+        "country_owner":  "Россия",
+        "desc":  "Скалистые склоны и белые облака отражаются в изумрудной воде Чиркейского водохранилища",
+        "visible":  true,
+        "order":  1907,
+        "tags":  [
+                     "вода",
+                     "горы",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC10987_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Горный Дагестан",
+        "country_owner":  "Россия",
+        "desc":  "Национальная посуда Дагестана - медный чайник и стаканчик",
+        "visible":  true,
+        "order":  1908,
+        "tags":  [
+                     "еда",
+                     "культура"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11215_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Матласское плато",
+        "country_owner":  "Россия",
+        "desc":  "Вид на горы с Матласского плато",
+        "visible":  true,
+        "order":  1909,
+        "tags":  [
+                     "горы",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11227_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Матласское плато",
+        "country_owner":  "Россия",
+        "desc":  "Золотой закат над террасными склонами Матлаского плато",
+        "visible":  true,
+        "order":  1910,
+        "tags":  [
+                     "закат",
+                     "горы",
+                     "панорама"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11269_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Матласское плато",
+        "country_owner":  "Россия",
+        "desc":  "Панорама горной долины Дагестана",
+        "visible":  true,
+        "order":  1911,
+        "tags":  [
+                     "горы",
+                     "панорама",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11323_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Водопад Тобот",
+        "country_owner":  "Россия",
+        "desc":  "Водопад Тобот, низвергающийся тонкой струёй с огромной отвесной скалы в ущелье Хунзахского плато.",
+        "visible":  true,
+        "order":  1912,
+        "tags":  [
+                     "горы",
+                     "панорама",
+                     "природа"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11465_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Горный аул",
+        "country_owner":  "Россия",
+        "desc":  "Горный аул Дагестана: плотная россыпь домов с разноцветными крышами",
+        "visible":  true,
+        "order":  1913,
+        "tags":  [
+                     "город",
+                     "горы",
+                     "архитектура"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11568_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Аул Гамсутль",
+        "country_owner":  "Россия",
+        "desc":  "Руины старинного горного аула-призрака Гамсутль на скалистом склоне под чистым голубым небом.",
+        "visible":  true,
+        "order":  1914,
+        "tags":  [
+                     "история",
+                     "горы"
+                 ]
+    },
+    {
+        "src":  "gallery/dagestan/DSC11702_Dagestan.jpg",
+        "region":  "СНГ",
+        "country":  "Дагестан",
+        "place":  "Гуниб",
+        "country_owner":  "Россия",
+        "desc":  "Село Гуниб расположенное в горах, переводится как «куча камней»",
+        "visible":  true,
+        "order":  1915,
+        "tags":  [
+                     "горы",
+                     "панорама",
+                     "природа"
+                 ]
+    }
+]
