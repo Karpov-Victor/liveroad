@@ -25,7 +25,7 @@ defaultContentLanguageInSubdir = false
 home = ['html', 'rss', 'json']
 
 [params]
-  countries_count = 27 	# количество посещенных стран
+  countries_count = 30 	# количество посещенных стран
   years_traveling = 15 	# сколько лет активно путешествую
   reports = 85			# сколько статей и отчетов написал
   show_future_tours = true  # или false, чтобы скрыть туры и показать заглушку
