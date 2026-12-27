@@ -7,6 +7,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
 
+
+<meta property="og:image" content="{{ "images/LiveRoad_logo_2.jpg" | absURL }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ .Description | default .Summary }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ "images/LiveRoad_logo_2.jpg" | absURL }}">
+
 {{ if not hugo.IsServer }}
 
 <!-- Yandex.Metrika counter -->
@@ -28,7 +37,7 @@
 
 
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="base" content="{{ "/" | relURL }}">
+ <meta name="base" content="{{ "/" | relURL }}">
   
 <title>
 {{- if .IsHome -}}
