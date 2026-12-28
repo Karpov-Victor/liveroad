@@ -907,6 +907,35 @@ text-align: center;
 margin: 0 auto 8px;   /* больше между p и картинкой */
 }
 
+/* ===== Спиннер загрузки картинки в лайтбоксе ===== */
+.lb-loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 5;
+  border-radius: 8px;
+}
+
+.lb-loader[hidden] {
+  display: none !important;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffb703;   /* ваш акцентный цвет */
+  border-radius: 50%;
+  animation: lb-spin 0.9s linear infinite;
+}
+
+@keyframes lb-spin {
+  to { transform: rotate(360deg); }
+}
+
 /* ===== Галерея конец===== */
 
 
@@ -3113,7 +3142,6 @@ footer {
 }
 
 #feed .card-body p {
-  -webkit-line-clamp: 5;   /* было 2 — больше строк описания */
   font-size: .85rem;
 }
 
@@ -3297,5 +3325,15 @@ background: #FAF7F2;
 /* ===== начало Не показывать кнопку "подробнее" в модальном окне в feed на главной странице ===== */
 .feed-modal-actions [hidden] {
   display: none !important;
-/* ===== конец Не показывать кнопку "подробнее" в модальном окне в feed на главной странице ===== */
+}
+
+#feed .card-body p,
+#fresh .card-body p {
+-webkit-line-clamp: 4;   /* было 2 — больше строк описания */
+}
+
+
+#fresh .card,
+#feed .card {
+  min-height: 360px;
 }

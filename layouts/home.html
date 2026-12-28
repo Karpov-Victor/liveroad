@@ -6,7 +6,7 @@
 <!-- ===== КАРУСЕЛЬ-МЕНЮ ===== -->
 <div class="carousel" id="top">
   <!-- Первый слайд с высоким приоритетом -->
-  <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.jpg" | relURL }}')">
+  <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.webp" | relURL }}')">
     <a href="{{ "about/" | relLangURL }}">
       <span class="kicker">LiveRoad</span>
       <h1>{{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }}</h1>
@@ -16,7 +16,7 @@
   </div>
 
   <!-- Остальные слайды (картинки задаются через data-background) -->
-  <div class="slide" data-background="{{ "images/slides/gallery.jpg" | relURL }}">
+  <div class="slide" data-background="{{ "images/slides/gallery.webp" | relURL }}">
     <a href="{{ "gallery/" | relLangURL }}">
       <span class="kicker">{{ T "main_title_gallery" }}</span>
       <h2>{{ T "main_title_gallery_h2" }}</h2>
@@ -25,7 +25,7 @@
     </a>
   </div>
 
-  <div class="slide" data-background="{{ "images/slides/tours.jpg" | relURL }}">
+  <div class="slide" data-background="{{ "images/slides/tours.webp" | relURL }}">
     <a href="#tours">
       <span class="kicker">{{ T "main_title_tours" }}</span>
       <h2>{{ T "main_title_tours_h2" }}</h2>
@@ -34,7 +34,7 @@
     </a>
   </div>
 
-  <div class="slide" data-background="{{ "images/slides/countries.jpg" | relURL }}">
+  <div class="slide" data-background="{{ "images/slides/countries.webp" | relURL }}">
     <a href="{{ "countries/" | relLangURL }}">
       <span class="kicker">{{ T "main_title_countries" }}</span>
       <h2>{{ T "main_title_countries_h2" }}</h2>
@@ -43,7 +43,7 @@
     </a>
   </div>
 
-  <div class="slide" data-background="{{ "images/slides/articles.jpg" | relURL }}">
+  <div class="slide" data-background="{{ "images/slides/articles.webp" | relURL }}">
     <a href="#fresh">
       <span class="kicker">{{ T "main_title_blog" }}</span>
       <h2>{{ T "main_title_blog_h2" }}</h2>
@@ -135,7 +135,7 @@
 
           <div class="card-img">
             <img src="{{ if $imgIsExt }}{{ .image }}{{ else }}{{ .image | relURL }}{{ end }}"
-                 alt=""
+                 alt="{{ .title }}"
                  loading="lazy"
                  onerror="this.onerror=null; this.src='{{ "images/feed/0_placeholder.jpg" | relURL }}';">
           </div>
@@ -185,6 +185,7 @@
     {{ $allowed := where .Site.RegularPages "Params.select_article" true }}
     {{ $fresh := first 2 ($allowed.ByDate.Reverse) }}
     {{ $favorites := where $allowed "Params.favorite" true }}
+    {{ $defaultCover := resources.Get "gallery/LiveRoad_logo.jpg" }}
 
     <div class="card-grid" id="fresh-grid">
 
@@ -192,31 +193,31 @@
       <div class="fresh-slot" id="slot-favorite"></div>
 
       <!-- Слоты 2–3: две самые свежие -->
-      {{ range $fresh }}
-        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
-          {{ with .Resources.GetMatch "cover.*" }}
-            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-          {{ else }}
-            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
-            {{ with $cover }}
-              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-            {{ end }}
-          {{ end }}
-          <div class="card-body">
-            {{ if and .Date .Site.Params.show_card_date }}
-              <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
-            {{ end }}
-            <h3>{{ .Title }}</h3>
-            {{ with .Description }}
-              <p>{{ . }}</p>
-            {{ else }}
-              {{ with .Summary }}
-                <p>{{ . | plainify | truncate 120 }}</p>
-              {{ end }}
-            {{ end }}
-          </div>
-        </a>
+{{ range $fresh }}
+  {{ $title := .Title }}
+  <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+    {{ with .Resources.GetMatch "cover.*" }}
+      <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
+    {{ else }}
+      {{ with $defaultCover }}
+        <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
       {{ end }}
+    {{ end }}
+    <div class="card-body">
+      {{ if and .Date .Site.Params.show_card_date }}
+        <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
+      {{ end }}
+      <h3>{{ .Title }}</h3>
+      {{ with .Description }}
+        <p>{{ . }}</p>
+      {{ else }}
+        {{ with .Summary }}
+          <p>{{ . | plainify | truncate 160 "…" true }}</p>
+        {{ end }}
+      {{ end }}
+    </div>
+  </a>
+{{ end }}
 
       <!-- Слот 4: случайная (заполняется JS) -->
       <div class="fresh-slot" id="slot-random"></div>
@@ -224,16 +225,16 @@
 
     <!-- Скрытые пулы для JS -->
     <div class="fresh-pool" id="pool-favorite" hidden>
-      {{ range $favorites }}
-        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
-          {{ with .Resources.GetMatch "cover.*" }}
-            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-          {{ else }}
-            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
-            {{ with $cover }}
-              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-            {{ end }}
-          {{ end }}
+{{ range $favorites }}
+  {{ $title := .Title }}
+  <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+    {{ with .Resources.GetMatch "cover.*" }}
+      <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
+    {{ else }}
+      {{ with $defaultCover }}
+        <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
+      {{ end }}
+    {{ end }}
           <div class="card-body">
             {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
@@ -243,7 +244,7 @@
               <p>{{ . }}</p>
             {{ else }}
               {{ with .Summary }}
-                <p>{{ . | plainify | truncate 120 }}</p>
+                <p>{{ . | plainify | truncate 160 "…" true }}</p>
               {{ end }}
             {{ end }}
           </div>
@@ -252,16 +253,16 @@
     </div>
 
     <div class="fresh-pool" id="pool-random" hidden>
-      {{ range $allowed }}
-        <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
-          {{ with .Resources.GetMatch "cover.*" }}
-            <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-          {{ else }}
-            {{ $cover := resources.Get "gallery/LiveRoad_logo.jpg" }}
-            {{ with $cover }}
-              <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $.Title }}"></div>
-            {{ end }}
-          {{ end }}
+{{ range $allowed }}
+  {{ $title := .Title }}
+  <a href="{{ .RelPermalink }}" class="card" data-id="{{ .RelPermalink }}">
+    {{ with .Resources.GetMatch "cover.*" }}
+      <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
+    {{ else }}
+      {{ with $defaultCover }}
+        <div class="card-img"><img src="{{ .RelPermalink }}" alt="{{ $title }}"></div>
+      {{ end }}
+    {{ end }}
           <div class="card-body">
             {{ if and .Date .Site.Params.show_card_date }}
               <span class="card-tag">{{ .Date.Format "2 января 2006" }}</span>
@@ -271,7 +272,7 @@
               <p>{{ . }}</p>
             {{ else }}
               {{ with .Summary }}
-                <p>{{ . | plainify | truncate 120 }}</p>
+                <p>{{ . | plainify | truncate 160 "…" true }}</p>
               {{ end }}
             {{ end }}
           </div>
@@ -297,11 +298,9 @@
 	<p class="about-role">{{ $texts.about_me.quote_me_about_role }}</p>
 	<p class="about-quote">{{  $texts.about_me.quote_me_short | markdownify }}</p>
         <div class="about-stats">
-<div class="about-stats">
-  <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">{{ $texts.about_me.quote_me_countries_count }}</div></div>
-  <div><div class="stat-number">{{ .Site.Params.years_traveling }}</div><div class="stat-label">{{ $texts.about_me.quote_me_years_traveling }}</div></div>
-  <div><div class="stat-number">{{ .Site.Params.reports }}+</div><div class="stat-label">{{ $texts.about_me.quote_me_reports }}</div></div>
-</div>
+	  <div><div class="stat-number">{{ .Site.Params.countries_count }}</div><div class="stat-label">{{ $texts.about_me.quote_me_countries_count }}</div></div>
+	  <div><div class="stat-number">{{ .Site.Params.years_traveling }}</div><div class="stat-label">{{ $texts.about_me.quote_me_years_traveling }}</div></div>
+	  <div><div class="stat-number">{{ .Site.Params.reports }}+</div><div class="stat-label">{{ $texts.about_me.quote_me_reports }}</div></div>
         </div>
 		<div class="about-actions">
 		  <a href="#tours" class="about-btn">{{ $texts.about_me.quote_me_future_tours }}</a>

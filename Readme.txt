@@ -3,6 +3,8 @@ http://localhost:1313/posts/europe/malta/mlt-2021-04-25-exit-the-matrix/
 http://localhost:1313/liveroad/
 
 hugo server --bind 0.0.0.0 --baseURL http://192.168.0.107:1313/
+hugo server --bind 0.0.0.0 --baseURL http://192.168.0.107:1313/ --disableFastRender
+PS .\dserve.exe --dir docs --port 8000 --compress
 
 hugo --destination docs	собирает сайт и кладёт результат в docs
 
@@ -27,5 +29,38 @@ https://www.amcharts.com/svg-maps/
 https://visitedplaces.com
 PaintMyMap.com
 
+Переводы
 Вариант 1: md-translator (браузерный, бесплатно, ничего не устанавливать)
 Это самый простой путь. Открой в браузере сайт tools.newzone.top/en/md-translator, перетащи туда всю папку content/ru/, выбери целевой язык английский и запусти перевод. Инструмент сохраняет front matter, блоки кода, ссылки и формулы — то есть структура Hugo-статей не пострадает. Работает локально, файлы никуда не отправляются. После перевода каждый файл экспортируется отдельно, их нужно разложить в content/en/ с той же структурой каталогов.
+
+=====
+проверка
+https://www.opengraph.xyz/
+https://metatags.io/
+
+--- Отладка для Seo
+Вставить в baseof.html после <body{{ if .IsHome }} class="home"{{ end }}>
+<!-- DEBUG -->
+
+<br>
+<br>
+<br>
+<br>
+<div style="background:#e8f5e9; padding:8px; border-bottom:1px solid #c8e6c9; font-family:monospace; font-size:12px;">
+  <strong>OG IMAGE DEBUG:</strong><br>
+  <img src="{{ $ogImage }}" alt="og:image" style="max-width:200px; max-height:120px; border:1px solid #ccc; margin:4px 0;">
+  <br>
+  <small>{{ $ogImage }}</small>
+</div>
+
+<div style="background:#fff3cd; color:#856404; padding:8px; font-family:monospace; font-size:12px; border-bottom:1px solid #ffeeba;">
+  <strong>DEBUG:</strong><br>
+  IsHome      = {{ .IsHome }}<br>
+  seo_title   = {{ .Params.seo_title | default "(нет)" }}<br>
+  Title       = {{ .Title }}<br>
+  Description = {{ .Description | default "(нет)" }}<br>
+  Lang        = {{ .Site.Language.Lang }}<br>
+  Kind        = {{ .Kind }}
+</div>
+
+<!-- end debug -->

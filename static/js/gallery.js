@@ -19,6 +19,27 @@ const intro = document.getElementById('gallery-intro');
   };
   const resetBtn = document.getElementById('filter-reset');
 
+// Начало. Предзагрузка картинок при просмотре. Вызывается при открытии картинки и после каждого переключения
+
+  function getImageUrls() {
+    return currentPhotos.map(photo => {
+      const img = photo.querySelector('img');
+      return photo.href || img.src;
+    });
+  }
+
+
+function preloadAdjacent(currentIndex, images) {
+  const indexes = [currentIndex - 1, currentIndex + 1];
+  indexes.forEach(i => {
+    if (i >= 0 && i < images.length) {
+      const img = new Image();
+      img.src = images[i]; // URL соседней картинки
+    }
+  });
+}
+// Конец. Предзагрузка картинок при просмотре. Вызывается при открытии картинки и после каждого переключения
+
   /* ===== Состояние ===== */
   const state = { region: '', country: '', tags: [] };
 
@@ -189,6 +210,7 @@ if (!hasFilter) {
   /* ===== Лайтбокс ===== */
   const lightbox = document.getElementById('lightbox');
   const lbImg = lightbox.querySelector('.lb-img');
+  const lbLoader = lightbox.querySelector('.lb-loader');
   const lbCountry = lightbox.querySelector('.lb-country');
   const lbPlace = lightbox.querySelector('.lb-place');
   const lbCountryName = lightbox.querySelector('.lb-country-name');
@@ -197,6 +219,7 @@ if (!hasFilter) {
   const btnClose = lightbox.querySelector('.lb-close');
   const btnPrev = lightbox.querySelector('.lb-prev');
   const btnNext = lightbox.querySelector('.lb-next');
+  
 
   let currentPhotos = [];
   let currentIndex = 0;
@@ -205,6 +228,7 @@ if (!hasFilter) {
     currentPhotos = photos.filter(p => p.classList.contains('visible'));
     currentIndex = currentPhotos.indexOf(photo);
     renderLightbox();
+    preloadAdjacent(currentIndex, getImageUrls());
     lightbox.showModal();
     document.body.style.overflow = 'hidden';
 
@@ -221,7 +245,20 @@ function renderLightbox() {
   const photo = currentPhotos[currentIndex];
   if (!photo) return;
   const img = photo.querySelector('img');
-  lbImg.src = photo.href || img.src;
+  const url = photo.href || img.src;
+
+  // Показать лоадер перед загрузкой новой картинки
+  if (lbLoader) lbLoader.hidden = false;
+
+  // Скрыть лоадер, когда картинка загрузилась (или упала)
+  lbImg.onload = () => {
+    if (lbLoader) lbLoader.hidden = true;
+  };
+  lbImg.onerror = () => {
+    if (lbLoader) lbLoader.hidden = true;
+  };
+
+  lbImg.src = url;
   lbImg.alt = img.alt;
 
   if (lbCountry) lbCountry.textContent = photo.dataset.region || '';
@@ -236,9 +273,9 @@ function renderLightbox() {
   if (country) orangeParts.push(country);
   if (owner && owner !== country && owner !== place) orangeParts.push(owner);
 
-lbPlace.textContent = showPlace ? place : '';
-lbCountryName.textContent = orangeParts.length ? orangeParts.join(', ') : '';
-lbCountryName.classList.toggle('has-place', !!lbPlace.textContent);
+  lbPlace.textContent = showPlace ? place : '';
+  lbCountryName.textContent = orangeParts.length ? orangeParts.join(', ') : '';
+  lbCountryName.classList.toggle('has-place', !!lbPlace.textContent);
 
   lbDesc.textContent = photo.dataset.desc || '';
   const multiple = currentPhotos.length > 1;
@@ -269,10 +306,12 @@ lbCountryName.classList.toggle('has-place', !!lbPlace.textContent);
   btnPrev.addEventListener('click', () => {
     currentIndex = (currentIndex - 1 + currentPhotos.length) % currentPhotos.length;
     renderLightbox();
+    preloadAdjacent(currentIndex, getImageUrls());
   });
   btnNext.addEventListener('click', () => {
     currentIndex = (currentIndex + 1) % currentPhotos.length;
     renderLightbox();
+    preloadAdjacent(currentIndex, getImageUrls());
   });
   lightbox.addEventListener('keydown', e => {
     if (e.key === 'ArrowLeft')  { e.preventDefault(); btnPrev.click(); }
@@ -342,7 +381,8 @@ lightbox.addEventListener('touchend', (e) => {
     else btnPrev.click();          // свайп вправо → предыдущее
   }
 }, { passive: true });
-
 /* ===== Свайпы в лайтбоксе окончание кода ===== */
+
+
 
 })();

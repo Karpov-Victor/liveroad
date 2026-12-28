@@ -3,7 +3,9 @@
 # ===================================================================
 # General (общие для всех страниц, глобальные тексты)
 # ===================================================================
+LiveRoad_title = "LiveRoad"
 main_title = "Traveling around the world — LiveRoad"
+LiverRoad_description = "Liveroad — проект о путешествиях: маршруты, фото, советы. Авторские туры с вылетом из Минска и Москвы."
 date_format = "January 2, 2006"
 general_text_all = "All"
 general_text_contact = "Contact"

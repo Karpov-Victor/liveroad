@@ -1,8 +1,11 @@
 ﻿{{ define "main" }} 
 
+{{ .Title }}
 <!-- включаем возможность обращения к текстам в \data\ru\site_texts.yaml -->
 {{ $texts := index hugo.Data .Site.Language.Lang "site_texts" }}
 
+
+{{ .Title }}
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="container">

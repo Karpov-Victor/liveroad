@@ -1,20 +1,17 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="{{ .Site.Language.Lang }}">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <link rel="icon" type="image/x-icon" href="/images/favicon/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
 
-
-<meta property="og:image" content="{{ "images/LiveRoad_logo_2.jpg" | absURL }}">
-<meta property="og:title" content="{{ .Title }}">
-<meta property="og:description" content="{{ .Description | default .Summary }}">
-<meta property="og:type" content="website">
-<meta property="og:url" content="{{ .Permalink }}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{{ "images/LiveRoad_logo_2.jpg" | absURL }}">
+{{ $ogImage := "images/LiveRoad_ogImage.jpg" | absURL }}
+{{ with .Resources.GetMatch "cover.*" }}
+  {{ $ogImage = .Permalink }}
+{{ end }}
 
 {{ if not hugo.IsServer }}
 
@@ -36,14 +33,14 @@
 {{ end }}
 
 
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="base" content="{{ "/" | relURL }}">
+
+
   
 <title>
-{{- if .IsHome -}}
-  {{ T "main_title" }} | {{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }} - {{ T "LiveRoad_title" }}
-{{- else if .Params.seo_title -}}
+{{- if .Params.seo_title -}}
   {{ .Params.seo_title }}
+{{- else if .IsHome -}}
+  {{ .Title }}
 {{- else -}}
   {{ .Title }} — LiveRoad
 {{- end -}}
@@ -51,9 +48,14 @@
 
 {{ with .Description }}
   <meta name="description" content="{{ . }}">
+{{ else with .Summary }}
+  <meta name="description" content="{{ . | plainify | truncate 160 "…" true }}">
+{{ else with (T "LiverRoad_description") }}
+  <meta name="description" content="{{ . }}">
 {{ else }}
-  <meta name="description" content="Путешествия из Беларуси: маршруты, бюджеты — только личный опыт">
+  <meta name="description" content="{{ .Title }} — LiveRoad">
 {{ end }}
+
 
 
   <link rel="stylesheet" href="{{ "css/menu.css" | relURL }}">
@@ -75,5 +77,3 @@
 
 </body>
 </html>
-
-

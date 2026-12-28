@@ -34,6 +34,8 @@ home = ['html', 'rss', 'json']
   gallery_pic_show_count = 12  # Сколько случайных фотографий показывать при включении режима "Случайные"
 
 
+
+
 # Мультиязычность
 [languages]
   [languages.ru]
