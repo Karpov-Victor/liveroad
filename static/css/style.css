@@ -2239,6 +2239,43 @@ box-shadow:
   font-size: 2rem;
   font-weight: 600;
 }
+
+/* ===== Лоадер галереи ===== */
+.gallery-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.gallery-loader[hidden] {
+  display: none !important;
+}
+
+.gallery-loader .spinner {
+  width: 72px;
+  height: 72px;
+  border: 8px solid rgba(0, 0, 0, 0.15);
+  border-top-color: #e76f51;   /* ваш акцентный цвет */
+  border-radius: 50%;
+  animation: lb-spin 0.9s linear infinite;
+}
+.gallery-loader {
+  display: flex;
+  flex-direction: column;   /* спиннер сверху, текст снизу */
+  align-items: center;
+  justify-content: center;
+  gap: 16px;                /* отступ между спиннером и текстом */
+  padding: 20px 0;
+}
+
+.gallery-loader-text {
+  font-size: 1.5rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin: 0;
+  text-align: center;
+}
 /* ============== конец Галерея ======================================= */
 
 

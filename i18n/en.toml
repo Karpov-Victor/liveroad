@@ -93,6 +93,7 @@ gallery_title_nothing_found = "Nothing found"
 gallery_lightbox_close = "Close"
 gallery_lightbox_previous = "Previous photo"
 gallery_lightbox_next = "Next photo"
+gallery_title_loading_photo = "Please wait. Loading photos…"
 
 # ===================================================================
 # posts.html (Посты - Posts)

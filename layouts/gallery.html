@@ -83,9 +83,13 @@
 
 </div>
 
+<div class="gallery-loader" id="gallery-loader">
+  <div class="spinner"></div>
+  <p class="gallery-loader-text">{{ T "gallery_title_loading_photo" }}</p>
+</div>
 
     <!-- ===== ОДНА СЕТКА ===== -->
-    <div class="photo-grid" id="photo-grid">
+   <div class="photo-grid" id="photo-grid" hidden>
       {{ range $sortedPhotos }}
         {{ if .visible }}
           {{ $img := resources.Get .src }}

@@ -40,6 +40,44 @@ function preloadAdjacent(currentIndex, images) {
 }
 // Конец. Предзагрузка картинок при просмотре. Вызывается при открытии картинки и после каждого переключения
 
+// ======= показывать спинер при загрузке фоток при первом заходе на страницу (начало) ========
+function hideLoaderWhenImagesLoaded() {
+  const loader = document.getElementById('gallery-loader');
+  if (!loader) return;
+
+  const visiblePhotos = photos.filter(p => p.classList.contains('visible'));
+  const imgs = visiblePhotos.map(p => p.querySelector('img')).filter(Boolean);
+  const total = imgs.length;
+
+  let loaded = 0;
+  let done = false;
+
+  const finish = () => {
+    if (done) return;
+    done = true;
+    loader.hidden = true;
+    grid.hidden = false;
+  };
+
+  const checkDone = () => {
+    loaded++;
+    if (loaded >= total) finish();
+  };
+
+  imgs.forEach(img => {
+    if (img.complete) checkDone();
+    else {
+      img.addEventListener('load', checkDone, { once: true });
+      img.addEventListener('error', checkDone, { once: true });
+    }
+  });
+
+  // Fallback: через 5 секунд показать сетку, даже если не все загрузились
+  setTimeout(finish, 5000);
+}
+// ======= показывать спинер при загрузке фоток при первом заходе на страницу (конец) ========
+
+
   /* ===== Состояние ===== */
   const state = { region: '', country: '', tags: [] };
 
@@ -78,7 +116,7 @@ function applyFilters() {
   // Если фильтров нет — показываем N случайных фото
 if (!hasFilter) {
   if (intro) intro.hidden = true;
-  grid.hidden = false;
+//  grid.hidden = false;
   emptyMsg.hidden = true;
 
   const shuffled = [...photos];
@@ -103,7 +141,7 @@ if (!hasFilter) {
 }
 
   if (intro) intro.hidden = true;
-  grid.hidden = false;
+  // grid.hidden = false;
   emptyMsg.hidden = true;
 
   let visibleCount = 0;
@@ -166,7 +204,9 @@ if (!hasFilter) {
 
     setActive(rows.region, state.region);
     setActive(rows.country, state.country);
-    applyFilters();
+
+  applyFilters();
+
   });
 });
 
@@ -349,7 +389,14 @@ if (qCountry) {
     rows.tag.querySelector('.chip[data-value=""]').classList.toggle('active', false);
   }
 
+  // Показать лоадер перед первой загрузкой
+  const loader = document.getElementById('gallery-loader');
+  if (loader) loader.hidden = false;
+
   applyFilters();
+
+  // Скрыть лоадер, когда видимые картинки загрузятся
+  hideLoaderWhenImagesLoaded();
 
 /* ===== Свайпы в лайтбоксе начало кода ===== */
 let touchStartX = 0;
