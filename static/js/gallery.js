@@ -52,12 +52,12 @@ function hideLoaderWhenImagesLoaded() {
   let loaded = 0;
   let done = false;
 
-  const finish = () => {
-    if (done) return;
-    done = true;
-    loader.hidden = true;
-    grid.hidden = false;
-  };
+const finish = () => {
+  if (done) return;
+  done = true;
+  loader.hidden = true;
+  grid.classList.remove('is-loading');
+};
 
   const checkDone = () => {
     loaded++;

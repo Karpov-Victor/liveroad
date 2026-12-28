@@ -89,7 +89,7 @@
 </div>
 
     <!-- ===== ОДНА СЕТКА ===== -->
-   <div class="photo-grid" id="photo-grid" hidden>
+   <div class="photo-grid" id="photo-grid">
       {{ range $sortedPhotos }}
         {{ if .visible }}
           {{ $img := resources.Get .src }}
