@@ -15,6 +15,12 @@ general_read_more = "Read more"
 general_ok = "OK"
 
 # ===================================================================
+# 404 Страница не найдна
+# ===================================================================
+page_not_found_message = "This page doesn't exist. It may have moved, or you may have typed the address incorrectly"
+page_not_found_to_main = "Go to the homepage"
+
+# ===================================================================
 # Меню - menu (общие для всех страниц, глобальные тексты)
 # ===================================================================
 nav_countries = "Countries"
