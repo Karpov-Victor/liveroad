@@ -8,11 +8,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
 
-{{ $ogImage := "images/LiveRoad_ogImage.jpg" | absURL }}
+{{ $ogImage := "images/LiveRoad_ogImage.webp" | absURL }}
 {{ with .Resources.GetMatch "cover.*" }}
   {{ $ogImage = .Permalink }}
 {{ end }}
 
+<meta property="og:site_name" content="LiveRoad">
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160  "…" }}{{ end }}">
