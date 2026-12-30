@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Справка: как устроены регион / страна / статьи (LiveRoad)</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1f2937;
+    background: #f9fafb;
+    line-height: 1.6;
+    margin: 0;
+    padding: 24px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 32px; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+  h1 { font-size: 1.8rem; margin: 0 0 8px; }
+  h2 { font-size: 1.3rem; margin: 32px 0 12px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+  p { margin: 8px 0; }
+  code, pre { font-family: Consolas, Menlo, monospace; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  pre { background: #111827; color: #e5e7eb; padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.92rem; }
+  th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 700; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  .note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+  .ok { color: #065f46; font-weight: 700; }
+  .warn { color: #92400e; font-weight: 700; }
+  .bad { color: #991b1b; font-weight: 700; }
+  .text-version { margin-top: 40px; border-top: 2px dashed #e5e7eb; padding-top: 24px; }
+  .text-version pre { background: #f9fafb; color: #111827; border: 1px solid #e5e7eb; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Справка: как устроены регион / страна / статьи</h1>
+<p><strong>Проект:</strong> LiveRoad (Hugo + многоязычность ru/en)</p>
+
+<h2>1. Структура контента</h2>
+<pre>content/ru/posts/
+├── _index.md                  ← корень раздела «posts»
+├── asia/
+│   ├── _index.md              ← регион (region: true, country: true — проверить!)
+│   └── china/
+│       └── _index.md          ← страна (country: true)
+├── caucasus/
+│   ├── _index.md              ← регион (region: true)
+│   ├── armenia/
+│   │   ├── _index.md          ← страна (country: true)
+│   │   └── arm-2025-.../index.md   ← статья
+├── central-asia/
+│   └── _index.md              ← регион (region: true)
+├── cis/
+│   └── _index.md              ← регион (region: true)
+├── europe/
+│   ├── _index.md              ← регион (region: true, region_weight: 1)
+│   ├── germany/
+│   │   └── _index.md          ← страна (country: true)
+│   └── malta/
+│       └── mlt-2021-.../index.md   ← статья
+├── general/
+│   └── _index.md              ← «тема» (без region/country)
+├── other-country/
+│   ├── _index.md              ← «Другие» (region: true? — проверить)
+│   └── cuba/
+│       └── _index.md          ← страна (country: true)
+└── ...</pre>
+
+<h2>2. Флаги в _index.md</h2>
+<table>
+  <tr><th>Поле</th><th>Где</th><th>Что значит</th></tr>
+  <tr><td><code>region: true</code></td><td>_index.md раздела-региона</td><td>Это регион (Европа, Азия, Кавказ, …)</td></tr>
+  <tr><td><code>country: true</code></td><td>_index.md раздела-страны</td><td>Это страна (Германия, Куба, …)</td></tr>
+  <tr><td><code>region_weight</code></td><td>_index.md региона</td><td>Порядок региона (но <code>ByWeight</code> использует <code>weight</code> — проверить!)</td></tr>
+  <tr><td><code>title</code></td><td>любой _index.md</td><td>Название региона/страны («Европа», «Германия»)</td></tr>
+  <tr><td><code>description</code></td><td>любой _index.md</td><td>Описание</td></tr>
+  <tr><td><code>weight</code></td><td>любой _index.md</td><td>Сортировка (используется <code>.ByWeight</code>)</td></tr>
+  <tr><td>нет флагов (general)</td><td>_index.md «темы»</td><td>Не регион и не страна — «общие статьи»</td></tr>
+</table>
+
+<h2>3. Где сейчас используются region / country / region_weight</h2>
+
+<h3>3.1. <code>layouts/home.html</code> — секция «Страны»</h3>
+<pre>{{ $postsSection := site.GetPage "/posts" }}
+{{ with $postsSection }}
+  {{ $regions := .Sections.ByWeight }}   ← сортировка по weight (не region_weight!)
+  {{ range $i, $region := $regions }}
+    {{ $region.Title }}                  ← «Европа», «Азия», …
+    {{ $countries := $region.Sections }} ← страны внутри региона
+    ...
+  {{ end }}
+{{ end }}</pre>
+<ul>
+  <li>Регионы — <code>.Sections</code> раздела <code>posts</code>.</li>
+  <li>Сортировка — <code>.ByWeight</code> (по <code>weight</code>, а не <code>region_weight</code> — проверить).</li>
+  <li>Страны — <code>$region.Sections</code>.</li>
+  <li>Статьи внутри «темы» (general) — <code>$region.RegularPages</code> (если у региона нет секций-стран).</li>
+</ul>
+
+<h3>3.2. <code>layouts/posts/list.html</code> (список статей)</h3>
+<pre>{{ range .Pages }}
+  <a class="card post-card"
+     data-tags="{{ range .Params.tags }}{{ . | urlize }} {{ end }}">
+    {{ with .Resources.GetMatch "cover.*" }} ... {{ end }}
+    {{ .Title }} / {{ .Description }} / {{ .Summary }} / {{ .Date }}
+  </a>
+{{ end }}</pre>
+<ul>
+  <li>Использует: <code>.Title</code>, <code>.Description</code>, <code>.Summary</code>, <code>.Date</code>, <code>.Params.tags</code>, <code>cover.*</code>.</li>
+  <li><strong>region / country НЕ используются.</strong></li>
+  <li>Фильтр — по <strong>тегам</strong> (<code>data-tags</code>).</li>
+  <li>Шаблон рендерит <em>всё</em>, что <code>.Section = "posts"</code> (и <code>/posts/</code>, и <code>/posts/europe/</code>, и страны).</li>
+</ul>
+
+<h3>3.3. <code>layouts/posts/single.html</code> (статья)</h3>
+<pre><h1>{{ .Title }}</h1>
+<time>{{ .Date.Format "2 January 2006" }}</time>
+{{ if .Params.cover }} ... {{ end }}
+{{ .Content }}</pre>
+<ul>
+  <li>Использует: <code>.Title</code>, <code>.Date</code>, <code>.Params.cover</code>, <code>.Content</code>.</li>
+  <li><strong>region / country НЕ используются</strong> (хлебных крошек нет).</li>
+</ul>
+
+<h3>3.4. <code>layouts/home.html</code> — «Свежее»</h3>
+<pre>{{ $allowed := where .Site.RegularPages "Params.select_article" true }}
+{{ $fresh := first 2 ($allowed.ByDate.Reverse) }}
+{{ $favorites := where $allowed "Params.favorite" true }}</pre>
+<ul>
+  <li>Статьи с <code>select_article: true</code>, сортировка по дате (новые сверху), 2 свежие + 1 «favorite» (через JS) + 1 случайная (JS).</li>
+  <li><strong>region / country НЕ используются.</strong></li>
+</ul>
+
+<h2>4. Что нужно для таблицы <code>posts-list</code></h2>
+<p>Для каждой статьи (страницы <code>posts/europe/germany/article/index.md</code>):</p>
+<ul>
+  <li><strong>Страна</strong> — <code>.Parent</code> (если <code>Params.country</code>).</li>
+  <li><strong>Регион</strong> — <code>.Parent.Parent</code> (если <code>Params.region</code>).</li>
+  <li>Для <code>general</code> — ни региона, ни страны (это «тема»).</li>
+  <li>Для <code>other-country</code> — регион «Другие» (если у <code>other-country/_index.md</code> есть <code>region: true</code>).</li>
+</ul>
+
+<pre>{{ $country := "" }}
+{{ $region := "" }}
+{{ $p1 := .Parent }}
+{{ if $p1 }}
+  {{ if $p1.Params.country }}{{ $country = $p1.Title }}{{ end }}
+  {{ if $p1.Params.region }}{{ $region = $p1.Title }}{{ end }}
+{{ end }}
+{{ $p2 := .Parent.Parent }}
+{{ if $p2 }}
+  {{ if $p2.Params.country }}{{ $country = $p2.Title }}{{ end }}
+  {{ if $p2.Params.region }}{{ $region = $p2.Title }}{{ end }}
+{{ end }}</pre>
+
+<h2>5. Что проверить / уточнить</h2>
+<div class="note">
+  <ul>
+    <li><span class="warn">asia/_index.md</span> — <code>region: true</code> и <code>country: true</code> одновременно. Азия — регион, не страна. <code>country: true</code> — опечатка? (убрать?)</li>
+    <li><span class="warn">other-country/_index.md</span> — есть ли <code>region: true</code>? Если нет — «Другие» не будет регионом (и не попадёт в таблицу как регион).</li>
+    <li><span class="warn">region_weight</span> — используется ли? <code>.ByWeight</code> — по <code>weight</code>, не <code>region_weight</code>. Если хотите сортировку по <code>region_weight</code> — переименуйте в <code>weight</code> или сортируйте <code>sort $regions "Params.region_weight"</code>.</li>
+    <li><span class="warn">posts/list.html</span> — что сейчас на <code>/posts/</code>? Только статьи или статьи + регионы/страны? (Нужно уточнить для таблицы.)</li>
+    <li><span class="ok">lastmod</span> — переименовали <code>date_lastmode</code> → <code>lastmod</code>? (тогда <code>.Lastmod</code> — ок).</li>
+    <li><span class="ok">posts-list/_index.md</span> — <code>layout: "posts-list"</code>, <code>title</code>, <code>description</code> — ок.</li>
+  </ul>
+</div>
+
+<h2>6. Текстовая версия (то же самое)</h2>
+<div class="text-version">
+<pre>
+СПРАВКА: КАК УСТРОЕНЫ РЕГИОН / СТРАНА / СТАТЬИ (LiveRoad)
+
+1. СТРУКТУРА КОНТЕНТА
+content/ru/posts/
+  _index.md                  корень раздела posts
+  asia/_index.md             регион (region: true, country: true — проверить!)
+  asia/china/_index.md       страна (country: true)
+  caucasus/_index.md         регион (region: true)
+  caucasus/armenia/_index.md страна (country: true)
+  central-asia/_index.md     регион (region: true)
+  cis/_index.md              регион (region: true)
+  europe/_index.md           регион (region: true, region_weight: 1)
+  europe/germany/_index.md   страна (country: true)
+  general/_index.md          тема (без region/country)
+  other-country/_index.md    «Другие» (region: true? — проверить)
+  other-country/cuba/_index.md  страна (country: true)
+
+2. ФЛАГИ В _index.md
+  region: true        — это регион (Европа, Азия, Кавказ, …)
+  country: true       — это страна (Германия, Куба, …)
+  region_weight       — порядок региона (но ByWeight использует weight — проверить)
+  title               — название («Европа», «Германия»)
+  description         — описание
+  weight              — сортировка (ByWeight)
+  нет флагов (general) — не регион и не страна («тема»)
+
+3. ГДЕ ИСПОЛЬЗУЮТСЯ REGION / COUNTRY / REGION_WEIGHT
+
+3.1. home.html — секция «Страны»
+  $postsSection := site.GetPage "/posts"
+  $regions := .Sections.ByWeight            сортировка по weight (не region_weight!)
+  $region.Title                             «Европа», «Азия», …
+  $countries := $region.Sections            страны внутри региона
+  — Регионы = .Sections раздела posts.
+  — Сортировка — .ByWeight (weight, не region_weight — проверить).
+  — Страны — $region.Sections.
+  — Статьи внутри «темы» (general) — $region.RegularPages.
+
+3.2. posts/list.html (список статей)
+  range .Pages → .Title, .Description, .Summary, .Date, .Params.tags, cover.*
+  — region / country НЕ используются.
+  — Фильтр — по тегам (data-tags).
+  — Шаблон рендерит всё, что .Section = "posts".
+
+3.3. posts/single.html (статья)
+  .Title, .Date, .Params.cover, .Content
+  — region / country НЕ используются (хлебных крошек нет).
+
+3.4. home.html — «Свежее»
+  where .Site.RegularPages "Params.select_article" true
+  first 2 ($allowed.ByDate.Reverse)
+  where $allowed "Params.favorite" true
+  — region / country НЕ используются.
+
+4. ЧТО НУЖНО ДЛЯ ТАБЛИЦЫ posts-list
+  Для статьи (posts/europe/germany/article/index.md):
+    Страна   — .Parent (если Params.country)
+    Регион   — .Parent.Parent (если Params.region)
+  Для general — ни региона, ни страны.
+  Для other-country — регион «Другие» (если region: true).
+
+  Код:
+    $country := ""
+    $region := ""
+    $p1 := .Parent
+    if $p1:
+      if $p1.Params.country → $country = $p1.Title
+      if $p1.Params.region  → $region  = $p1.Title
+    $p2 := .Parent.Parent
+    if $p2:
+      if $p2.Params.country → $country = $p2.Title
+      if $p2.Params.region  → $region  = $p2.Title
+
+5. ЧТО ПРОВЕРИТЬ / УТОЧНИТЬ
+  — asia/_index.md: region: true и country: true одновременно (Азия — регион; country: true — опечатка?)
+  — other-country/_index.md: есть ли region: true? (если нет — «Другие» не будет регионом)
+  — region_weight: используется ли? ByWeight — по weight, не region_weight.
+  — posts/list.html: что сейчас на /posts/? только статьи или статьи+регионы/страны?
+  — lastmod: переименовали date_lastmode → lastmod? (тогда .Lastmod — ок)
+  — posts-list/_index.md: layout: "posts-list", title, description — ок.
+</pre>
+</div>
+
+</div>
+</body>
+</html>

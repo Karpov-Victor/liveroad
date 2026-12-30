@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Azerbaijan on LiveRoad project</title>
-		<link>https://liveroad.me/en/posts/caucasus/azerbaijan/</link>
+		<link>http://localhost:1313/en/posts/caucasus/azerbaijan/</link>
 		<description>Recent content in Azerbaijan on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>en-US</language>
@@ -12,13 +12,13 @@
 		
 			<lastBuildDate>Sat, 18 Nov 2023 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://liveroad.me/en/posts/caucasus/azerbaijan/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/en/posts/caucasus/azerbaijan/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Azerbaijan is a country of fire and tea.</title>
-				<link>https://liveroad.me/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</link>
+				<link>http://localhost:1313/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</link>
 				<pubDate>Sat, 18 Nov 2023 00:00:00 +0000</pubDate>
-				<guid>https://liveroad.me/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</guid>
-				<description>&lt;p&gt;In May 2023, I visited Azerbaijan, a country that is only just beginning to gain momentum as a tourist destination. Among its tourism indicators, the country has a fairly well-developed car rental network. My friends and I rented a car, drove about 3,000 kilometers, and now I&amp;rsquo;m ready to share my impressions of this country.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;https://liveroad.me/posts/caucasus/azerbaijan/aze-2023-11-18-general/aze-general-1.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Azerbaijan&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Azerbaijan&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;Usually all tourists fly into Heydar Aliyev International Airport (Oh!! You will hear this name more than once if you travel around the country). The airport has 5 stars (according to the rating agency Skytrax), and in 2020 it was awarded the Skytrax World Airport Awards as the best airport in the world with annual passenger traffic of up to 5 million people. I also had a good impression of the airport.&lt;/p&gt;</description>
+				<guid>http://localhost:1313/en/posts/caucasus/azerbaijan/aze-2023-11-18-general/</guid>
+				<description>&lt;p&gt;In May 2023, I visited Azerbaijan, a country that is only just beginning to gain momentum as a tourist destination. Among its tourism indicators, the country has a fairly well-developed car rental network. My friends and I rented a car, drove about 3,000 kilometers, and now I&amp;rsquo;m ready to share my impressions of this country.&lt;/p&gt;&#xA;&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/caucasus/azerbaijan/aze-2023-11-18-general/aze-general-1.jfif&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;Azerbaijan&#34;&gt;&lt;figcaption&gt;&#xA;&#x9;&#x9;&#x9;&lt;p&gt;Azerbaijan&lt;/p&gt;&#xA;&#x9;&#x9;&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;Usually all tourists fly into Heydar Aliyev International Airport (Oh!! You will hear this name more than once if you travel around the country). The airport has 5 stars (according to the rating agency Skytrax), and in 2020 it was awarded the Skytrax World Airport Awards as the best airport in the world with annual passenger traffic of up to 5 million people. I also had a good impression of the airport.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

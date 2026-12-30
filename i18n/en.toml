@@ -13,6 +13,8 @@ general_main_slogan = "Author-led journeys beyond borders!"
 general_title_photo = "All photos are copyrighted unless otherwise noted."
 general_read_more = "Read more"
 general_ok = "OK"
+general_date = "Date"
+general_text_back = "Back"
 
 # ===================================================================
 # 404 Страница не найдна
@@ -108,3 +110,13 @@ posts_title_all_articles = "All articles"
 posts_filter_all = "All"
 posts_title_empty = "There are no articles yet. But I’m already working on them. Stay tuned."
 posts_date_format = "January 2, 2006"
+posts_title_show_list = "Show list"
+
+# ===================================================================
+# list-html.html (Статьи списком)
+# ===================================================================
+posts_list_general_title = "General"
+posts_list_title_region = "Region"
+posts_list_title_country = "Country"
+posts_list_title_post_name = "Article title"
+posts_list_title_tags = "Tags"

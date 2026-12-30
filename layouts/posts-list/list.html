@@ -1,0 +1,185 @@
+{{ define "main" }}
+
+<section class="posts-list-page">
+  <div class="container">
+
+<div class="page-title-simple">
+  <div class="title-row">
+    <button class="back-btn" onclick="history.back()" aria-label="{{ T "general_text_back" | default "Back !!!" }}">
+      ← {{ T "general_text_back" | default "Back !!!" }}
+    </button>
+    <h1>{{ .Title }}</h1>
+    <p class="title-desc">{{ .Description }}</p>
+  </div>
+</div>
+
+    {{/* ===== Все статьи из posts/ ===== */}}
+    {{ $posts := where .Site.RegularPages "Section" "posts" }}
+    {{ $posts = $posts.ByDate.Reverse }}
+
+    {{/* ===== Веса регионов — из _index.md регионов ===== */}}
+    {{ $regionWeights := dict }}
+    {{ $postsSection := .Site.GetPage "/posts" }}
+    {{ range $postsSection.Sections }}
+      {{ if .Params.region }}
+        {{ $rw := .Params.region_weight | default 999 }}
+        {{ $regionWeights = merge $regionWeights (dict .Title $rw) }}
+      {{ end }}
+    {{ end }}
+    {{ $regionWeights = merge $regionWeights (dict (T "posts_list_general_title") 999) }}
+
+    {{/* ===== Собираем страны и их регионы из статей ===== */}}
+    {{ $countries := slice }}
+    {{ $countryRegion := dict }}
+
+    {{ range $posts }}
+      {{ $region := "" }}
+      {{ $country := "" }}
+      {{ $p1 := .Parent }}
+      {{ if $p1 }}
+        {{ if $p1.Params.country }}{{ $country = $p1.Title }}{{ end }}
+        {{ if $p1.Params.region }}{{ $region = $p1.Title }}{{ end }}
+      {{ end }}
+      {{ $p2 := .Parent.Parent }}
+      {{ if $p2 }}
+        {{ if $p2.Params.country }}{{ $country = $p2.Title }}{{ end }}
+        {{ if $p2.Params.region }}{{ $region = $p2.Title }}{{ end }}
+      {{ end }}
+      {{ if not $region }}{{ $region = T "posts_list_general_title" }}{{ end }}
+
+      {{ if $country }}
+        {{ $countries = $countries | append $country }}
+        {{ $countryRegion = merge $countryRegion (dict $country $region) }}
+      {{ end }}
+    {{ end }}
+
+    {{/* ===== Преобразуем map в массив и сортируем ===== */}}
+    {{ $regionsList := slice }}
+    {{ range $title, $weight := $regionWeights }}
+      {{ $regionsList = $regionsList | append (dict "title" $title "weight" $weight) }}
+    {{ end }}
+    {{ $uniqueRegions := sort $regionsList "weight" "desc" }}
+
+    {{ $uniqueCountries := $countries | sort | uniq }}
+
+    {{/* ===== Фильтры (чипсы, как в галерее) ===== */}}
+    <div class="filters" id="posts-filters">
+      <div class="filter-row" data-filter="region">
+        <span class="filter-label">{{ T "posts_list_title_region" }}:</span>
+        <button class="chip active" data-value="">{{ T "general_text_all" }}</button>
+        {{ range $uniqueRegions }}
+          <button class="chip" data-value="{{ .title }}">{{ .title }}</button>
+        {{ end }}
+      </div>
+
+      <div class="filter-row" data-filter="country">
+        <span class="filter-label">{{ T "posts_list_title_country" }}:</span>
+        <button class="chip active" data-value="">{{ T "general_text_all" }}</button>
+        {{ range $uniqueCountries }}
+          <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}">{{ . }}</button>
+        {{ end }}
+      </div>
+    </div>
+
+
+{{/* ===== Таблица ===== */}}
+<div class="post-table" id="postTable">
+<div class="post-row post-row-header">
+  <div class="post-cell post-cell-img"></div>
+  <div class="post-cell post-cell-geo">
+    <button class="chip sort-btn" data-sort="country">{{ T "posts_list_title_country" | default "Country !!!" }}</button>
+  </div>
+  <div class="post-cell post-cell-title">
+    <button class="chip sort-btn" data-sort="title">{{ T "posts_list_title_post_name" | default "Title !!!" }}</button>
+  </div>
+  <div class="post-cell post-cell-dates">
+    <button class="chip sort-btn" data-sort="date">{{ T "general_date" | default "Date !!!" }}</button>
+  </div>
+  <div class="post-cell post-cell-tags">
+    <button class="chip sort-btn" data-sort="tags">{{ T "posts_list_title_tags" | default "Tags !!!" }}</button>
+  </div>
+</div>
+
+  {{ range $posts }}
+        {{ $region := "" }}
+        {{ $country := "" }}
+        {{ $p1 := .Parent }}
+        {{ if $p1 }}
+          {{ if $p1.Params.country }}{{ $country = $p1.Title }}{{ end }}
+          {{ if $p1.Params.region }}{{ $region = $p1.Title }}{{ end }}
+        {{ end }}
+        {{ $p2 := .Parent.Parent }}
+        {{ if $p2 }}
+          {{ if $p2.Params.country }}{{ $country = $p2.Title }}{{ end }}
+          {{ if $p2.Params.region }}{{ $region = $p2.Title }}{{ end }}
+        {{ end }}
+        {{ if not $region }}{{ $region = T "posts_list_general_title" }}{{ end }}
+
+        <div class="post-row"
+             data-region="{{ $region }}"
+             data-country="{{ $country }}"
+             data-title="{{ .Title }}"
+             data-date="{{ .Date.Format "2006-01-02" }}"
+             data-tags="{{ range .Params.tags }}{{ . }} {{ end }}">
+
+          <div class="post-cell post-cell-img">
+            {{ with .Resources.GetMatch "cover.*" }}
+              <img src="{{ .RelPermalink }}" alt="{{ $.Title }}" loading="lazy">
+            {{ else }}
+              <img src="{{ "images/LiveRoad_ogImage.jpg" | relURL }}" alt="{{ .Title }}" loading="lazy">
+            {{ end }}
+          </div>
+
+          <div class="post-cell post-cell-geo">
+            <div class="post-region">{{ $region }}</div>
+            {{ with $country }}<div class="post-country"><strong>{{ . }}</strong></div>{{ end }}
+          </div>
+
+          <div class="post-cell post-cell-title">
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{ with .Description }}
+              <p>{{ . }}</p>
+            {{ else }}
+              {{ with .Summary }}
+                <p>{{ . | plainify | truncate 120 }}</p>
+              {{ end }}
+            {{ end }}
+          </div>
+
+<div class="post-cell post-cell-dates">
+  <div class="post-date">
+    <span class="date-label">{{ T "posts_list_date_written" | default "Написана" }}:</span>
+    <span class="date-value">
+      {{ if and .Lastmod (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}
+        {{ .Date | time.Format ":date_long" }}
+      {{ else }}
+        <strong>{{ .Date | time.Format ":date_long" }}</strong>
+      {{ end }}
+    </span>
+  </div>
+  {{ if and .Lastmod (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}
+    <div class="post-lastmod">
+      <span class="date-label">{{ T "posts_list_date_updated" | default "Изменена" }}:</span>
+      <span class="date-value"><strong>{{ .Lastmod | time.Format ":date_long" }}</strong></span>
+    </div>
+  {{ end }}
+</div>
+
+          <div class="post-cell post-cell-tags">
+            {{ range .Params.tags }}
+              <span class="post-tag">#{{ . }}</span>
+            {{ end }}
+          </div>
+        </div>
+      {{ end }}
+    </div>
+{{/* ===== конец Таблица ===== */}}
+
+  </div>
+</section>
+
+{{ end }}
+
+{{ define "scripts" }}
+<script src="{{ "js/posts-list.js" | relURL }}" defer></script>
+{{ end }}

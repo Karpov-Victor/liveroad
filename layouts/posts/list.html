@@ -11,9 +11,11 @@
       </div>
     </section>
 
-    <!-- Кнопки фильтрации по тегам -->
+    <!-- Кнопка перехода на страницу posts-list -->
     <div class="tag-filters" id="tagFilters">
-      <button class="tag-filter active" data-tag="">{{ T "general_text_all" }}</button>
+<a href="{{ "posts-list/" | relLangURL }}" class="tag-filter">
+  {{ T "posts_title_show_list" }}
+</a>
       
       {{ with .Site.Taxonomies.tags }}
         {{ range first 12 .ByCount }}
