@@ -64,3 +64,8 @@ https://metatags.io/
 </div>
 
 <!-- end debug -->
+
+
+=========
+Аналитика:
+https://pagespeed.web.dev
