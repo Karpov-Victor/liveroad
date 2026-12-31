@@ -5,8 +5,6 @@ date: 2026-02-11
 select_article: false
 ---
 
-{{< zoomable-figure src="2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand-10-market.jpg" alt="Entrance to Panjshanbe Market" caption="Entrance to Panjshanbe Market" >}}
-
 A trip to Tajikistan has been a long-standing goal of mine. My dad was born and grew up here, near the city of Khujand (in Soviet times it was called Leninabad), and I spent some time travelling around this hot and fascinating country as a small child. So, although the last time I was here was when I was six, I clearly remembered the embankment and the courtyard where I used to go swimming and play with friends as a kid. That place didn't exactly pull me towards it, but it certainly drew me in.
 
 {{< zoomable-figure src="2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand-1-chkalovo.jpg" alt="I remember this mosaic on the lakeshore from my childhood — it's more than 30 years old!" caption="I remember this mosaic on the lakeshore from my childhood — it's more than 30 years old!" >}}
