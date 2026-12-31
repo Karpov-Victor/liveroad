@@ -3734,3 +3734,24 @@ post-cell-dates .date-label,
   color: #fff;
   transform: translateY(-2px);  /* подъём при наведении */
 }
+
+.zoomable-img {
+  cursor: zoom-in;
+  max-width: 100%;
+  height: auto;
+}
+
+.zoomable-img.open {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 9999;
+  cursor: zoom-out;
+  padding: 0;
+  border: none;
+}

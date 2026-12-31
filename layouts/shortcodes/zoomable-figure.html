@@ -1,0 +1,8 @@
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" | default "" }}
+{{ $caption := .Get "caption" | default "" }}
+
+<figure>
+  <img src="{{ $src }}" alt="{{ $alt }}" class="zoomable-img" onclick="this.classList.toggle('open')">
+  {{ with $caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
