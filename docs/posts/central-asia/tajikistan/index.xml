@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Таджикистан on LiveRoad project</title>
-		<link>http://localhost:1313/posts/central-asia/tajikistan/</link>
+		<link>https://liveroad.me/posts/central-asia/tajikistan/</link>
 		<description>Recent content in Таджикистан on LiveRoad project</description>
 		<generator>Hugo</generator>
 		<language>ru-RU</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Wed, 11 Feb 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/posts/central-asia/tajikistan/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://liveroad.me/posts/central-asia/tajikistan/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Таджикистан - плов, шашлык и горы! Часть 1. Худжанд.</title>
-				<link>http://localhost:1313/posts/central-asia/tajikistan/2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand/</link>
+				<link>https://liveroad.me/posts/central-asia/tajikistan/2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand/</link>
 				<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/posts/central-asia/tajikistan/2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand/</guid>
+				<guid>https://liveroad.me/posts/central-asia/tajikistan/2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand/</guid>
 				<description>&lt;figure&gt;&#xD;&#xA;  &lt;img src=&#34;2026-02-11-tajikistan-plov-shashlik-and-mountains-part-1-khujand-10-market.jpg&#34; alt=&#34;Вход на рынок Панчшанбе&#34; class=&#34;zoomable-img&#34; onclick=&#34;this.classList.toggle(&#39;open&#39;)&#34;&gt;&#xD;&#xA;  &lt;figcaption&gt;Вход на рынок Панчшанбе&lt;/figcaption&gt;&#xD;&#xA;&lt;/figure&gt;&#xA;&lt;p&gt;Поездка в Таджикистан - моя давняя цель. Здесь, вблизи города Худжанд (в советское время он назывался Ленинабад), родился и вырос мой папа, и я успел в раннем детстве поездить в эту жаркую и интересную страну. Так вот, несмотря на то, что последний раз я был здесь в 6 лет, я хорошо помнил набережную и двор, куда в детстве ходил купаться и играл с друзьями. Это место не то чтобы тянуло меня к себе, но уж точно привлекало.&lt;/p&gt;</description>
 			</item>
 	</channel>
