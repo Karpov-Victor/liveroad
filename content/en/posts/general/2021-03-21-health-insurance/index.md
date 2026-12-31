@@ -5,7 +5,7 @@ date: 2021-03-21
 select_article: true
 ---
 
-{{< figure src="cover.jpg" alt="Insurance: to be or not to be?" caption="Insurance: to be or not to be?" >}}
+{{< zoomable-figure src="cover.jpg" alt="Insurance: to be or not to be?" caption="Insurance: to be or not to be?" >}}
 
 This article was inspired by a small argument with a stranger on the internet. He is a general example of someone who is against insurance, and I am someone who is for it. Here, "insurance" means voluntary medical insurance for people travelling abroad.
 
