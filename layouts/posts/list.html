@@ -13,10 +13,33 @@
 
     <!-- Кнопка перехода на страницу posts-list -->
     <div class="tag-filters" id="tagFilters">
-<a href="{{ "posts-list/" | relLangURL }}" class="tag-filter">
+{{ $region := "" }}
+{{ $country := "" }}
+
+{{ if .Params.country }}
+  {{ $country = .Title }}
+  {{ if .Parent.Params.region }}{{ $region = .Parent.Title }}{{ end }}
+{{ else if .Params.region }}
+  {{ $region = .Title }}
+{{ else if and .IsSection .Parent (eq .Parent.RelPermalink ("posts/" | relLangURL)) }}
+  {{ $region = T "posts_list_general_title" }}
+{{ end }}
+
+{{ $base := "posts-list/" | relLangURL }}
+{{ $url := $base }}
+{{ if $region }}{{ $url = printf "%s?region=%s" $base ($region | urlquery) }}{{ end }}
+{{ if $country }}
+  {{ if $region }}
+    {{ $url = printf "%s&country=%s" $url ($country | urlquery) }}
+  {{ else }}
+    {{ $url = printf "%s?country=%s" $base ($country | urlquery) }}
+  {{ end }}
+{{ end }}
+
+<a href="{{ $url }}" class="tag-filter">
   {{ T "posts_title_show_list" }}
 </a>
-      
+
       {{ with .Site.Taxonomies.tags }}
         {{ range first 12 .ByCount }}
           <button class="tag-filter" data-tag="{{ .Page.Title | urlize }}">
@@ -97,6 +120,14 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+});
+</script>
+
+<script>
+window.addEventListener('pageshow', function (e) {
+  if (e.persisted) {
+    location.reload();
+  }
 });
 </script>
 

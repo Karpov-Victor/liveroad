@@ -98,10 +98,22 @@
 
     
     <div class="tag-filters" id="tagFilters">
-<a href="/posts-list/" class="tag-filter">
+
+
+
+
+  
+
+
+
+
+
+
+
+<a href="/posts-list/?region=%D0%90%D0%B7%D0%B8%D1%8F" class="tag-filter">
   Показать списком
 </a>
-      
+
       
     </div>
 
@@ -263,6 +275,14 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+});
+</script>
+
+<script>
+window.addEventListener('pageshow', function (e) {
+  if (e.persisted) {
+    location.reload();
+  }
 });
 </script>
 

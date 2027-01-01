@@ -8,6 +8,13 @@
 
   const state = { region: '', country: '', sortKey: '', sortDir: 1 };
 
+// Читаем регион, страну и т.д. из URL (?region=Азия)
+const params = new URLSearchParams(window.location.search);
+const regionFromUrl = params.get('region');
+const countryFromUrl = params.get('country');
+if (regionFromUrl) state.region = regionFromUrl;
+if (countryFromUrl) state.country = countryFromUrl;
+
   function chipsIn(row) {
     return Array.from(row.querySelectorAll('.chip[data-value]'));
   }
@@ -108,6 +115,45 @@
       if (link) window.location.href = link.href;
     });
   });
+
+if (regionFromUrl) {
+  const regionRow = document.querySelector('#posts-filters [data-filter="region"]');
+  if (regionRow) setActive(regionRow, regionFromUrl);
+}
+if (countryFromUrl) {
+  const countryRow = document.querySelector('#posts-filters [data-filter="country"]');
+  if (countryRow) setActive(countryRow, countryFromUrl);
+}
+
+  // Кнопка «Назад» — ведёт на страницу региона/страны по активному фильтру
+  const backBtn = document.querySelector('.back-btn');
+  if (backBtn) {
+    backBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      let url = '';
+
+      // Если выбрана страна — ведём на её URL
+      if (state.country) {
+        const countryChip = Array.from(document.querySelectorAll('#posts-filters [data-filter="country"] .chip'))
+          .find(c => c.dataset.value === state.country);
+        if (countryChip && countryChip.dataset.url) url = countryChip.dataset.url;
+      }
+
+      // Если выбрана страна, но URL нет — пробуем регион
+      if (!url && state.region) {
+        const regionChip = Array.from(document.querySelectorAll('#posts-filters [data-filter="region"] .chip'))
+          .find(c => c.dataset.value === state.region);
+        if (regionChip && regionChip.dataset.url) url = regionChip.dataset.url;
+      }
+
+      // Если ничего не выбрано — корень
+      if (!url) {
+        url = backBtn.dataset.rootUrl || '/posts/';
+      }
+
+      window.location.href = url;
+    });
+  }
 
   applyFilters();
 })();

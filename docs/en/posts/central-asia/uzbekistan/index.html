@@ -98,10 +98,27 @@
 
     
     <div class="tag-filters" id="tagFilters">
-<a href="/en/posts-list/" class="tag-filter">
+
+
+
+
+  
+  
+
+
+
+
+
+
+  
+    
+  
+
+
+<a href="/en/posts-list/?region=Central&#43;Asia&amp;country=Uzbekistan" class="tag-filter">
   Show list
 </a>
-      
+
       
     </div>
 
@@ -248,6 +265,14 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+});
+</script>
+
+<script>
+window.addEventListener('pageshow', function (e) {
+  if (e.persisted) {
+    location.reload();
+  }
 });
 </script>
 

@@ -96,10 +96,20 @@
 
     
     <div class="tag-filters" id="tagFilters">
+
+
+
+
+
+
+
+
+
+
 <a href="/posts-list/" class="tag-filter">
   Показать списком
 </a>
-      
+
       
     </div>
 
@@ -246,6 +256,14 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+});
+</script>
+
+<script>
+window.addEventListener('pageshow', function (e) {
+  if (e.persisted) {
+    location.reload();
+  }
 });
 </script>
 

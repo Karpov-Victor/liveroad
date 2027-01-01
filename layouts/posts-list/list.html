@@ -5,9 +5,9 @@
 
 <div class="page-title-simple">
   <div class="title-row">
-    <button class="back-btn" onclick="history.back()" aria-label="{{ T "general_text_back" | default "Back !!!" }}">
-      ← {{ T "general_text_back" | default "Back !!!" }}
-    </button>
+<button class="back-btn" data-root-url="{{ "posts/" | relLangURL }}" aria-label="{{ T "general_text_back" | default "Назад" }}">
+  ← {{ T "general_text_back" | default "Назад" }}
+</button>
     <h1>{{ .Title }}</h1>
     <p class="title-desc">{{ .Description }}</p>
   </div>
@@ -18,47 +18,49 @@
     {{ $posts = $posts.ByDate.Reverse }}
 
     {{/* ===== Веса регионов — из _index.md регионов ===== */}}
-    {{ $regionWeights := dict }}
-    {{ $postsSection := .Site.GetPage "/posts" }}
-    {{ range $postsSection.Sections }}
-      {{ if .Params.region }}
-        {{ $rw := .Params.region_weight | default 999 }}
-        {{ $regionWeights = merge $regionWeights (dict .Title $rw) }}
-      {{ end }}
-    {{ end }}
-    {{ $regionWeights = merge $regionWeights (dict (T "posts_list_general_title") 999) }}
+{{ $regionData := dict }}
+{{ $postsSection := .Site.GetPage "/posts" }}
+{{ range $postsSection.Sections }}
+  {{ if .Params.region }}
+    {{ $rw := .Params.region_weight | default 999 }}
+    {{ $regionData = merge $regionData (dict .Title (dict "weight" $rw "url" .RelPermalink)) }}
+  {{ end }}
+{{ end }}
+{{ $regionData = merge $regionData (dict (T "posts_list_general_title") (dict "weight" 999 "url" ($postsSection.RelPermalink))) }}
 
-    {{/* ===== Собираем страны и их регионы из статей ===== */}}
-    {{ $countries := slice }}
-    {{ $countryRegion := dict }}
+{{/* ===== Собираем страны и их регионы из статей ===== */}}
+{{ $countries := slice }}
+{{ $countryRegion := dict }}
+{{ $countryUrl := dict }}
 
-    {{ range $posts }}
-      {{ $region := "" }}
-      {{ $country := "" }}
-      {{ $p1 := .Parent }}
-      {{ if $p1 }}
-        {{ if $p1.Params.country }}{{ $country = $p1.Title }}{{ end }}
-        {{ if $p1.Params.region }}{{ $region = $p1.Title }}{{ end }}
-      {{ end }}
-      {{ $p2 := .Parent.Parent }}
-      {{ if $p2 }}
-        {{ if $p2.Params.country }}{{ $country = $p2.Title }}{{ end }}
-        {{ if $p2.Params.region }}{{ $region = $p2.Title }}{{ end }}
-      {{ end }}
-      {{ if not $region }}{{ $region = T "posts_list_general_title" }}{{ end }}
+{{ range $posts }}
+  {{ $region := "" }}
+  {{ $country := "" }}
+  {{ $p1 := .Parent }}
+  {{ if $p1 }}
+    {{ if $p1.Params.country }}{{ $country = $p1.Title }}{{ end }}
+    {{ if $p1.Params.region }}{{ $region = $p1.Title }}{{ end }}
+  {{ end }}
+  {{ $p2 := .Parent.Parent }}
+  {{ if $p2 }}
+    {{ if $p2.Params.country }}{{ $country = $p2.Title }}{{ end }}
+    {{ if $p2.Params.region }}{{ $region = $p2.Title }}{{ end }}
+  {{ end }}
+  {{ if not $region }}{{ $region = T "posts_list_general_title" }}{{ end }}
 
-      {{ if $country }}
-        {{ $countries = $countries | append $country }}
-        {{ $countryRegion = merge $countryRegion (dict $country $region) }}
-      {{ end }}
-    {{ end }}
+  {{ if $country }}
+    {{ $countries = $countries | append $country }}
+    {{ $countryRegion = merge $countryRegion (dict $country $region) }}
+    {{ $countryUrl = merge $countryUrl (dict $country .Parent.RelPermalink) }}
+  {{ end }}
+{{ end }}
 
     {{/* ===== Преобразуем map в массив и сортируем ===== */}}
-    {{ $regionsList := slice }}
-    {{ range $title, $weight := $regionWeights }}
-      {{ $regionsList = $regionsList | append (dict "title" $title "weight" $weight) }}
-    {{ end }}
-    {{ $uniqueRegions := sort $regionsList "weight" "desc" }}
+{{ $regionsList := slice }}
+{{ range $title, $d := $regionData }}
+  {{ $regionsList = $regionsList | append (dict "title" $title "weight" $d.weight "url" $d.url) }}
+{{ end }}
+{{ $uniqueRegions := sort $regionsList "weight" "desc" }}
 
     {{ $uniqueCountries := $countries | sort | uniq }}
 
@@ -68,7 +70,7 @@
         <span class="filter-label">{{ T "posts_list_title_region" }}:</span>
         <button class="chip active" data-value="">{{ T "general_text_all" }}</button>
         {{ range $uniqueRegions }}
-          <button class="chip" data-value="{{ .title }}">{{ .title }}</button>
+          <button class="chip" data-value="{{ .title }}" data-url="{{ .url }}">{{ .title }}</button>
         {{ end }}
       </div>
 
@@ -76,7 +78,7 @@
         <span class="filter-label">{{ T "posts_list_title_country" }}:</span>
         <button class="chip active" data-value="">{{ T "general_text_all" }}</button>
         {{ range $uniqueCountries }}
-          <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}">{{ . }}</button>
+          <button class="chip" data-value="{{ . }}" data-region="{{ index $countryRegion . }}" data-url="{{ index $countryUrl . }}">{{ . }}</button>
         {{ end }}
       </div>
     </div>
