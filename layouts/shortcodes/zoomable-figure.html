@@ -1,6 +1,11 @@
 {{ $src := .Get "src" }}
 {{ $alt := .Get "alt" | default "" }}
 {{ $caption := .Get "caption" | default "" }}
+{{ $page := .Page }}
+{{ $res := $page.Resources.GetMatch $src }}
+{{ if $res }}
+  {{ $src = $res.RelPermalink }}
+{{ end }}
 
 <figure>
   <img src="{{ $src }}" alt="{{ $alt }}" class="zoomable-img" onclick="this.classList.toggle('open')">
