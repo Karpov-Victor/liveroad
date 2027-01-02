@@ -6,49 +6,69 @@
 <!-- ===== КАРУСЕЛЬ-МЕНЮ ===== -->
 <div class="carousel" id="top">
   <!-- Первый слайд с высоким приоритетом -->
-  <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about.webp" | relURL }}')">
-    <a href="{{ "about/" | relLangURL }}">
-      <span class="kicker">LiveRoad</span>
-      <h1>{{ .Site.Params.countries_count }} {{ T "main_title_1_h1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_2_h1" }}</h1>
-      <p>{{ T "main_title_meet" }}</p>
-      <span class="cta">{{ T "main_btn_about_me" }} →</span>
+  <div class="slide active" id="first-slide" style="background-image:url('{{ "images/slides/about-6.webp" | relURL }}')">
+    <a href="#feed">
+	<div class="slide-glass">
+         <span class="kicker">{{ T "main_title_project" }}</span>
+         <h1>{{ T "main_title_1_h1" }}</h1>
+         <p>{{ T "main_title_meet" }}</p>
+         <span class="cta">{{ T "main_title_btn" }} ▼</span>
+        </div>
     </a>
   </div>
 
-  <!-- Остальные слайды (картинки задаются через data-background) -->
+  <div class="slide" data-background="{{ "images/slides/about.webp" | relURL }}">
+    <a href="{{ "about/" | relLangURL }}">
+      <div class="slide-glass">
+        <span class="kicker">{{ T "nav_about" }}</span>
+        <h2>{{ .Site.Params.countries_count }} {{ T "main_title_about_me_h2_1" }} {{ .Site.Params.years_traveling }} {{ T "main_title_about_me_h2_2" }}</h2>
+         <p>{{ T "main_title_about_me_1" }}</p>
+      <span class="cta">{{ T "main_btn_about_me" }} ▶</span>
+      </div>
+    </a>
+  </div>
+
   <div class="slide" data-background="{{ "images/slides/gallery.webp" | relURL }}">
     <a href="{{ "gallery/" | relLangURL }}">
+      <div class="slide-glass">
       <span class="kicker">{{ T "main_title_gallery" }}</span>
       <h2>{{ T "main_title_gallery_h2" }}</h2>
       <p>{{ T "main_title_gallery_1" }}</p>
-      <span class="cta">{{ T "main_btn_gallery_1" }} →</span>
+      <span class="cta">{{ T "main_btn_gallery_1" }} ▶</span>
+      </div>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/tours.webp" | relURL }}">
     <a href="#tours">
+      <div class="slide-glass">
       <span class="kicker">{{ T "main_title_tours" }}</span>
       <h2>{{ T "main_title_tours_h2" }}</h2>
       <p>{{ T "main_title_tours_1" }}</p>
-      <span class="cta">{{ T "main_btn_tours_1" }} →</span>
+      <span class="cta">{{ T "main_btn_tours_1" }} ▶</span>
+      </div>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/countries.webp" | relURL }}">
     <a href="{{ "countries/" | relLangURL }}">
+      <div class="slide-glass">
       <span class="kicker">{{ T "main_title_countries" }}</span>
       <h2>{{ T "main_title_countries_h2" }}</h2>
       <p>{{ T "main_title_countries_1" }}</p>
-      <span class="cta">{{ T "main_btn_tours_1" }} →</span>
+      <span class="cta">{{ T "main_btn_tours_1" }} ▶</span>
+      </div>
     </a>
   </div>
 
   <div class="slide" data-background="{{ "images/slides/articles.webp" | relURL }}">
     <a href="#fresh">
+      <div class="slide-glass">
       <span class="kicker">{{ T "main_title_blog" }}</span>
       <h2>{{ T "main_title_blog_h2" }}</h2>
       <p>{{ T "main_title_blog_1" }}</p>
-      <span class="cta">{{ T "main_btn_blog_1" }} →</span>
+      <span class="cta">{{ T "main_btn_blog_1" }} ▶</span>
+      </div>
     </a>
   </div>
 
@@ -492,6 +512,27 @@
 {{ end }}
 
 {{ define "scripts" }}
+
+{{ $gallery := index hugo.Data .Site.Language.Lang "gallery" }}
+{{ $items := slice }}
+{{ range $gallery }}
+  {{ $img := resources.Get .src }}
+  {{ if $img }}
+    {{ $thumb := $img.Fill "800x600 webp q80" }}
+    {{ $items = $items | append (dict
+      "src" $thumb.RelPermalink
+      "country" .country
+      "country_owner" .country_owner
+      "place" .place
+      "region" .region
+    ) }}
+  {{ end }}
+{{ end }}
+
+<script>
+  window.GALLERY_MANIFEST = {{ $items | jsonify | safeJS }};
+</script>
+
 <script src="{{ "js/script.js" | relURL }}" defer></script>
 <script src="{{ "js/feed.js" | relURL }}" defer></script>
 {{ end }}

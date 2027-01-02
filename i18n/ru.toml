@@ -49,10 +49,14 @@ footer_yandex_dzen = "Яндекс Дзен"
 # ===================================================================
 # home.html (index.html Главная - Main)
 # ===================================================================
-main_title_1_h1 = "стран за"
-main_title_2_h1 = "лет"
-main_title_meet = "Статьи, советы и впечатления — без прикрас и стоковых открыток."
+main_title_project = "О проекте"
+main_title_1_h1 = "LiveRoad — путешествия: маршруты, советы, фото"
+main_title_meet = "Поездки из России и Беларуси. Как выбрать направление, спланировать поездку самому или присоединиться к моей."
+main_title_btn = "Читать далее"
 main_btn_about_me = "Познакомиться"
+main_title_about_me_h2_1 = "стран за"
+main_title_about_me_h2_2 = "лет"
+main_title_about_me_1 = "Я расскажу вам о них в своих статьях, поделюсь советами и впечатлениями, покажу фото с поездок. Честно и без прикрас."
 main_title_gallery = "Галлерея"
 main_title_gallery_h2 = "Мир моими глазами"
 main_title_gallery_1 = "Фотографии из поездок — впечатления без фильтров и постановки"
@@ -125,5 +129,6 @@ posts_list_title_region = "Регион"
 posts_list_title_country = "Страна"
 posts_list_title_post_name = "Название статьи"
 posts_list_title_tags = "Тэги"
-
+posts_list_date_written = "Написана"
+posts_list_date_updated = "Изменена"
 

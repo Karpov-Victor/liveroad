@@ -1,6 +1,7 @@
 ﻿---
 title: 'Malta. Exiting the "Matrix".'
 description: "Articles about Malta"
+lastmod: 2026-12-30
 date: 2021-04-24
 ---
 

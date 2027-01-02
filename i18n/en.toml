@@ -4,8 +4,8 @@
 # General (общие для всех страниц, глобальные тексты)
 # ===================================================================
 LiveRoad_title = "LiveRoad"
+LiverRoad_description = "Liveroad — Trips for travelers everywhere. How to pick a destination, plan a trip yourself"
 main_title = "Traveling around the world — LiveRoad"
-LiverRoad_description = "Liveroad — проект о путешествиях: маршруты, фото, советы. Авторские туры с вылетом из Минска и Москвы."
 date_format = "January 2, 2006"
 general_text_all = "All"
 general_text_contact = "Contact"
@@ -33,7 +33,7 @@ nav_about = "About me"
 nav_aria_menu = "Menu"
 logo_tagline = "Author-led journeys beyond borders!"     				# большая строка после LiveRoad
 logo_tagline_short = "Author-led journeys!"						# большая строка после LiveRoad для мобильных
-logo_subtitle = "Viсtor Karpov's site: travel, photos, trip notes"     	# маленькая подпись
+logo_subtitle = "Viсtor Karpov's site: travel, photos, trip notes"     			# маленькая подпись
 logo_alt = "LiveRoad — author's travels around the world"				# требуется для картинки
 
 
@@ -49,10 +49,14 @@ footer_yandex_dzen = "Yandex Dzen"
 # ===================================================================
 # home.html (index.html Главная - Main)
 # ===================================================================
-main_title_1_h1 = "countries in"
-main_title_2_h1 = "years"
-main_title_meet = "Articles, tips, and impressions — no gloss, no stock postcards"
+main_title_project = "About the project"
+main_title_1_h1 = "LiveRoad — travel: routes, tips, photos"
+main_title_meet = "Trips for travelers everywhere. How to pick a destination, plan a trip yourself — or come along with me."
+main_title_btn = "Read more"
 main_btn_about_me = "Get to know me"
+main_title_about_me_h2_1 = "countries in"
+main_title_about_me_h2_2 = "years"
+main_title_about_me_1 = "I'll tell you about them in my articles, share tips and impressions, and show photos from my trips. Honestly and without filters."
 main_title_gallery = "Gallery"
 main_title_gallery_h2 = "The world through my eyes"
 main_title_gallery_1 = "My travel photos — no filters, no staging"
@@ -120,3 +124,5 @@ posts_list_title_region = "Region"
 posts_list_title_country = "Country"
 posts_list_title_post_name = "Article title"
 posts_list_title_tags = "Tags"
+posts_list_date_written = "Written"
+posts_list_date_updated = "Edited"
